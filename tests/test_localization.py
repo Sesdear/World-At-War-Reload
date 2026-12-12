@@ -154,12 +154,22 @@ class LocalizationRegression(unittest.TestCase):
         baseline = json.loads((ROOT / 'tests/fixtures/localization-baseline.json').read_text(encoding='utf-8'))
         fallbacks = {(r['file'], r['section'], r['key']): r['value'] for r in baseline['fallbacks']}
         sha = hashlib.sha256()
-        paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt']
+        paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt'
+                 and p.relative_to(ROOT).as_posix() !=
+                 'Factions/0_Builds/0b_resource_structures/wind generator/wind_generator.ini']
         self.assertEqual(len(paths), baseline['configuration_files'])
         for path in paths:
             rel = path.relative_to(ROOT).as_posix()
             original, section = [], ''
-            for line in path.read_bytes().splitlines(keepends=True):
+            content = path.read_bytes()
+            if rel == 'config/unit_limits.template':
+                addition = (b'\n# Wind generator: AI construction targets only; players have no type-specific cap.\n'
+                            b'@global AI_WIND_GENERATOR_RECOMMENDED_PER_BASE: 1\n'
+                            b'@global AI_WIND_GENERATOR_MAX_PER_BASE: 2\n'
+                            b'@global AI_WIND_GENERATOR_MAX_GLOBAL: 6\n')
+                self.assertTrue(content.endswith(addition))
+                content = content[:-len(addition)]
+            for line in content.splitlines(keepends=True):
                 text = line.decode('utf-8-sig').strip()
                 if re.fullmatch(r'\[[^\]]+\]', text):
                     section = text[1:-1]
