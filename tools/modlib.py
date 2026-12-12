@@ -78,10 +78,8 @@ def conjunction(value):
 
 
 def globals_for(root):
-    path = root / 'config/unit_limits.template'
-    if not path.exists():
-        return {}
-    return {k[8:]: v for _, k, v, _ in entries(path)[0] if k.startswith('@global ')}
+    return {k[8:]: v for path in sorted((root / 'config').glob('*.template'))
+            for _, k, v, _ in entries(path)[0] if k.startswith('@global ')}
 
 
 def expand(value, variables):
@@ -193,9 +191,7 @@ def reference_path(source, value, root):
 
 def audit(root=ROOT):
     paths = configs(root)
-    central = root / 'config/unit_limits.template'
-    if central.exists():
-        paths.append(central)
+    paths.extend(sorted((root / 'config').glob('*.template')))
     parsed = {p: fields(p) for p in paths}
     errors, warnings, edges = [], [], {}
     counts = Counter()

@@ -91,3 +91,8 @@
 @global AI_WIND_GENERATOR_RECOMMENDED_PER_BASE: 1
 @global AI_WIND_GENERATOR_MAX_PER_BASE: 2
 @global AI_WIND_GENERATOR_MAX_GLOBAL: 6
+
+# Battery storage: AI reserves only; no player-specific building cap.
+@global AI_BATTERY_RECOMMENDED_PER_BASE: 1
+@global AI_BATTERY_MAX_PER_BASE: 3
+@global AI_BATTERY_MAX_GLOBAL: 12

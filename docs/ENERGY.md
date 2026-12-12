@@ -152,3 +152,6 @@ python3 tools/package_mod.py --output dist/World_At_War_Reload_energy.zip
 - `tests/test_mod.py` и `tests/test_localization.py` — точечное разрешение новых
   файлов и констант с сохранением проверок всех старых данных.
 - `README.md`, `CHANGELOG.md` и `docs/UNIT_LIMITS.md` — описание новой постройки.
+
+Общая архитектура ресурса `power`: [ENERGY_SYSTEM](ENERGY_SYSTEM.md).
+Новый резерв: [BATTERY_SYSTEM](BATTERY_SYSTEM.md).
