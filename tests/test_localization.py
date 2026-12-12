@@ -72,6 +72,40 @@ class LocalizationChecker(unittest.TestCase):
         self.write('unit.ini', '[action_test]\ntext: HP %{self.hp}\\n${MAX}\n'
                    'text_ru: ОЗ %{self.maxHp}\\n${MAX}\n')
         self.assertTrue(any('placeholders' in e for e in check(self.root)['errors']))
+        self.assertEqual(tokens('30% it is lost'), tokens('Теряется 30%'))
+
+    def test_skip_section_is_evaluated_on_final_destination(self):
+        self.write('grand.template', '[action_test]\ntext: Grand\ntext_ru: Предок\n')
+        self.write('parent.template', '[core]\ncopyFrom: grand.template\n'
+                   '[action_test]\n@copyFrom_skipThisSection: true\n')
+        self.write('unit.ini', '[core]\ncopyFrom: parent.template\n'
+                   '[action_test]\n@copyFrom_skipThisSection: false\n')
+        self.assertEqual(check(self.root)['errors'], [])
+        self.write('unit.ini', '[core]\ncopyFrom: parent.template\n'
+                   '[action_test]\n@copyFrom_skipThisSection: 1\ntext: Local\ntext_ru: Свой\n')
+        self.assertEqual(check(self.root)['errors'], [])
+
+    def test_section_ignore_does_not_shadow_valid_earlier_parent(self):
+        self.write('unit.ini', '[hiddenAction_A]\ntext: Alpha\ntext_ru: Альфа\n'
+                   '[hiddenAction_B]\ntext: IGNORE\ntext_ru: IGNORE\ndescription: Bravo\ndescription_ru: Браво\n'
+                   '[action_test]\n@copyFromSection: hiddenAction_A,hiddenAction_B\n'
+                   'text_ru: Альфа\n')
+        self.assertEqual(check(self.root)['errors'], [])
+
+    def test_depth_limit_cannot_be_bypassed_by_cache(self):
+        for i in range(12):
+            self.write(f'{i:02}.template', '[core]\n' + (f'copyFrom: {i-1:02}.template\n' if i else ''))
+        self.assertTrue(any('copyFrom cycle/depth' in e for e in check(self.root)['errors']))
+        self.temp.cleanup()
+        self.root.mkdir()
+        content = ''.join(f'[template_{i}]\n@copyFromSection: template_{i+1}\n' for i in range(11))
+        self.write('unit.ini', '[template_11]\nx: y\n' + content)
+        self.assertTrue(any('@copyFromSection cycle/depth' in e for e in check(self.root)['errors']))
+
+    def test_native_root_slash_and_optional_energy_name(self):
+        self.write('base.template', '[core]\nenergyDisplayName: Energy\nenergyDisplayName_ru: Энергия\n')
+        self.write('unit.ini', '[core]\ncopyFrom: ROOT:/base.template\n')
+        self.assertEqual(check(self.root)['errors'], [])
 
     def test_builtin_translation_references_and_blank_sources(self):
         self.write('unit.ini', '[core]\nname: silo\ndisplayLocaleKey: NukeLaucher\n'
@@ -109,8 +143,15 @@ class LocalizationChecker(unittest.TestCase):
 
 
 class LocalizationRegression(unittest.TestCase):
+    def test_entire_mod_has_complete_russian_coverage(self):
+        report = check(ROOT)
+        self.assertEqual(report['errors'], [])
+        self.assertEqual(report['untranslated_strings'], 0)
+        self.assertEqual(report['coverage_percent'], 100)
+        self.assertGreater(report['total_strings'], 4000)
+
     def test_all_original_bytes_preserved_except_explicit_fallback_fields(self):
-        baseline = json.loads((ROOT / 'docs/localization/baseline.json').read_text(encoding='utf-8'))
+        baseline = json.loads((ROOT / 'tests/fixtures/localization-baseline.json').read_text(encoding='utf-8'))
         fallbacks = {(r['file'], r['section'], r['key']): r['value'] for r in baseline['fallbacks']}
         sha = hashlib.sha256()
         paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt']

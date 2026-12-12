@@ -67,7 +67,9 @@ addResources:unsetFlag=1
 requireConditional:if not self.hasFlag(id=2)
 
 [action_rtbactioncarrier]
+text_ru: Вернуться на авианосец
 text: Return To Carrier
+description_ru: -Приказать вернуться на авианосец. \n -По возможности попытается сесть на ближайшем авианосце.
 description: -Order the vehicle to return to the carrier. \n -It will try to land at the nearest carrier if possible.
 
 buildSpeed: 0s
@@ -82,7 +84,9 @@ clearAllWaypoints: true
 addResources:setFlag=2
 
 [action_rtbaction]
+text_ru: Вернуться на аэродром
 text: Return To Airstrip
+description_ru: -Приказать вернуться на базу. \n -По возможности попытается сесть на ближайшем аэродроме.
 description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
 
 buildSpeed: 0s

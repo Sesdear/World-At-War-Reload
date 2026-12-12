@@ -6,7 +6,9 @@ copyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.templat
 	addResources: power=50
 [core]
 
+	displayText_ru: Стратегический аэродром
 	displayText: Strategic airstrip
+	displayDescription_ru: -Производство бомбардировщиков и другой тяжёлой авиации \n -Ремонтирует и заправляет приземлившиеся самолёты \n -Вмещает только крупные самолёты
 	displayDescription: -Create bombers and other heavy air units \n -Repair and refuel landed planes \n -Can only storage big aircraft
 	
 	#showInEditor:false

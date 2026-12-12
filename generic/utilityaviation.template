@@ -63,7 +63,9 @@ requireConditional:if self.resource(type='localflares',lessThan=3)
 	icon_zoomed_out:ROOT:\NATO_simbols\utilityaviation.png
 
 [action_unload]
+text_ru: Сбросить десант
 text:Paradrop troops
+description_ru: Десантировать войска из грузового отсека с парашютами
 description:Deploy troops in the cargo bay in parachutes
 forceUnloadTransportNow: true
 isActive:if not self.isOverwater() and self.transportingCount(greaterThan=0)
@@ -73,7 +75,9 @@ autoTrigger:if self.isControlledByAI() and self.transportingCount(greaterThan=0)
 
 
 [action_rtbaction]
+text_ru: Вернуться на базу
 text: Return To Base
+description_ru: -Приказать вернуться на базу. \n -По возможности попытается сесть на ближайшем аэродроме.
 description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
 
 buildSpeed: 0s

@@ -2,6 +2,7 @@
 [core]
 copyFrom: ROOT:generic/0_common_ground.template
 	fogOfWarSightRange:13
+	displayDescription_ru: -Дальнобойная артиллерия \n -Не может атаковать цели без целеуказания \n -Может вести огонь на большую дальность без прямой видимости цели	если она обнаружена любым другим наземным подразделением \n -Обнаруженные цели отмечаются зелёным значком бинокля
 	displayDescription: -Long range artillery \n -Cannot attack non spotted units \n -Can perform long range shots even without direct visual of the target	as long as the enemy unit/build is spotted by any other ground unit \n -Spotted units will appear with a green binocular symbol
 
 	transportSlotsNeeded:2	

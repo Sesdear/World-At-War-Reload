@@ -3,7 +3,9 @@ copyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.templat
 
 [core]
 
+	displayText_ru: Аэродром
 	displayText: Airstrip
+	displayDescription_ru: -Производство авиации \n -Ремонтирует приземлившиеся самолёты
 	displayDescription: -Create air units \n -Repair landed planes
 
 	class: CustomUnitMetadata

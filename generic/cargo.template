@@ -47,7 +47,9 @@ autoTrigger: if self.isControlledByAI() and self.hp(full=true)
 disconnectFromParent:true
 
 [action_rtbaction]
+text_ru: Вернуться на базу
 text: Return To Base
+description_ru: -Приказать вернуться на базу. \n -По возможности попытается сесть на ближайшем аэродроме.
 description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
 
 buildSpeed: 0s
@@ -61,7 +63,9 @@ iconImage:ROOT:/common/runway.png
 clearAllWaypoints: true
 
 [action_rtbactioncarrier]
+text_ru: Вернуться на авианосец
 text: Return To Carrier
+description_ru: -Приказать вернуться на авианосец. \n -По возможности попытается сесть на ближайшем авианосце.
 description: -Order the vehicle to return to the carrier. \n -It will try to land at the nearest carrier if possible.
 
 buildSpeed: 0s

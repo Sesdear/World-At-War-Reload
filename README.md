@@ -47,7 +47,8 @@ python3 tools/host_profile.py /путь/к/preferences.ini --apply
 
 ```sh
 python3 -m unittest discover -s tests -v
-python3 tools/check_mod.py --report docs/audit/after-audit.json
+python3 tools/check_mod.py
+python3 tools/check_localization.py
 python3 tools/package_mod.py
 ```
 
@@ -56,14 +57,20 @@ python3 tools/package_mod.py
 Статический анализатор проверяет используемое подмножество INI, наследование и
 ссылки; окончательная проверка синтаксиса остаётся за загрузчиком игры.
 
-Git создан **до изменений**: baseline `3a5ca5e`, метка
-`baseline-before-optimization`. Из-за запрета записи в служебный `.git` локальный
-репозиторий находится в `.git-local`:
+## Русский язык
 
-```sh
-git --git-dir=.git-local --work-tree=. status
-git --git-dir=.git-local --work-tree=. diff baseline-before-optimization
-```
+Выберите русский язык в настройках игры и перезагрузите мод. Встроены **4 183**
+русские строки: названия, описания, действия, требования и ресурсы всех фракций.
+Английские строки сохранены. Обозначения реальной техники сохраняют официальную
+форму. Метаданные списка модов не поддерживают языковые суффиксы в движке.
+
+[Правила локализации](docs/localization/README.md),
+[словарь](docs/localization/GLOSSARY.md), [результаты проверки](docs/localization/REPORT.md).
+
+Рабочий Git-репозиторий — обычный `.git`, origin:
+`git@github.com:Sesdear/World-At-War-Reload.git`. Диагностические отчёты, справочные
+исходники и готовые архивы исключены из Git; обязательные контрольные данные
+тестов находятся в `tests/fixtures/`. Сборка ZIP выполняется командой выше.
 
 Подробности: [изменения](CHANGELOG.md), [отчёт об оптимизации](docs/OPTIMIZATION_REPORT.md),
 [анализ движка](docs/ENGINE_ANALYSIS.md), [возможный второй этап Java](docs/ENGINE_SECOND_STAGE.md).

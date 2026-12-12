@@ -9,6 +9,7 @@ addResources: power=10
 [core]
 
 
+	displayDescription_ru: -Зенитная артиллерийская турель \n -Высокая скорострельность \n -Не может атаковать наземные цели \n -Может перехватывать крылатые ракеты
 	displayDescription: -AAA ranged turret \n -Rapid fire \n -Can not attack ground \n -Can intercept cruise missiles
 	
 	class: CustomUnitMetadata

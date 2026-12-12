@@ -38,7 +38,9 @@ addWaypoint_target_nearestUnit_team: own
 
 
 [action_rtbactioncarrier]
+text_ru: Вернуться на авианосец
 text: Return To Carrier
+description_ru: -Приказать вернуться на авианосец. \n -По возможности попытается сесть на ближайшем авианосце.
 description: -Order the vehicle to return to the carrier. \n -It will try to land at the nearest carrier if possible.
 
 buildSpeed: 0s

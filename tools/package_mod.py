@@ -13,7 +13,10 @@ def members():
     paths = [ROOT / name for name in FILES]
     for folder in DIRECTORIES:
         paths.extend(p for p in (ROOT / folder).rglob('*') if p.is_file() and not p.is_symlink()
-                     and '__pycache__' not in p.parts and p.suffix != '.pyc')
+                     and '__pycache__' not in p.parts and p.suffix != '.pyc'
+                     and 'docs/audit' not in p.relative_to(ROOT).as_posix()
+                     and p.name != 'WORK_PLAN.md'
+                     and not p.name.endswith('-check.json'))
     return sorted(set(paths))
 
 

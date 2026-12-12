@@ -9,7 +9,9 @@ addResources: power=8
 [core]
 
 
+	displayText_ru: Казармы тяжёлого вооружения
 	displayText: Heavy weapons barracks
+	displayDescription_ru: -Подготовка пехоты \n
 	displayDescription: -Recruit infantry \n
 	
 	#showInEditor:false

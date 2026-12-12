@@ -21,6 +21,7 @@ stopLastAnimation:true
 soundOnMoveOrder: ROOT:/sounds/helisound.ogg
 #------SOUNDS------
 
+	displayDescription_ru: -Для борьбы с кораблями и подлодками \n -Вооружён торпедами \n -Морской вертолёт \n -Может сбрасывать гидроакустические буи
 	displayDescription: -Anti-ship/submarine \n -Armed with torpedoes \n -Navy helicopter \n -Can deploy sonobuoys
 
 
@@ -45,7 +46,9 @@ autoTrigger: if self.isControlledByAI() and self.hp(full=true)
 disconnectFromParent:true
 
 [action_rtbaction]
+text_ru: Вернуться на базу
 text: Return To Base
+description_ru: -Приказать вернуться на базу. \n -По возможности попытается сесть на ближайшем аэродроме.
 description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
 
 buildSpeed: 0s
@@ -61,7 +64,9 @@ clearAllWaypoints: true
 
 
 [action_rtbactioncarrier]
+text_ru: Вернуться на авианосец
 text: Return To Carrier
+description_ru: -Приказать вернуться на авианосец. \n -По возможности попытается сесть на ближайшем авианосце.
 description: -Order the vehicle to return to the carrier. \n -It will try to land at the nearest carrier if possible.
 
 buildSpeed: 0s
@@ -88,6 +93,7 @@ ai_considerSameAsBuilding:sonobuoy
 produceUnits:sonobuoy
 ai_isHighPriority:true
 isLocked:if not self.isOverwater()	
+isLockedMessage_ru: -Можно сбросить только над водой
 isLockedMessage:-Can only be launched over water
 allowMultipleInQueue:false	
 price:localsupplies=1

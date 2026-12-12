@@ -3015,13 +3015,17 @@ animateFrameSpeed: 0.4
 	
 	
 [resource_localflares]
+displayName_ru: Тепловые ловушки
 displayName: Flares
+displayNameShort_ru: Тепловые ловушки
 displayNameShort: Flares
 priority: 5
 displayColor: #fbff00	
 
 [resource_localsmoke]
+displayName_ru: Дым
 displayName: Smoke
+displayNameShort_ru: Дым
 displayNameShort: Smoke
 priority: 4
 displayColor: #fbff00	
@@ -3092,13 +3096,17 @@ liveAfterAttachedDies:false
 	
 #-----Resources------	
 [global_resource_supplies]
+displayName_ru: Снабжение
 displayName: Supplies
+displayNameShort_ru: Снабжение
 displayNameShort: Supplies
 priority: 5
 displayColor: #03f4fc
 
 [resource_localsupplies]
+displayName_ru: Снабжение
 displayName: Supplies
+displayNameShort_ru: Снабжение
 displayNameShort: Supplies
 equivalentGlobalResourceForAI:supplies
 priority: 5
@@ -3106,7 +3114,9 @@ displayColor: #03f4fc
 
 
 [global_resource_oil]
+displayName_ru: Нефть
 displayName: Oil
+displayNameShort_ru: Нефть
 displayNameShort: Oil
 priority: 5
 displayColor: #0783FF
@@ -3117,7 +3127,9 @@ displayPos: 2
 
 
 [global_resource_power]
+displayName_ru: Энергия
 displayName: Power
+displayNameShort_ru: Энергия
 displayNameShort: Power
 priority: 5
 displayColor: #ffbb00
@@ -3127,33 +3139,43 @@ displayWhenZero:true
 displayPos: 3
 
 [global_resource_fuel]
+displayName_ru: Топливо
 displayName: Fuel
+displayNameShort_ru: Топливо
 displayNameShort: Fuel
 priority: 5
 displayColor: #03f4fc
 [resource_localfuel]
+displayName_ru: Топливо
 displayName: Fuel
+displayNameShort_ru: Топливо
 displayNameShort: Fuel
 equivalentGlobalResourceForAI:fuel
 priority: 5
 displayColor: #03f4fc	
 
 [resource_localshortrange]
+displayName_ru: Fox 2
 displayName: Fox 2
+displayNameShort_ru: Fox 2
 displayNameShort: Fox 2
 equivalentGlobalResourceForAI:fuel
 priority: 5
 displayColor: #03f4fc	
 
 [resource_locallongrange]
+displayName_ru: Fox 1
 displayName: Fox 1
+displayNameShort_ru: Fox 1
 displayNameShort: Fox 1
 equivalentGlobalResourceForAI:fuel
 priority: 5
 displayColor: #03f4fc
 
 [resource_localbombs]
+displayName_ru: Бомбы
 displayName: Bombs
+displayNameShort_ru: Бомбы
 displayNameShort: Bombs
 equivalentGlobalResourceForAI:fuel
 priority: 5
@@ -3161,7 +3183,9 @@ displayColor: #03f4fc
 
 
 [global_resource_prestige]
+displayName_ru: Международный престиж
 displayName: International Prestige
+displayNameShort_ru: МП
 displayNameShort: IP
 priority: 5
 displayColor: #07acff
@@ -3172,19 +3196,27 @@ displayNameHideWhenIconShownInText: true
 displayWhenZero:true
 
 [resource_localf18]
+displayName_ru: F18E
 displayName: F18E
+displayNameShort_ru: F18E
 displayNameShort: F18E
 
 [resource_localav8US]
+displayName_ru: AV8B
 displayName: AV8B
+displayNameShort_ru: AV8B
 displayNameShort: AV8B
 
 [resource_localav8SP]
+displayName_ru: AV8B
 displayName: AV8B
+displayNameShort_ru: AV8B
 displayNameShort: AV8B
 
 [resource_localrafaleFR]
+displayName_ru: Rafale
 displayName: Rafale
+displayNameShort_ru: Rafale
 displayNameShort: Rafale
 #-----Resources------		
 	

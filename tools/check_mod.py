@@ -17,13 +17,14 @@ if args.snapshot:
 else:
     report = audit(root)
     if args.report:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
         args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({k: report[k] for k in ('configuration_files', 'unit_files', 'unique_unit_ids')}, ensure_ascii=False))
     print(f"Reference/syntax findings: {len(report['errors'])}; duplicate-key warnings: {len(report['warnings'])}")
     print('Duplicate unit IDs:', len(report['duplicate_unit_ids']))
     for error in report['errors'][:12]:
         print(error)
-    baseline = ROOT / 'docs/audit/baseline.json'
+    baseline = ROOT / 'tests/fixtures/optimization-baseline.json'
     if baseline.exists():
         old, new = json.loads(baseline.read_text()), snapshot(root)
         failures = [p for p, signature in old['configs'].items() if new['configs'].get(p) != signature]
@@ -34,7 +35,7 @@ else:
         if failures or assets:
             raise SystemExit(1)
     # Baseline defects are reported separately; new findings fail the check.
-    previous = ROOT / 'docs/audit/baseline-audit.json'
+    previous = ROOT / 'tests/fixtures/optimization-audit.json'
     if previous.exists():
         # Line numbers move when includes/rates are added; compare semantic messages.
         import re

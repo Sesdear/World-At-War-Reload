@@ -5,7 +5,9 @@ autoTriggerOnEvent: destroyed
 addResources: power=33
 [core]
 
+	displayText_ru: Аэродром морской авиации
 	displayText: Naval airstrip
+	displayDescription_ru: -Производство морской авиации \n -Ремонтирует приземлившиеся самолёты морской авиации
 	displayDescription: -Create naval air units \n -Repair naval landed aircraft
 
 	class: CustomUnitMetadata

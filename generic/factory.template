@@ -7,7 +7,9 @@ copyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.templat
 autoTriggerOnEvent: destroyed
 addResources: power=16
 [core]
+	displayText_ru: Завод
 	displayText: Factory
+	displayDescription_ru: -Производство техники \n -Ремонтирует находящуюся на территории технику
 	displayDescription: -Create vehicles \n -Repair parked vehicles
 	
 	

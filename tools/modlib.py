@@ -7,6 +7,7 @@ import re
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
+from check_localization import supported as localizable
 
 ROOT = Path(__file__).resolve().parents[1]
 AI_COUNTS = {'maxGlobal', 'maxEachBase', 'recommendedInEachBaseNum',
@@ -120,14 +121,21 @@ def permitted(path, section, key):
 @lru_cache(maxsize=1)
 def spotted_equivalence():
     # Exact baseline expressions; tests also lock the shared cooldown preconditions.
-    return json.loads((ROOT / 'docs/audit/spotted-equivalence.json').read_text())
+    return json.loads((ROOT / 'tests/fixtures/spotted-equivalence.json').read_text())
 
 
 def protected_hash(path, root):
     values = []
     variables = globals_for(root)
     rel = path.relative_to(root).as_posix()
+    fallback_path = ROOT / 'tests/fixtures/localization-baseline.json'
+    fallbacks = {(r['file'], r['section'], r['key'], r['value'])
+                 for r in localization_baseline()['fallbacks']} if fallback_path.exists() else set()
     for sec, key, value, _ in entries(path)[0]:
+        if key.endswith('_ru') and localizable(sec, key[:-3]):
+            continue
+        if (rel, sec, key, value) in fallbacks:
+            continue
         if permitted(rel, sec, key):
             continue
         value = expand(value, variables)
@@ -147,6 +155,11 @@ def protected_hash(path, root):
             value = 'if ' + ' and '.join(sorted(terms))
         values.append((sec, key, value))
     return hashlib.sha256(json.dumps(values, ensure_ascii=False).encode()).hexdigest()
+
+
+@lru_cache(maxsize=1)
+def localization_baseline():
+    return json.loads((ROOT / 'tests/fixtures/localization-baseline.json').read_text(encoding='utf-8'))
 
 
 def asset_hashes(root):

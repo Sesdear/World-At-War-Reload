@@ -11,7 +11,7 @@ from modlib import ROOT, AI_COUNTS, conjunction, configs, expand, fields, global
 class ModRegression(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.baseline = json.loads((ROOT / 'docs/audit/baseline.json').read_text())
+        cls.baseline = json.loads((ROOT / 'tests/fixtures/optimization-baseline.json').read_text())
         cls.current = snapshot()
 
     def test_all_protected_configuration_properties(self):
@@ -97,7 +97,7 @@ class ModRegression(unittest.TestCase):
                     self.assertFalse({'spotted', 'nonspotted'} & {s.strip() for s in values.get(key, '').split(',')})
 
     def test_reviewed_change_values(self):
-        path = ROOT / 'docs/audit/changes.json'
+        path = ROOT / 'tests/fixtures/optimization-changes.json'
         if not path.exists():
             self.skipTest('Implementation not started: baseline-only verification')
         changes = json.loads(path.read_text())
