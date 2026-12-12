@@ -1,0 +1,7 @@
+#----Actions----
+[hiddenAction_insurgentdestroyed]	
+autoTrigger: if self.kills(withTag='insurgent')
+
+addResources: prestige=1
+
+#----/Actions----

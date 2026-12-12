@@ -1,0 +1,777 @@
+Updating the WW2020 mod 
+
+12.3.22
+Increased carrier/cruisers/ patrol ships canon/ cruise misiles ranges 
+Increased cost of attack and navy helicopters
+Updated sprites from MW2021: F35, F15, F18, J20
+
+15.3.22
+Added Burke-Class
+Cockpit glass color changed for most of fighters
+Type.99 sprite updated
+M1 Abrams sprite updated
+Updated sandbags sprite
+Israel F-35 new sprite added
+
+17.3.22
+Mil-Mi24 Ukraine sprite updated
+Added AH-1W/Z and CH-53
+
+18.3.22
+Leopard,Pz2000,Type10,M1A1 Australia, Challenger 2, T-90 turret recoloring 
+Pz2000 cannon slightly modified
+Ch.47 US recolored
+
+19.3.22
+F14,F15,F18 turbine effect corrected
+F14 unfolded wings Y axis position corrected
+Added F14D to US
+Updated Horizon class sprite to more accurate one
+Added AGM-84 Harpoon,AGM-65 Maverick, AGM-114 Hellfire, AIM-9,AIM-120 and AIM-7 missiles sprites
+NATO simbology added to: infantry, engineers, armor, APCs, SPA, MBT, SPAA, aviation, SEAD, SAM, navy
+Airfields limited to 2 due to issues with AI
+
+20.3.22
+Artillery and rocket artillery must be now deployed before shoot.
+AI income nerfed 
+Helos cannot attack air any more
+CH-53 can now land on ships
+Fuel depots +12 error should be fixed now
+
+21.3.22
+Planes and helicopters go to airfield/helipad automatically when its health its below 300hp
+Planes will return to the airfields when they have no orders
+Planes shouldn't go away to the infinite as they spawn
+
+25.3.22
+Patriot added to US and Pantsir to Russia
+Added B52,Xian H-6 and Tu-142 ASUW version
+Corrected Slava class wrong US helos spawn changed to Ka-27
+Unload error on transport fix
+
+26.3.22
+Transported units not should be seen now
+Added T-129, ASCOD MBT and Jose Rizal frigate to Philippines
+Philippines Scorpion price reduced from 1600 to 1200 and HP from 850 to 740
+Philippines Scorpion turret sprite center corrected
+FA-50 size decreased 
+EA-6,Supertucano, IA-58, F-2, FA-50, Su-27 UKR and RU cockpit recolored
+Su-27/30 and J-15 movement effect position corrected
+Su-30 VN sprite updated
+A-4AR movement effect changed due to no post-combustion
+
+1.4.22
+Guns should not follow the targets anymore
+Barracks back image  position corrected
+Torpedos helicopters range increased
+Added RAH-66 Comanche to US.ARMY
+Ukraine ADATS change to Tunguska
+Quantity of bombs dropped by attakers and fighters increased
+Increased bunkers HP
+Panavia Tornado added to Germany
+M-109/2s1 turrets will turn instead of turning the whole tank and cannon sprite size changed too. 
+SPA bug that cannot turn to shoot have been fixed. 
+Pz.2000 turret will turn now
+Australia empty factory fixed
+Added CH-53 to Germany
+Added new building Oil Derrick
+MLRS artilleries range increased. 
+
+
+9.4.22
+Cal.50 infantry can no longer attack air
+Javelin range increased
+Attakers and fighters bomb speed increased
+Strategic bombers payload increased damaged to builds and areadamage
+Utility transport helos weaponry effectivenes increased and range too
+New sprites for UH-60/ SH-60 and S-70 Blackhawks/Seahawks
+Added UH-60 variants armed with gatlings, rocket pods and AGM-114
+Added Republic of India as new playable faction
+Tunguska and BMP2 resized
+Updated Mil.Mi17 sprites
+Fixed AI dont use VCIs, jeeps, MRAPs, carriers and cruisers, now they do
+Increased cruisers and carriers price
+AAVP7 price increased
+corrected BMP2 turret sprite position
+Hovercrafts price decreased
+Fixed some artilleries still can fire without deploying bug
+New wall sprite
+New building added; Anti-ship defense system
+Added E2-Hawkeye and Shaanxi KJ-500 AWACS planes, C-17 Globemaster,MH-6 Littlebird
+US C-130 changed to C-130J 
+Updated sprite 2s19 and now move its turret when firing
+PLZ-07 sprite updated and now move its turret when firing
+Updated K-9Thunder/Huntsman/T-155 sprites to the proper ones
+New HQ sprites for USA,UK,France,Spain,Germany,China and Russia
+
+19.4.22
+Added Mil-Mi26 to Russia, India, Venezuela and Ukraine
+Corrected and updated sprites of Mil Mi24/35
+Corrected an error with transport at some UH-1 
+Mi17, Mi24, Mi35 gunships can now transport troops again
+Added new build to US,SP,FR,GR,ITA,UK,IND,TK,RU,UKR drone airstrip 
+Added MQ9 Reaper,Eurodrone,Forpost and TB2 drones
+AC130s fixed
+Torpedo choppers price reduced by 1/4
+Artilleries mass changed when deployed
+Added Italy as new playable country
+Added Harbin Z-20 to china and replaced SH60 at Type55
+Added Mi28 havoc, MALE RPA S,Su-34 Fullback
+Updated all countries HQ sprites
+Removed SAM turrets limit
+Added Flares to the mayority of planes/helos to avoid SAM
+Eurofighters, F16s, MiG29s(not naval versions), F4, F18s,Rafales can now switch between payloads at AF
+Added AN/TWQ-1 Avenger
+Vulcan price reduced from 800 to 700 and rate of fire increased
+
+
+20.4.22
+French Rafale can not land at carrier fixed
+Fixed UH-1 gunship text to UH-1H Gunship
+T-72,T-80U and T-90 sprites updated
+Added new building; light factory
+Added new units, towed anti-tank and artillery
+Moved jeeps and MRAPs from Factories to Light factories
+
+23.4.22
+Fixed EG-18 cannot land at carriers
+Israel Humvee price increased
+Engineer team price doubled and now cannot heal infantry
+Engineer jeeps now cannot heal infantry
+Added new unit: Sniper team, Spec Ops and Medic team
+Green infantry sprites recolorized
+Added smoke screen to vehicles
+Updated Zulfiqar tank sprite, German PUMA VCI sprite
+Added new unit: IL76 KJ-2000 and Beriev A-50
+Added updates to M1 Abrams and Russian T-90
+Added new unit: BTR-80
+Added T-72 and T-80U to Russian factory
+Added F15E to Israel
+F15E can now change its payload
+Someone now go Btrrrrrr
+Unguided bomb precision updated
+A-10 and Su-25 can now change its payload
+New sprite for eastern bombs
+Added Su-24 Fencer and A10A variant
+
+29.4.22
+Fixed F-14 is no longer blinking while landed
+F-14D can switch payload
+Corrected some description texts on some aircrafts
+Added S-3 Viking to US.NAVY
+Added T-84
+Replaced Ukrainian T-80 with T-80UD 
+Spec Ops can be attacked limit by infantry and defenses deleted
+Added cargo trucks/supply trucks/ supply helos
+Added supplypost
+Corrected Italy alignment
+Added Oil and Power as new resources
+Changed costs of units to add new resources
+Added 2 new factions: ROK and DPRK
+Added TEP build
+Radar now detecs enemies more accurately
+Added **** ******, ******* *** *******
+Corrected some alingment problems with India
+Added buy/sell resoruce option at HQs
+Fixed btrrr.ogg file not found
+
+
+
+1.5.22
+HotFix
+Changed fuel depot description text
+Changed oil derrick income and description: money income quantity reduced and added oil income.
+Changed DPRK supplypost helicopter to Mi-17
+Updated carriers description
+Sniper teams now can only attack infantry when deployed
+AI behavior with the new economy system enhanced
+Engineer vehicles description corrected and repair speed increased
+Eng teams speed increased
+Soviet builds name changed to Cold War era builds
+
+28.10.22
+Logistic trucks/helos collisions enabled
+Logistic truck gathering quantity increased from 250 to 375. 1.5
+Logistic helo gathering quantity increased from 500 to 750. 1.5
+F-14s now cannot shoot long range missiles while is going supersonic speed.
+Supply vehicles can now be selected and given orders.
+Supply helos now don't die if all supplypost are destroyed.
+Fixed a no named button that appeared in air transports.
+Fixed F-35B bombing payload is usable now.
+Reduced T-54 health from 850 to 690.
+Added Type-88 to China.
+Added HQ-6 to China.
+New sprite for ZTZ-99 and new upgrade ZTZ-99A.
+
+1.11.22
+Payload selection added to chinese JH-7 and J-10, sprites slightly reworked.
+Added infantry mortar teams.
+J-15 sprite slightly reworked.
+WZ-10 cockpit recolored.
+Z8 cockpit recolored.
+Walls set to low priority target for AI.
+New building added: Drop zone.
+Fixed TEP building gave power even if it wasn't fully builded.
+
+2.11.22
+Hotfix 1 (more will be coming)
+Fixed IA TEP spamming and no building anithing else.
+
+10.11.22
+Strategic bombers speed increased
+B-52 and Xian H-6 bombers can now switch payloads at airfields
+ASUW B-52 and H-6 versions moved to payload selection
+Small sprite cockpit recoloring for B-52 and H-6 and new payload sprites
+New build: Nuclear Silo (can be locked with the "no nukes" option as usual RW games)
+
+16.02.23
+Cruisers ship price/hp increased
+Added M88A2 Hercules to USA
+Changed Oil resource font color to make it visible in fog
+
+8.03.23
+fixed drone airstrip graphic size error corrected and parking places position corrected
+planes can now be dettached from airstrips/carriers by selecting them directly and giving them a move order
+new action added to aircraft to return to base and land if possible at nearest airfield
+new sprite for all AH-64 in the mod
+tomahawk launchers cadency reduced on cruisers
+added warmup time to second launcher on some cruisers
+US m1a2 turret sprite slight redrawing
+new helipad for US, China and Russia
+added spining to SAM turret defense
+some movement order sounds added
+new sprite for Mi-24 and Mi-35
+new payload selection available for Mi35
+artillery canon mass increased when deployed
+air transport helos/planes transport capacity increased by 8 to help AI on assaults
+air units should not be able to move when changing payloads
+US humvee TOW now is a unit not an upgrade
+torpedo helicopters can now deploy sonobuoys
+new unit sonobuoy, works as naval radar
+artillery/mlrs units sight range reduced
+artillery/mlrs units projectiles now reveal fog on impact
+soviet era sprite size and footprint fixed. Parking places position corrected
+defensive bunker now have another upgrade possible and changes in stats
+apc TOW cannot shoot to infantry anymore
+Sh-60 new payload AGM-119 Penguin antiship missiles
+tomahawk missiles are now guided units that can be controlled by the player
+anti-ship defense now turn against cruise missiles
+tomahawks are now more deadly by can now be attacked by phalanx, ships and planes too
+kortik/phalanx anti air defense range increased/ now can attack tomahawk missiles
+CRAM defense anti cruise missiles added to Slava-class, Ticonderoga-class, Type-55 and Horizon-Class cruisers
+Russian T-72,T-80 price changed
+Added T-90
+Old T-90 renamed to T-90A
+Updated sprite for T-90A and T-90MS
+Vodnik ENG now can swim ;) and build slower but repair faster
+Added drone airstrip to China, India and ROK
+Sukhoi Su-27 stats downgraded and sprites updated
+Added Sukhoi Su-35/Su-35s/Su-37 variants and Tu-22
+Sprite update and Payload options added to J-15, MiG-29K
+Sprite updated  Su-25 UTG 
+F-22,J-20 and Su-57 price/stats increased
+Tu-160 shadow rework, wing movement corrected, engine effect pos changed
+Added new Sukhoi 25 and Sukhoi 25T moved to extended runway in Russia
+Downgraded PGZ-95, now is cheaper, less DPS and less HP
+F15C/E sprites revised for all user countries
+German MLRS renamed to MARS II
+Added +3 extra flares to mayority of AWACS, AC-130s and strategic bombers to increase survival
+US M109 Paladin renamed as M109A6 Paladin
+Added M109A7 to US
+Ka-52 sprite updated and new payload selection added
+Added Ka-50 to Russia
+Landing gear added to Mi-24/35, Ka-52/50
+US AH-64 payload options added
+Cannon artillery pieces and SPAs projectile accuracy improved
+Updated Nimitz Class sprite added Phalanx anti-cruise missiles turrets and AA turrets updated
+Updated F-100 sprite
+Added Sukhoi T-50
+Added P-3B/C orion to US,Canada,UK,Germany,Argentina,Spain,ROK,Iran and Japan
+Added BMP-1
+BMP-2 turret updated
+Added new Leopard 2 variants A4(corrected) A5, A6, A6M CAN and A7
+Leopard 2 turret sprite updated
+Added Mirage 2000C to France
+Artillery range now showed even if not deployed yet
+US M1A2/M2A3/M1283/Humvee Machine gunner sprite upgraded. Reworked US infantry sprites and new US Marine sprites by rw23201 
+New USMC Barracks/Factory, LAV variants,M1A1 and M88 for US
+Added LAV III to Canada
+Harpoon damage multiplier to builds reduced
+
+
+New units and revised sprites thanks to the contribution of Xakigoe: Nmesis, VME-102-40, K1 ARV, DREM-1, WZT-3,GAZ Tigr (and variants),Type-90,T-14 Armata, T-62, T-64, T-72 B1/B2/B3 variants, T-80 BVM, ZTL-09, Type-16, KW2 Jupiter, M1128, Faw MV3, YJ2080, Griffon, VBMR-L, Bushmaster, M1224, Ural, Husky, Cougar, Type-73, K200A1, BMOT, ARES, M1283, Chengdu WZ-10, J-11, J-16,Su-34 (Payloads),Myasishchev M-55,Tu-22 (code),F-35A/B/C (reworked sprites from MW2021 and coding), PGZ-09, M270 ROK, M270 US ATACMS update, Himars, BMPT, Bradley updates, Iskander(minor rework by Gandalf), K239, BMP-3, Khrizantema, BMD-4, M1134(turret redrawn by Gandalf), Stryker, Stryker A1, TATA Kestrel, K808, BTR-80 sprite update, M1287, M1129, E-7 sentry, C-17 for UK, UK extended airstrip, Kj600, Mi28 AirToAir Payload, Ka-29, HAL LHC, ZW-19, Z20J/JH, Z20WA, Mistral-class, Caesar (modified by Gandalf)
+
+Updated US infantry sprites thanks to the contribution of rw23201: Rifleman,Smaw,Stinger,Machine gunners (undeployed/deployed), medic, javelin, Sniper/Binoculars, Engineer team.
+
+
+03.04.23
+Recolorized Merkava IV turret and cannon. 
+BMP-1 corrected main cannon fire rate. Updated turret color (RU/DPRK) and position
+BMP-3 turret recolorized, resized and repositioned
+US Humvee(TOW armed) renamed to TOW Humvee
+Mi28 new sprite and top radar (arm) added
+Added BTR-90
+Attack helicopters cannon sound changed and changed main cannon ammunition to 20mm for more accuracy with reality.
+Attack helicopters guided missiles cannot shoot infantry now
+OH-1 removed cannon. Now cannot attack infantry
+Corrected language issue with M1283, BMD-4 and Ajax vehicles
+Added AAVP7 to USMC 
+Added Mineseepwer (can place/remove mines and repair ships) to all factions
+Fixed J-15, Su-33, MiG-29K cannot land on carrier with some Payloads
+Added A400M to UK, Spain, Germany, Turkey and France 
+Updated C-17 US/UK sprite shadowing
+New shadow for Xian H-6
+Added Y-20 to China and C-5 Galaxy to US
+Added YF-22 to US
+Airstrip Update price incresed for US, Russia and China
+Added gear to B-52
+M1128 description corrected
+Added Laser Defense building
+Ship cannon damage increased
+Increased hovercraft transport capacity
+Carriers ATG missiles can be intercepted
+SAM damage reduced
+Available deployable sonobuoys per chopper 1 before reload
+Improved movement for supply trucks so are more efficient now
+Solved exploit that allow to gather infinite resources from supply vehicles
+New radar building sprite
+Changed transport aircraft mechanic to regular RW so AI will be able to use them
+Added gate to use along with walls
+LAVs, BMP1/2 are amphibious now
+AMX56 turret sprite slight update
+Challenger 2 redrawn and added machine gunner on top, AMX56 turret sprite slight recoloring, M113's gunner sprite changed and scaled up, BMP's sprite slight improvement, BMD 4 sprite redrawing and turret scaled down to fit properly.
+Capturable builds can now be destroyed
+Added HEMTT supply vehicle to US limited to 2 at the moment
+Added Udaloy-class destroyer to Russia by Modvane 
+Updated Slava-Class sprite
+Updated turrets for Slava-class, added S-300 missile sprite, short range AA missiles, P-500 Bazalt missile replacing tomahawks, new cannon turret, 130mm cannons repositioned added 1 extra AK-630 and repositioning. Added torpedo tubes.
+ZW-19 sprite revised
+V-22 recolored cockpit glass
+Solved supplies spawn near HQs so trucks stayed below
+Limited minimum range for artilleries
+Carriers price increased
+Ticonderoga-class turrets redrawn for the ship to fit properly, added torpedoes and short range AA turret.
+Added shooting sound to missile turrets in Nimitz-class still need to revise the rest of the ships
+Fixed US Ah-64 cost no OIL (special thanks to COOL for the report)
+Added fuel usage to ground units
+Strategic bombers now can only attack buildings
+Fixed Ka-50 did not reload energy after firing rockets
+E-3 Sentry sprite slight change
+Added fuel usage to air unitsA
+dded Kc-130 Stratotanker to US
+Added IL-78 for Russia
+Updated AV-8B sprite and bombs added
+Added AV-8B to US
+Fixed F-35B had problems to land on carrier, code improved
+All helicopters can land on carriers now
+KJ-600 move sound corrected
+Added HY-6 and YU-20 to China
+Bombing capabilities of figthers slightly improved
+F-35B 2 payloads make now the plane to loose stealth hability
+Main F-35B armament changed to Air to Air stealth configuration
+Added GP external bombing configutarion to F-35B
+Integrated to the mod Udaloy II class
+Added fuel usage for Ships
+Added Oil Tanker for ship fuel resupply
+Fixed Su-33/ J-15 cannot attack ground nor return to carrier when RTB action was used
+Added ejection seats to all aircraft. Pilots refund 500$ when returned to HQ, Airstrip or Helipad.
+India,ROK and China drone airstrip drone sprite size corrected
+More Spanish displayed descriptions instead of English changed
+KJ-600 cannot land on carriers fixed
+Added new camo for Ukrainian Mi-17 gunship
+Eurocopter Tiger sprite recolored
+Aircraft carriers max build number limited depending on country
+Moved naval aircraft production from carriers to naval airstrips
+New F/A-18E sprite
+Frigates/Cruiser/Destroyers cannot build helos anymore but carry them
+New OPS building
+Barracks wreck corrected and deletion of common wreck and back sprites and moved to common to avoid redundancy of files
+Added update to barracks
+New heavy weapons barracks building
+U2, M-55 Sight range decreased
+Added SR-71, F-15 STOL/MTD, F-117(by Modvane slightly modified) and F-16XL
+Added B-1B Lancer
+Integrated last patch collabs to internal files
+Added Su-47 and Su-75 to Russia
+Updated build order for all engineer vehicles in the mod
+Added gravity usage to artillery/ mortars/ mlrs and ship cannons
+Added M2 Bradley and T-84 (by Frosty) to Ukraine
+Fixed damage of artillery and MLRS units, should be now be working fine
+Changed artillery packing ranges for AI
+Added Strategic airstrip to US,Russia and China
+Added Tactical airstrip (storage planes field) for the rest
+Fixed Stryker have infinite upgrades
+Moved most of heavy planes from US,Russia and China to strategic airfields
+Fix: US T2 barracks don't have rally point
+Added rally point option to Cold war factory
+Removed heli construction option from Independence-class
+Added Su-75 to Russian airfield
+Fixed balloons cannot be attacked
+Fixed Su-25 UTG cannot refuel at carriers
+BMP-3 is now anfibious
+
+10.04.23
+Tu-22 cannot attack ships while ASUW fixed
+Aircraft hapoons switched back to projectiles
+Fix: Balloon fuel usage removed, balloon jet sound removed, balloon ejection removed.
+Added Chinese drone airstrip to builders
+Fix: C-5 galaxy engine and wingtip effects wrong position
+Fix: Iranian airfield did not allow to pull planes from it
+Fix: Ka-29 transport bug
+Fix: Attack variants of UH-1 land on ground removed
+Fix: Japanese airfield did not allow to pull planes from it
+Tactical airfield changed to external storage up to 12 planes outside.
+Added tactical airfield to US, China and Russia
+
+1.1.24
+Tiger turrets repositioned
+German Tiger gun turret moved to a wing pod
+LAV-AT turret sound corrected
+Reverse speed for choppers added
+Removed fuel usage for everything except planes
+
+9.1.24
+Strategic bomber HP increased
+P-3 HP increased
+Challenger HP increased
+Added KC-130 for Japan
+Japanese UH-60 added fuel probe and external tanks update
+SAM defense changed for Eastern alinged countries
+SAM updated sprite (minor changes)
+Added TOS-1 to Russia
+Updated AN-12 sprite for Ukraine
+Minor fixes on Su-34 and new version Su-34M with extended arsenal
+Fixed Xian H-6 cannot attack ships on ASUW mode
+Increased airfields repairing capacity
+Updated Burke-Class sprite
+Added KC-130 to Argentina
+BM-30 sprite updated
+KW-2 corrected wreck sprite
+Type-16 corrected wreck sprite
+ZTL-09 corrected wreck sprite
+AJAX corrected wreck sprite
+Type-96 corrected wreck sprite
+TATA Kestrel corrected wreck sprite
+Stryker corrected wreck sprite
+M1283 corrected wreck sprite
+K808 corrected wreck sprite
+Added ZSU-23-4 Shilka for Ukraine, Russia, India, Iran, DPRK and Siria
+Added Leopard 1 and Gepard
+Replaced Tunguska by Gepard in Ukraine's factory
+KC-130 added to Germany, UK and France
+
+2.2.24
+Added F-111
+Hideouts are hidden now and can only be detected for destruction by UN units
+Added UN Quarters
+Terrorist now ******* *** **** ******* *** *******
+Added Mercenary Quarters
+Fix planes could land on cruisers
+Change; now Ordenance cannot be transported while deployed
+Change; now SPA cannot be transported while deployed
+Change; now MLRS units cannot be transported while deployed
+Added City neutral build 
+Changed spawn place of supplytrucks not to spawn under the HQ anymore
+Partially fixed; Neutral buildings overlapping when spawn issue
+Fix planes could not take off unless unloading from canadian and naval airstrips
+PGZ-95 price and HP increased
+PGZ-09 price and HP reduced, aa missiles reduced
+F-35C minor description fix
+UH-60 gatling turrets added ( Cal.50 in some factions)
+CH-47 (Fixed turrets and rear gunner added 
+Removed door gunner for japanese UH-60 when upgrading with fuel tanks
+Mil Mi-26 door gunners removed
+Fixed almost all transport helicopter door gunners and image added to turrets
+Added MH-60L and MH-47G to US
+MH-6 now needs Operations Center to be unlocked
+ZSU-57 firing range decreased
+Fix Heavy barracks displayed wrong sprite Germany 
+Added Tornado ADV to UK
+Fixed Kornet-D description
+Jeeps/MRAPs/trucks properly tagged
+Ground logistics/Ground/Sea units movement updated slightly
+Partial Fix Soviet Era Airstrip counted as Airstrip towards engineer building capability
+Added Merkava IIID and Merkava IV Barak update for Merkava IV. Merkava body sprite updated.
+Artillery and MLRS units can only attack unit in LOS
+Change Frigate Tomahawk launchers can only fire to spotted units
+Change Carrier AtG launchers can only fire to spotted units
+LOS changed for most of buildings
+Spyplanes and Ballons spot units for artillery and cruise missile attacks
+Return to base button added to helicopters
+B-2 HP reduced 
+Stinger teams range increased when deployed
+Fix Indian/Sirian/Iran heavy barracks showed wrong sprite
+Supply trucks/choppers can now be queued and it will be cancelled when max num reached
+Infantry Rifleman/SMAW squads removed and replaced with rifle squad
+New unit; Rifle squad (a squad that can be reinforced with soldiers of your choice between 3/5 options)
+Carrier use limited for AI too so won't be spamming those anymore
+Carrier based aircraft will only land on the proper carrier (eg. of how it was until now; F-14 landing on WASP-class)
+WASP-class will only admit AV-8 and F-35B to land on his deck (But this two will be able to land in a Nimitz-class)
+Navy fighters; land on carrier button added
+MBT's munitions changed according to cannon size
+MBT build time changed according to the tank BR in the mod
+Aircraft buildSpeeds changed
+Ship buildSpeeds modified
+Building buildSpeeds changed
+Small fix on one of the AI random shenanigans with infantry teams
+Small ai fix on barracks code
+Updated some SAM code related
+M1128 MGS changed cannon caliber to 105mm
+SuperTucano; replaced sidewinders with GP extra bombs
+New playable country; Brasil
+Added F-111 to cold war airstrip
+New units added K2PL, M1A1 FEP, M1A2 SEPV2/3, PT-91, K9PL, 2S1M, M270, BM-21, K239, M142, BWP-1, COUGAR, Oshkosh to Polish army
+Added Oliver Hazard Perry class (Sprite by Modvane)
+New playable country; Poland
+Added Himars, Caesar and M1A1 to Ukraine
+
+2.2.24
+Fixed: JAS-39 payload converto wrong unit
+Fixed: Mercs and UN got locked because inverted IP 
+Added flag decal to UN and Mercs
+
+5.2.24
+Fix: Infantry rifle squad cannot enter into transports
+Fix: Infantry rifle squad couldn't perform attackmove correctly
+Fixed F-111 cold war graphics and effects position
+Mineseepwer can repair ships faster now
+Updated Defensive artillery, Artillery, SPA and MLRS descriptions
+Updated Cruise missiles ships descriptions
+Fixed ZTZ-99 didn't appear at Chinese factory
+Spotted icon image updated
+Snipers spotting range increased when deployed
+New unit added 9K37 Buk to Russia, Ukraine, Siria, China, DPRK, Iran, India and Venezuela
+
+5.2.24
+Fixed infantry could not be directly attacked by planes or helicopters
+Fixed infantry rifle squads had multiple binoculars
+
+6.2.24
+Fix: Artillery shells kept flying after miss target
+Hideouts are visible again
+UN Quarters heli platform attachment position fixed
+Civilian trucks spawn time corrected
+
+7.2.24
+Heavy engineer vehicle recruitment from HQ added to Russia and China
+Increased aircraft gun projectile speed
+Added icon images to rifle squad upgrades
+Fix: Some transport and attack helicopters RTB button wasn't working when it where only helipads and no airfields
+Fix: SAM turrets coding error blocks them from shooting down enemies
+9K37 shooting code fix
+Hideouts can now be spotted for artillery
+Fix: Engineers, ships, jeeps and a few infantry units could not be spotted
+
+11.2.24
+Fix: Stealth drones could get attacked by SAM
+Supertucano wasn't listed in Brasil airfield.
+Added vertical gate
+Stryker M1126 description corrected
+Ship/submarine spotting range increased
+Fix: Tower defense couldn't be spotted
+Now walls ricochet bullets
+Fix: engineers, heavy engineers and Engineer teams couldn't repair certain vehicles
+Fix: wing shadow on Tornado, Tu-160, B-1, F-111 was overlapping wing wings and this looked darker
+Phalanx shoots faster
+Increased all projectile speeds of guns
+Fix:Insurgents spamming alot
+PartialFix:Insurgent units got stucked instead of patrolling
+Updated stinger missile effect and speed
+Reduced artillery areaRadius
+New defenses added: Stinger and AT-missile launcher
+
+20.2.24
+Added Sargeant and Medic to rifle squads
+Mortar accuracy increased
+Added M10 Booker, KA-6D
+Replaced M109 with ATMOS 2000 for Philippines Army
+Added ATMOS 2000 to Israel
+Infantry rifle squads separated into recrutable single individuals. Removed
+Javelin teams, Engineer teams and Medic teams and replaced by individual reclutable troops from Barracks T2. Spec Ops and  Stinger/TOW/Mortar/Sniper teams will continue as a whole for the moment
+Fix: ricochet bullet spotted troops
+Increased jeep, trucks and APC/IFV cargo capacity to hold the new amount of infantry
+Type-16: description and gun corrected
+KW2 Jupiter: description corrected
+ZTL-09 (tank destroyer variant) name changed to PTZ-09
+ZBL-09 wreck sprite corrected
+BMD-4 wreck sprite corrected
+BMP-3 wreck sprite corrected
+Increased MRAP cargo capacity to hold the new amount of infantry
+New units added to Cold War Warehouse: M48, M60, M113
+Corrected Insurgent jeep with rocket launcher description
+Warrior, Puma, Pizarro sprites minor recoloring
+M113/M113 AIFV and Scorpion from Philippines sprites minor recoloring
+Added LAV-300 FSV to Philippines
+Small corrections on IFV/APC/MCV descriptions
+Fix prisoners will go to HQ when taken to custody
+Strategic airfield capacity reduced and increased attachments by 2
+Landing at strategic airfields is only possible only for certain big planes
+Airstrip capacity increased from 3 to 8
+Fix: wing shadow on Tu-22 was overlapping wing wings and this looked darker
+Beriev A-50 radome sprite updated
+Added VBTP-MR Guaraní to Ukraine and Philippines
+New unit: Mortar 60mm
+Added LMG infantry and Grenadier
+Infantry sprites updated to contain more frames
+Stats adjustments on new infantry units
+Increased turnspeed of stingers
+Added early coding for Ranks to units
+M-10 Booker minor fix
+
+25.3.24
+UH-1Y, Mi-24/35/17 cargo space increased
+Artillery/AT cannons space needed increased
+Avenger range increased
+Added new Humvee variants
+Fix LAV-M could transport troops
+Zj-20 and EJDER YALCIN cargo space increased
+VBTP-MR Philippines turret size corrected
+HIMARS (green) Rocket rack centered
+TOW, Cal.50 and Stinger teams will not move while deploy action activation
+Fix: ADATS did not appeared at US factory
+Added removable roof to supply trucks for easier identification on load and empty
+Recolored Independence class sprite
+FA-50 and MIG-21 DPRK/SovietEra/Syria added missiles to its sprites
+IA58 payload changed to rockets and bombs payload added to sprite
+A-10A/C added armour: to be tested ingame
+J-15/16,S-3, SH-60 small sprite corrections
+A37B minor sprite aditions
+HQ-6 range increased
+Frigate/Destroyer/Cruiser sizes scaled down
+Minesweeper/Submarines sizes scaled down
+Patrol ships sizes scaled down
+Hovercraft sizes scaled down
+Recolored Ural Typhoon and SPM-3 sprites
+Added VDV to Russia (Improved troops and vehicles, like USMC)
+Added KamAZ Typhoon K-53949, Typhoon-VDV K-4386
+Supplies sprite recolored
+Added AT and AP mines
+Fix: Engineers could not destroy tank traps and barbed wire
+Now engineers can destroy land mines
+MRAPs are mine resistant now
+Replaced BTR-80 30mm cannon for 14.5mm MGS
+Added BTR-80A to Russia
+BTR-80 body slightly reworked
+Syrian docks price reduced; added minesweeper
+UK Rover, Ares and Ajax sprite recolored
+UN M113 cargo space increased
+Green M113 and ADATS recolored
+Tunguska and Pantsir cannon attack distance increased
+Bushmaster UK/JPN sprites renewed and recolored
+F35B could not land on WASP fixed
+Green Humvee recolored
+Spanish Uro VAMTAC recolored
+Fix: Brasilian Gepard in German factory
+Fix: Some artillery units only needed 1 transport slot
+
+31.3.2024
+Harbin Z9WA cargo increased
+Oliver Perry class sprite updated
+Cyclone Patrol boat recolored
+Fix: Sa'ar 4.5-class turret repositioned
+Fix: Transport helos turrets display bug while carried by ships fixed.
+Helicopters can be transported again by carriers.
+Added RTB carrier action to helos
+Added RTB actions to supply choppers
+Supply post description correction 
+Unit Flags decal won't show while having a parent
+Fix: SAM platforms could AIM targets without radar
+Fix: Supply helos could not be lock by radar
+Fix: Tunguska AA could not attack at max range
+Bomb life time reduced
+
+10.10.2024
+Russian Hover sprite update
+Tunguska turret and radar sprite updated
+ZW9A sprite updated and wreck corrected
+Fighters exhaust sprite updated
+Fix: British KC-130 converting to German one 
+Flag decal will only be showed when selected by any player
+JPN heavy barracks can now build stinger teams
+Fix SR-71 not showing at US airfield
+Now some US/RU aircraft will become obsolete when upgrading the airfield
+Updated TEP build sprite
+Added MiG-31K to Russian Federation
+Increased antiradar and hypersonic missiles speed and damage to increase effectivenes
+Tu-22M price increased
+TU-22M Kinzhal ASUW payload changed to Kinzhal
+9K720 missile damage and speed increased
+Single infantry HP increased
+SA-75 SAM price reduced
+Anti-ship defenses can only attack ships now
+Fix BUK platform didn't work properly due to a tag issue
+Fix Syrian Fuel depot update T3 switched to the Russian one
+Fix Utility helos show a MG at its center
+Rifleman and LMG sounds updated
+Projectile speeds increased
+Fix shotdown pilot did not have shooting sound
+
+
+20.05.25
+Reduced Fuel depot output 15->7  10->5  6->3
+Reduced Oil derrick output 17->9
+Regular playstyle chooser renamed to WaW factions
+Vodnik sprite updated
+Fix ricochet bullets showed on minimap 
+TAM sprite size reduced
+"UH-60 Armed Black Hawk" changed to "Armed Black Hawk" with distinction for rockets of AGM payload
+Fix Nimitz harpoon missiles can only attack other ships 
+Improvement on cruise missile turrets detection to lock on ships
+
+x.x.25
+PTZ-09/ZBD-04/ZBL-09 description fix
+Restored previous Fuel Depot oil output
+Minor sprite changes on several jeep/mrap windows
+AMX/Supertucano/FA-50/F-4 size changed
+
+
+
+
+x.x.24
+Reduced Fuel depot output 15->7  10->5  6->3
+Reduced Oil derrick output 17->9
+All aircraft removed
+All factory units removed
+All Helicopter units removed
+All Dock units removed except for Hovercrafts
+All light factory units removed
+Regular playstyle chooser renamed to WaW factions
+Added 2 new faction choosers; WaW Generals and WaW Generals East vs West
+Vodnik sprite updated
+Fix ricochet bullets showed on minimap 
+#_______________________________# 
+
+TO FIX: Tunguska long range, ranks scale ground air, fix transport turrets size on carriers
+
+TO DO: missile disengaging stealth, merc chem weapons and rocket arty, arreglar fuego de artilleria se pasa volando, helicopteros problema repostar y hacer boton volver helipuerto, OH-1 rockets pods, SOC-R boat US, CRRC US, HH-60M (Medevac), ch-46, f16arg
+
+Nimitz, Wasp, LH-61, Charles de Gaulle updated carrier mechanic
+
+#_______________________________# 
+
+
+Fixes to do: 
+@Gandalf sorry for bother can I suggest j31 for China
+Units: zsl-10 apc, m2020 tank DPRK, c295, Kiowa
+countries, egipto, serbia, polonia, pakistan,indonesia,brasil,taiwan
+
+
+31.3.24 Patch Re-download the files to be updated from the same link. @everyone
+
+https://drive.google.com/drive/folders/11Vfn42thWIDfQRwUuzlvBUKW_ZZcr5k2?usp=sharing
+
+31.3.2024
+Harbin Z9WA cargo increased
+Oliver Perry class sprite updated
+Cyclone Patrol boat recolored
+Fix: Sa'ar 4.5-class turret repositioned
+Fix: Transport helos turrets display bug while carried by ships fixed.
+Helicopters can be transported again by carriers.
+Added RTB carrier action to helos
+Added RTB actions to supply choppers
+Supply post description correction 
+Unit Flags decal won't show while having a parent
+Fix: SAM platforms could AIM targets without radar
+Fix: Supply helos could not be lock by radar
+Fix: Tunguska AA could not attack at max range
+Bomb life time reduced

@@ -1,0 +1,3192 @@
+[core]
+# Native unit-cap participation and existing AI limits are configured centrally.
+copyFrom: ROOT:config/unit_limits.template
+
+#BY GANDALF... FLY YOU FOOLS!!!
+
+#-----INFANTRY------
+
+[projectile_null]
+	#null
+	life: 0
+	speed: 30
+	drawSize: 0
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	areaDamage: 0
+	areaRadius: 0
+	lightSize: 0
+	explodeEffect:NONE
+
+[projectile_rifle]
+	#rifle
+	life: 40
+	speed: 8
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 7
+	areaRadius: 10
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1
+	mutator3_areaDamageMultiplier:1	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4
+	
+[projectile_rifleprone]
+	#rifleprone
+	life: 40
+	speed: 5
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 9
+	areaRadius: 11
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1
+	mutator3_areaDamageMultiplier:1	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4
+	
+[projectile_grenadelauncherinfantry]
+	#grenadelauncherinfantry
+	life: 40
+	speed: 5
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	initialUnguidedSpeedHeight:3
+	gravity:2
+	tags: gun
+	areaDamage: 22
+	areaRadius: 20
+	directDamage:8
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:building
+	mutator1_directDamageMultiplier:2.5
+	mutator1_areaDamageMultiplier:2.5	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2.7
+	mutator3_areaDamageMultiplier:2.7	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:1	
+	mutator4_areaDamageMultiplier:1	
+	mutator5_ifUnitWithTags:tank
+	mutator5_directDamageMultiplier:0.5
+	mutator5_areaDamageMultiplier:0.5	
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true	
+	
+#-----INFANTRY------
+[projectile_sniperrifle]
+	#sniperrifle
+	life: 80
+	speed: 10
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 150
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.1
+	mutator1_areaDamageMultiplier:0.1	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.1
+	mutator2_areaDamageMultiplier:0.1
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1
+	mutator3_areaDamageMultiplier:1	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.1	
+	mutator4_areaDamageMultiplier:0.1
+	
+[projectile_smaw]
+	#smaw
+	drawSize: 0.6
+	directDamage: 10
+	life: 80
+	turnSpeed:0	
+	speed: 0.1
+	targetSpeed: 8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 7
+	areaRadius: 20
+	tags: smaw
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.2		
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:4
+	mutator4_areaDamageMultiplier:4	
+	explodeOnEndOfLife:true	
+	
+[projectile_stinger]
+	#stinger
+	drawSize: 0.6
+	directDamage: 15
+	life: 240
+	speed: 0.1
+	targetSpeed: 6
+	turnSpeed:0.8
+	trailEffect: false
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 10
+	areaRadius: 20
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	retargetingInFlightSearchDelay:0.1	
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5	
+	explodeOnEndOfLife:true		
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	
+[projectile_javelin]
+	#javelin
+	drawSize: 0.6
+	directDamage: 15
+	life: 200
+	speed: 0.1
+	targetSpeed: 8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 20
+	tags: javelin
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.1
+	mutator3_areaDamageMultiplier:0.2	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:4	
+	mutator4_areaDamageMultiplier:4	
+	
+	explodeOnEndOfLife:true		
+	ballistic:true		
+	
+[projectile_cal50]
+	#cal50
+	life: 100
+	speed: 10
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7		
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4	
+
+[projectile_tow]
+	#tow
+	drawSize: 0.65
+	directDamage: 60
+	life: 140
+	speed: 0.1
+	targetSpeed: 8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 30
+	areaRadius: 20
+	tags: missile
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:6	
+	mutator1_areaDamageMultiplier:6
+	mutator2_ifUnitWithTags:infantry
+	mutator2_directDamageMultiplier:0.2
+	mutator2_areaDamageMultiplier:0.2
+	mutator3_ifUnitWithTags:vehicle
+	mutator3_directDamageMultiplier:7	
+	mutator3_areaDamageMultiplier:7
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:1
+	mutator4_areaDamageMultiplier:1	
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7	
+	image: ROOT:\common\tow.png	
+	
+#	ballistic:true
+		explodeOnEndOfLife:true	
+	
+
+[projectile_mortar]
+	#mortar
+	life: 250
+	speed: 5
+	drawSize: 0.7
+	hitSound: true
+	turnSpeed:0.1	
+	targetGround:true
+	targetGroundSpread: 12
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: mortar
+	areaDamage: 80
+	areaRadius: 15
+	#directDamage:60
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect: smallExplosion, smallExplosion
+	image: ROOT:\common\bala.png
+	initialUnguidedSpeedHeight:2.5
+	gravity:2
+	areaDamageNoFalloff: true
+	mutator1_ifUnitWithTags:building
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:5
+	mutator3_areaDamageMultiplier:5	
+	mutator4_ifUnitWithTags:tank
+	mutator4_directDamageMultiplier:1
+	mutator4_areaDamageMultiplier:1
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:1	
+	mutator4_areaDamageMultiplier:1	
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+
+	explodeEffect:CUSTOM:mortarsound
+	
+#-----JEEPS------	
+
+
+
+[projectile_cal50jeep]
+	#cal50jeep
+	life: 100
+	speed: 10
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7		
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4
+	
+	
+	
+#-----APCs------	
+
+
+
+[projectile_30mm]
+	#30
+	life: 100
+	speed: 3.5
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	directDamage:1
+	areaDamage: 10
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.6	
+	mutator1_areaDamageMultiplier:0.6	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:2
+	mutator2_areaDamageMultiplier:2	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:6
+	mutator3_areaDamageMultiplier:2		
+	mutator4_ifUnitWithTags:heli
+	mutator4_directDamageMultiplier:5
+	mutator4_areaDamageMultiplier:5	
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:0.6	
+	mutator5_areaDamageMultiplier:0.8
+	
+[projectile_cal50APC]
+	#cal50APC
+	life: 100
+	speed: 5
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7		
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4	
+	
+	
+[projectile_grenadelauncher]
+	#grenadelauncher40mm
+	life: 100
+	speed: 4
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 25
+	areaRadius: 15
+	directDamage:55
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:3.7
+	mutator2_areaDamageMultiplier:3.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2.7
+	mutator3_areaDamageMultiplier:2.7	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:1	
+	mutator4_areaDamageMultiplier:1	
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true		
+	
+
+
+[projectile_towAPC]
+	#towAPC
+	drawSize: 0.6
+	directDamage: 20
+	life: 240
+	speed: 0.1
+	targetSpeed: 3
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 10
+	areaRadius: 20
+	tags: missile
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.6	
+	mutator4_ifUnitWithTags:heli
+	mutator4_directDamageMultiplier:5
+	mutator4_areaDamageMultiplier:5		
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:3	
+	mutator4_areaDamageMultiplier:3
+	
+	explodeOnEndOfLife:true		
+	
+#-----MBTs------	
+
+
+
+[projectile_cal50MBT]
+	#cal50MBT
+	life: 100
+	speed: 10
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7	
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4
+
+[projectile_76MBT]
+	#76MBT
+	life: 80
+	speed: 12
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 50
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:15	
+	mutator1_areaDamageMultiplier:4	
+	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:20
+	mutator2_areaDamageMultiplier:5	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.5
+	mutator3_areaDamageMultiplier:0.5
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:10
+	mutator4_areaDamageMultiplier:5
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+
+[projectile_90MBT]
+	#90MBT
+	life: 80
+	speed: 12
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 90
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:20	
+	mutator1_areaDamageMultiplier:4	
+	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:20
+	mutator2_areaDamageMultiplier:5	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.5
+	mutator3_areaDamageMultiplier:0.5
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:10
+	mutator4_areaDamageMultiplier:5
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+
+[projectile_100MBT]
+	#100MBT
+	life: 80
+	speed: 12
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 110
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:20	
+	mutator1_areaDamageMultiplier:4	
+	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:20
+	mutator2_areaDamageMultiplier:5	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.5
+	mutator3_areaDamageMultiplier:0.5
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:10
+	mutator4_areaDamageMultiplier:5
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+
+[projectile_105MBT]
+	#105MBT
+	life: 80
+	speed: 12
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 130
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:25	
+	mutator1_areaDamageMultiplier:4	
+	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:25
+	mutator2_areaDamageMultiplier:5	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.5
+	mutator3_areaDamageMultiplier:0.5
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:15
+	mutator4_areaDamageMultiplier:5
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+
+[projectile_115MBT]
+	#115MBT
+	life: 80
+	speed: 12
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 150
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:25	
+	mutator1_areaDamageMultiplier:4	
+	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:25
+	mutator2_areaDamageMultiplier:5	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.5
+	mutator3_areaDamageMultiplier:0.5
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:15
+	mutator4_areaDamageMultiplier:5
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+	
+[projectile_120MBT]
+	#120MBT
+	life: 80
+	speed: 12
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 170
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:30	
+	mutator1_areaDamageMultiplier:4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:30
+	mutator2_areaDamageMultiplier:5	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.5
+	mutator3_areaDamageMultiplier:0.5
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:20
+	mutator4_areaDamageMultiplier:5
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+
+[projectile_125MBT]
+	#125MBT
+	life: 80
+	speed: 12
+	drawSize: 0.7
+	hitSound: false
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 190
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:30	
+	mutator1_areaDamageMultiplier:4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:30
+	mutator2_areaDamageMultiplier:5	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.5
+	mutator3_areaDamageMultiplier:0.5
+
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:20
+	mutator4_areaDamageMultiplier:5
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+
+
+
+	
+	
+#-----MLRS------	
+
+
+[projectile_rocketart]
+	#rocketart
+	drawSize: 0.6
+	targetGround:true
+	#turnSpeed:0
+	targetGroundSpread: 45
+	life: 350
+	speed: 0.1
+	targetSpeed: 5
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 40
+	tags: rocketart
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:2	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:3	
+	mutator4_areaDamageMultiplier:3	
+
+	image: ROOT:\common\rocket.png	
+	explodeOnEndOfLife:true		
+	explodeEffect: smallExplosion
+	alwaysVisibleInFog:true	
+	shouldRevealFog:true	
+
+	initialUnguidedSpeedHeight:2.5
+	gravity:1.5
+	areaDamageNoFalloff: true
+
+[projectile_rocketartburat]
+	#rocketartburat
+	drawSize: 0.6
+	targetGround:true
+	#turnSpeed:0
+	targetGroundSpread: 45
+	life: 350
+	speed: 0.1
+	targetSpeed: 5
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 60
+	tags: rocketart
+	mutator1_ifUnitWithTags:building
+	mutator1_directDamageMultiplier:6	
+	mutator1_areaDamageMultiplier:6	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:8
+	mutator2_areaDamageMultiplier:8	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:8
+	mutator3_areaDamageMultiplier:8	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:4	
+	mutator4_areaDamageMultiplier:3	
+	mutator5_ifUnitWithTags:tank
+	mutator5_directDamageMultiplier:2
+	mutator5_areaDamageMultiplier:1
+
+	image: ROOT:\common\rocket.png	
+	explodeOnEndOfLife:true		
+	explodeEffect: smallExplosion
+	alwaysVisibleInFog:true	
+	shouldRevealFog:true	
+
+	initialUnguidedSpeedHeight:2.5
+	gravity:1.5
+	areaDamageNoFalloff: true
+
+[projectile_ATACMS]
+	#rocketart
+	drawSize: 0.6
+	targetGround:true
+	#turnSpeed:0
+	targetGroundSpread: 45
+	life: 700
+	speed: 0.2
+	targetSpeed: 5
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 50
+	areaRadius: 60
+	tags: missileAtacms
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:2	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:3	
+	mutator4_areaDamageMultiplier:3	
+	
+	explodeOnEndOfLife:true		
+	explodeEffect: smallExplosion
+	image:ROOT:\common\ATACMS.png
+
+	initialUnguidedSpeedHeight:2.5
+	gravity:1.5
+	areaDamageNoFalloff: true
+
+[projectile_9K720]
+	#rocketart
+	drawSize: 0.8
+	targetGround:true
+	#turnSpeed:0
+	targetGroundSpread: 45
+	life: 700
+	speed: 0.2
+	targetSpeed: 8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 200
+	areaRadius: 90
+	tags: missileAtacms
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:2	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:3	
+	mutator4_areaDamageMultiplier:3	
+	
+	ballistic_height:200
+	ballistic_delaymove_height:180
+	ballistic:true	
+	explodeOnEndOfLife:true		
+	explodeEffect: smallExplosion
+	image:ROOT:\common\9K720.png
+
+	
+	
+#-----SPAA------	
+
+
+
+
+	
+[projectile_VulcanG]
+	#defensive gun AA
+	life: 100
+	speed: 15
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gunAA
+	areaDamage: 10
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:air
+	mutator2_directDamageMultiplier:2
+	mutator2_areaDamageMultiplier:2	
+
+
+
+[projectile_SAMSPAA]
+	#SAMSPAA
+	drawSize: 0.6
+	directDamage: 60
+	life: 240
+	speed: 0.1
+	turnSpeed:0.8
+	targetSpeed: 6
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 50
+	areaRadius: 30
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5
+	explodeOnEndOfLife:true	
+
+[projectile_SAMSPAAB]
+	#SAMSPAAB
+	drawSize: 0.8
+	image: ROOT:\common\pac3patriot.png
+	directDamage: 60
+	life: 240
+	speed: 0.1
+	targetSpeed: 6
+	turnSpeed:0.8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 60
+	areaRadius: 45
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5
+	explodeOnEndOfLife:true	
+
+[projectile_flak]
+	#Flak
+	life: 100
+	speed: 8
+	drawSize: 0.5
+	turnSpeed:0
+	hitSound: false
+	explodeOnEndOfLife:true	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gunAA
+	areaDamage: 8
+	areaRadius: 100
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeEffect:CUSTOM:flak
+	image: ROOT:\common\bala.png
+
+	mutator3_ifUnitWithTags:air
+	mutator3_directDamageMultiplier:10
+	mutator3_areaDamageMultiplier:10
+
+	disableLeadTargeting:true	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+
+	
+	
+#-----SPArt-----	
+
+
+
+
+	
+
+[projectile_SPACannon]
+	#SPACannon
+	life: 500
+	speed: 5
+	drawSize: 0.7
+	hitSound: true
+	#turnSpeed:0.1
+	targetGround:true
+	targetGroundSpread: 20
+	largeHitEffect: true
+	tags: arty
+	areaDamage: 80
+	areaRadius: 40
+	disableLeadTargeting:true
+	#directDamage:60
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect: smallExplosion, smallExplosion
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:building
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:2	
+	mutator4_ifUnitWithTags:tank
+	mutator4_directDamageMultiplier:1
+	mutator4_areaDamageMultiplier:1
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:1	
+	mutator4_areaDamageMultiplier:1	
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	explodeOnEndOfLife:true
+	alwaysVisibleInFog:false	
+	shouldRevealFog:true
+	initialUnguidedSpeedHeight:3
+	gravity:1.5
+	areaDamageNoFalloff: true
+
+	
+	
+#-----Carriers------	
+
+[projectile_SAMcarrier]
+	#SAMmissile
+	drawSize: 0.6
+	directDamage: 20
+	life: 400
+	speed: 0.1
+	targetSpeed: 3
+	turnSpeed:0.8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 20
+	areaRadius: 20
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+		
+
+
+[projectile_cal50carrier]
+	#cal50
+	life: 100
+	speed: 10
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4	
+
+
+
+[projectile_harpoon]
+	#harpoonspawner
+	life: 0
+	speed: 1
+	drawSize: 0.6
+	hitSound: false
+	spawnUnit:harpoon
+	invisible:true
+	largeHitEffect: false
+	tags: harpoon
+	explodeOnEndOfLife:true
+	image: none
+	directDamage:0
+	image:ROOT:\common\harpoon.png
+	explodeEffect:none
+	ballistic:false
+
+[projectile_harpoonOLD]
+	#harpoonOLD
+	drawSize: 0.8
+	directDamage: 25
+	life: 500
+	speed: 0.1
+	targetSpeed: 3
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 70
+	areaRadius: 50
+	tags: cruise
+	explodeOnEndOfLife:true	
+	image:ROOT:\common\harpoon.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:2	
+	mutator1_areaDamageMultiplier:2
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.6
+
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:6
+	mutator4_areaDamageMultiplier:6
+
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:1
+	mutator5_areaDamageMultiplier:1	
+	
+	ballistic:true
+		
+[projectile_shrike]
+	#shrike
+	drawSize: 0.8
+	directDamage: 200
+	life: 500
+	speed: 4
+	targetSpeed: 12
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 90
+	areaRadius: 20
+	tags: cruise
+	explodeOnEndOfLife:true	
+	image:ROOT:\common\shrike.png
+
+	mutator1_ifUnitWithTags:building
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5	
+	
+	
+	
+	
+	
+#-----Patrol Boat------	
+
+
+[projectile_SAMpatrol]
+	#SAMpatrol
+	drawSize: 0.6
+	directDamage: 20
+	life: 400
+	speed: 0.1
+	targetSpeed: 3
+	turnSpeed:0.8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 20
+	areaRadius: 20
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+
+
+[projectile_cal50Patrol]
+	#cal50Patrol
+	life: 100
+	speed: 10
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4	
+
+
+
+
+
+[projectile_cannonpatrol]
+	#cannonpatrol
+	life: 400
+	speed: 7
+	drawSize: 0.8
+	hitSound: false
+	turnSpeed:0.1
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 40
+	areaRadius: 20
+	directDamage:40
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:10
+	mutator4_areaDamageMultiplier:10
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:4.7	
+	mutator5_areaDamageMultiplier:4.7		
+
+	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	initialUnguidedSpeedHeight:1.5
+	gravity:1
+	areaDamageNoFalloff: true	
+
+
+
+[projectile_harpoonpatrol]
+	#harpoonpatrol
+	drawSize: 0.6
+	directDamage: 25
+	life: 700
+	speed: 0.1
+	targetSpeed: 3
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 25
+	areaRadius: 20
+	tags: cruise
+	explodeOnEndOfLife:true	
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.6
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:6
+	mutator4_areaDamageMultiplier:6	
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:1
+	mutator5_areaDamageMultiplier:1		
+
+
+
+
+
+
+
+	
+	
+#-----Submarines------	
+
+
+
+[projectile_torpedosub]
+#torpedosub
+directDamage: 40
+life: 500
+speed: 0.2
+targetSpeed: 1.6
+drawSize: 0.7
+color: #1E1E96
+trailEffect: true
+largeHitEffect: true
+
+deflectionPower: -1
+	image: ROOT:\common\torpedo.png
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:10
+	mutator4_areaDamageMultiplier:10
+	
+	mutator5_ifUnitWithTags:seamine
+	mutator5_directDamageMultiplier:5
+	mutator5_areaDamageMultiplier:5
+
+drawUnderUnits:true
+
+
+
+
+	
+	
+#-----Cruisers------	
+
+[projectile_cal50cruiser]
+	#cal50cruiser
+	life: 100
+	speed: 10
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 3
+	areaRadius: 8
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:2	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.4	
+	mutator4_areaDamageMultiplier:0.4	
+
+
+
+
+[projectile_cannoncruiser]
+	#cannoncruiser
+	life: 400
+	speed: 10
+	drawSize: 0.8
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 60
+	areaRadius: 20
+	directDamage:50
+	lightSize: 0.2
+	lightColor: #ffcc00
+	explodeOnEndOfLife:true
+	explodeEffect:smallExplosion
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:6
+	mutator3_areaDamageMultiplier:3
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:10
+	mutator4_areaDamageMultiplier:10
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:5
+	mutator5_areaDamageMultiplier:5	
+	initialUnguidedSpeedHeight:1.5
+	gravity:1
+	areaDamageNoFalloff: true	
+	trailEffect:CUSTOM:trail
+	trailEffectRate:2
+	
+[projectile_SAMcruiser]
+	#SAMcruiser
+	drawSize: 0.8
+	directDamage: 30
+	life: 240
+	speed: 0.1
+	targetSpeed: 5
+	turnSpeed:0.8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 30
+	areaRadius: 20
+	image: ROOT:\common\aim120.png		
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	explodeOnEndOfLife:true	
+
+
+[projectile_Hyper]
+	#Hyper
+	drawSize: 0.8
+	directDamage: 200
+	life: 1500
+	hitSound: true
+	speed: 4
+	targetSpeed: 16
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage:70
+	areaRadius: 40
+	tags: stealthcruise
+    image:ROOT:\common\kinzhal.png	
+	explodeOnEndOfLife:true	
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:6	
+	mutator1_areaDamageMultiplier:6
+	mutator2_ifUnitWithTags:infantry
+	mutator2_directDamageMultiplier:1	
+	mutator2_areaDamageMultiplier:1
+	mutator3_ifUnitWithTags:vehicle
+	mutator3_directDamageMultiplier:6	
+	mutator3_areaDamageMultiplier:6	
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:2
+	mutator4_areaDamageMultiplier:2	
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:6
+	mutator5_areaDamageMultiplier:6
+	
+	
+	autoTargetingOnDeadTarget:true
+	alwaysVisibleInFog:true
+	shouldRevealFog:true
+	ballistic:false	
+		
+[projectile_tomahawk]
+	#tomahawk
+	drawSize: 0.9
+	directDamage: 50
+	life: 1000
+	speed: 0.1
+	targetSpeed: 2
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage:50
+	areaRadius: 30
+	tags: cruise,tomahawk
+	explodeOnEndOfLife:true	
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:10
+	mutator3_areaDamageMultiplier:5
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:6
+	mutator4_areaDamageMultiplier:6
+	mutator5_ifUnitWithTags:building
+	mutator5_directDamageMultiplier:8
+	mutator5_areaDamageMultiplier:5
+	mutator6_ifUnitWithTags:apc
+	mutator6_directDamageMultiplier:4
+	mutator6_areaDamageMultiplier:4	
+	
+	
+	autoTargetingOnDeadTarget:true
+	alwaysVisibleInFog:true
+	shouldRevealFog:true
+	
+	ballistic:true	
+	image:ROOT:\common\tomahawkW.png
+	
+[projectile_tomahawspawner]
+	#tomahawspawner
+	life: 1
+	speed: 1
+	drawSize: 0.6
+	hitSound: false
+	spawnUnit:tomahawk
+	invisible:true
+	largeHitEffect: false
+	tags: tomahawk
+	explodeOnEndOfLife:true
+	image: none
+	directDamage:0
+	explodeEffect:none
+	ballistic:true
+	
+[projectile_bazaltspawner]
+	#bazaltspawner
+	life: 1
+	speed: 1
+	drawSize: 0.6
+	hitSound: false
+	spawnUnit:bazalt
+	invisible:true
+	largeHitEffect: false
+	tags: tomahawk
+	explodeOnEndOfLife:true
+	image: none
+	directDamage:0
+	explodeEffect:none
+
+[projectile_harpoondamage]
+	#harpoondamage
+	life: 500
+	speed: 10
+	drawSize: 0.6
+	hitSound: true
+	invisible:true	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: tomahawk
+	explodeOnEndOfLife:true
+	image: none
+	areaDamage: 25
+	areaRadius: 20
+	directDamage:30
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3	
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:5
+	mutator4_areaDamageMultiplier:5
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+
+[projectile_tomahawkpr]
+	#tomahawkpr
+	life: 500
+	speed: 10
+	drawSize: 0.6
+	hitSound: true
+	invisible:true	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: tomahawk
+	explodeOnEndOfLife:true
+	image: none
+	areaDamage: 100
+	areaRadius: 100
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3	
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:5
+	mutator4_areaDamageMultiplier:5
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+		
+[projectile_seamine]
+	#seamine
+	life: 500
+	speed: 10
+	drawSize: 0.6
+	hitSound: true
+	invisible:true	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: seamine
+	explodeOnEndOfLife:true
+	image: none
+	areaDamage: 200
+	areaRadius: 200
+	directDamage:205
+	explodeEffect:smallExplosion
+
+
+	mutator1_ifUnitWithTags:building
+	mutator1_directDamageMultiplier:5
+	mutator1_areaDamageMultiplier:5
+	
+	mutator2_ifUnitWithTags:ship
+	mutator2_directDamageMultiplier:7
+	mutator2_areaDamageMultiplier:7
+
+[projectile_mineat]
+	#mineat
+	life: 500
+	speed: 10
+	drawSize: 0.6
+	hitSound: true
+	invisible:true	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: seamine
+	explodeOnEndOfLife:true
+	image: none
+	areaDamage: 200
+	areaRadius: 10
+	directDamage:205
+	explodeEffect:smallExplosion
+
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:5
+	mutator1_areaDamageMultiplier:5
+	
+	mutator2_ifUnitWithTags:vehicle, apc
+	mutator2_directDamageMultiplier:7
+	mutator2_areaDamageMultiplier:7	
+	
+	mutator3_ifUnitWithTags: mrap
+	mutator3_directDamageMultiplier:0.1
+	mutator3_areaDamageMultiplier:0.1		
+
+[projectile_mineap]
+	#mineap
+	life: 500
+	speed: 10
+	drawSize: 0.6
+	hitSound: true
+	invisible:true	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: seamine
+	explodeOnEndOfLife:true
+	image: none
+	areaDamage: 200
+	areaRadius: 10
+	directDamage:205
+	explodeEffect:smallExplosion
+	
+#-----Heli weaponry------	
+
+
+[projectile_cal50trans]
+	#cal50trans
+	life: 100
+	speed: 10
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 20
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:2
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.7
+	mutator4_areaDamageMultiplier:0.7
+	
+[projectile_gatlingheli]
+	#gatlingheli
+	life: 80
+	speed: 15
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 2
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:20
+	mutator3_areaDamageMultiplier:5
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.7
+	mutator4_areaDamageMultiplier:0.7
+	
+[projectile_torpedoheli]
+	#torpedoheli
+	directDamage: 40
+	life: 400
+	speed: 0.2
+	targetSpeed: 1.6
+	drawSize: 0.7
+	color: #1E1E96
+	trailEffect: true
+	largeHitEffect: true
+
+	deflectionPower: -1
+	image: ROOT:\common\torpedo.png
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:10
+	mutator4_areaDamageMultiplier:10
+	
+	mutator5_ifUnitWithTags:seamine
+	mutator5_directDamageMultiplier:5
+	mutator5_areaDamageMultiplier:5
+	
+	explodeOnEndOfLife:true
+	drawUnderUnits:true	
+
+[projectile_penguin]
+	#penguin
+	drawSize: 0.75
+	directDamage: 25
+	life: 500
+	speed: 0.1
+	targetSpeed: 4
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 25
+	areaRadius: 20
+	tags: cruise
+	explodeOnEndOfLife:true	
+	image:ROOT:\common\penguin.png
+
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.6
+
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:7
+	mutator4_areaDamageMultiplier:6
+
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:1
+	mutator5_areaDamageMultiplier:1	
+	
+	ballistic:false
+
+[projectile_20mmHeli]
+	#20mmHeli
+	life: 100
+	speed: 8
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 3
+	areaRadius: 8
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:5
+	mutator3_areaDamageMultiplier:5	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.7
+	mutator4_areaDamageMultiplier:0.7	
+	
+[projectile_30mmHeli]
+	#30mmHeli
+	life: 100
+	speed: 6.5
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:5
+	mutator3_areaDamageMultiplier:5	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:0.7
+	mutator4_areaDamageMultiplier:0.7		
+
+[projectile_hellfire]
+	#hellfire
+	drawSize: 0.7
+	directDamage: 30
+	life: 150
+	speed: 0.1
+	targetSpeed: 3
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 20
+	image: ROOT:\common\Hellfire.png		
+	tags: missile
+	
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:6	
+	mutator1_areaDamageMultiplier:6
+	mutator2_ifUnitWithTags:infantry
+	mutator2_directDamageMultiplier:0.7	
+	mutator2_areaDamageMultiplier:0.7
+	mutator3_ifUnitWithTags:vehicle
+	mutator3_directDamageMultiplier:7	
+	mutator3_areaDamageMultiplier:7
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:2
+	mutator4_areaDamageMultiplier:2	
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7	
+	
+	
+#	ballistic:true
+		explodeOnEndOfLife:true	
+
+
+[projectile_rocketHeli]
+	#rocketHeli
+	drawSize: 0.6
+	turnSpeed:0
+	targetGround:true
+	targetGroundSpread: 10
+	life: 100
+	speed: 0.1
+	targetSpeed: 8
+	trailEffect: true
+	largeHitEffect: false
+	
+	frame: 4
+	areaDamage: 20
+	areaRadius: 40
+	tags: rocket
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:4
+	mutator3_areaDamageMultiplier:1	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:4
+	mutator4_areaDamageMultiplier:4
+	explodeOnEndOfLife:true	
+	image: ROOT:\common\rocket.png
+
+		
+
+	
+	
+#-----AIR Units weapons------	
+
+
+
+[projectile_gunsF]
+	#gunsF
+	life: 100
+	speed: 16
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gunAA
+	areaDamage: 3
+	areaRadius: 8
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.8
+	mutator1_areaDamageMultiplier:0.8	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:1
+	mutator4_areaDamageMultiplier:1
+
+	
+	disableLeadTargeting:true
+	
+	
+[projectile_gunsAttaker]
+	#gunsAttaker
+	life: 100
+	speed: 16
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 10
+	#lightSize: 0.2
+	#lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.8
+	mutator1_areaDamageMultiplier:0.8	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:10
+	mutator3_areaDamageMultiplier:5	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:1
+	mutator4_areaDamageMultiplier:1
+
+	
+	disableLeadTargeting:true	
+
+[projectile_gunsAttakerWings]
+	#gunsAttakerWings
+	life: 100
+	speed: 16
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 3
+	areaRadius: 8
+	#lightSize: 0.2
+	#lightColor: #ffcc00
+	explodeEffect:NONE
+	image: ROOT:\common\bala4.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.8
+	mutator1_areaDamageMultiplier:0.8	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:5
+	mutator3_areaDamageMultiplier:5	
+	mutator4_ifUnitWithTags:apc
+	mutator4_directDamageMultiplier:1
+	mutator4_areaDamageMultiplier:1	
+	disableLeadTargeting:true
+	
+[projectile_SidewinderAttaker]
+	#SidewinderAttaker
+	drawSize: 0.7
+	directDamage: 30
+	life: 140
+	speed: 6
+	turnSpeed:1
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 20
+	image: ROOT:\common\aim9sidewinder.png	
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:heli
+	mutator2_directDamageMultiplier:3	
+	mutator2_areaDamageMultiplier:3
+	
+		explodeOnEndOfLife:true
+
+
+	
+[projectile_sidewinder]
+	#sidewinderFighter
+	drawSize: 0.7
+	directDamage: 30
+	life: 140
+	speed: 6
+	turnSpeed:1
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 20
+	image: ROOT:\common\aim9sidewinder.png	
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:heli
+	mutator2_directDamageMultiplier:3	
+	mutator2_areaDamageMultiplier:3
+	
+		explodeOnEndOfLife:true
+
+
+[projectile_sparrow]
+	#sparrow
+	drawSize: 0.8
+	directDamage: 60
+	life: 240
+	speed: 6
+	turnSpeed:0.8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 30
+	areaRadius: 25
+	image: ROOT:\common\aim7.png	
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:4	
+	mutator1_areaDamageMultiplier:4	
+	mutator2_ifUnitWithTags:heli
+	mutator2_directDamageMultiplier:4	
+	mutator2_areaDamageMultiplier:4
+	
+		explodeOnEndOfLife:true
+
+[projectile_r33]
+	#r33
+	drawSize: 0.8
+	directDamage: 80
+	life: 600
+	speed: 12
+	turnSpeed:1.8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 30
+	areaRadius: 25
+	image: ROOT:\common\aim7.png	
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:4	
+	mutator1_areaDamageMultiplier:4	
+	mutator2_ifUnitWithTags:heli
+	mutator2_directDamageMultiplier:4	
+	mutator2_areaDamageMultiplier:4
+	
+		explodeOnEndOfLife:true
+
+[projectile_lrasm]
+	#lrasm
+	drawSize: 0.9
+	directDamage: 50
+	life: 1500
+	hitSound: true
+	speed: 0.1
+	targetSpeed: 2
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage:70
+	areaRadius: 40
+	tags: cruise,tomahawk
+	explodeOnEndOfLife:true	
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:5	
+	mutator1_areaDamageMultiplier:5	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.6
+	mutator4_ifUnitWithTags:ship
+	mutator4_directDamageMultiplier:6
+	mutator4_areaDamageMultiplier:6
+	mutator5_ifUnitWithTags:building
+	mutator5_directDamageMultiplier:3
+	mutator5_areaDamageMultiplier:3
+	mutator6_ifUnitWithTags:apc
+	mutator6_directDamageMultiplier:4
+	mutator6_areaDamageMultiplier:4	
+	
+	
+	autoTargetingOnDeadTarget:true
+	alwaysVisibleInFog:true
+	shouldRevealFog:true
+	
+	ballistic:true	
+	image:ROOT:\common\lrasm.png
+
+	
+[projectile_groundmisF]		
+#groundmisF
+	drawSize: 0.6
+	directDamage: 30
+	life: 100
+	speed: 0.1
+	targetSpeed: 6
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 20
+	tags: missile
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.6			
+	mutator4_ifUnitWithTags:heli
+	mutator4_directDamageMultiplier:4
+	mutator4_areaDamageMultiplier:4				
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:4
+	mutator5_areaDamageMultiplier:4
+	
+	explodeOnEndOfLife:true
+
+
+[projectile_Maverick]
+	#Maverick
+	drawSize: 0.75
+	directDamage: 30
+	life: 140
+	speed: 0.1
+	targetSpeed: 8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 15
+	areaRadius: 20
+	image: ROOT:\common\maverick.png	
+	tags: missile
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:6	
+	mutator1_areaDamageMultiplier:6
+	mutator2_ifUnitWithTags:infantry
+	mutator2_directDamageMultiplier:1	
+	mutator2_areaDamageMultiplier:1
+	mutator3_ifUnitWithTags:vehicle
+	mutator3_directDamageMultiplier:6	
+	mutator3_areaDamageMultiplier:6	
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:2
+	mutator4_areaDamageMultiplier:2	
+	mutator5_ifUnitWithTags:apc
+	mutator5_directDamageMultiplier:6
+	mutator5_areaDamageMultiplier:6
+	
+	ballistic:true
+		explodeOnEndOfLife:true	
+
+
+
+
+	
+[projectile_bombwest]
+	#bombwest
+	life: 210
+	speed: 1.2
+	drawSize: 0.6
+	hitSound: true
+	turnSpeed:0.1
+	targetGround:true
+	targetGroundSpread: 30
+	largeHitEffect: true
+	deflectionPower: -1
+	tags: bomb
+	explodeOnEndOfLife:true
+	image: ROOT:\common\mk82.png
+	areaDamage: 50
+	areaRadius: 40
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3	
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:5
+	mutator4_areaDamageMultiplier:5
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+
+[projectile_gbu12]
+	#gbu12
+	life: 500
+	speed: 1.4
+	drawSize: 0.6
+	hitSound: true
+	#turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: bomb
+	explodeOnEndOfLife:true
+	image: ROOT:\common\gbu12.png
+	areaDamage: 70
+	areaRadius: 50
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3	
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:5
+	mutator4_areaDamageMultiplier:5
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+
+[projectile_bombEast]
+	#bombeast
+	life: 210
+	speed: 1.2
+	drawSize: 0.6
+	hitSound: true
+	turnSpeed:0.1
+	targetGround:true
+	targetGroundSpread: 30
+	largeHitEffect: true
+	deflectionPower: -1
+	tags: bomb
+	explodeOnEndOfLife:true
+	image: ROOT:\common\bombeast.png
+	areaDamage: 50
+	areaRadius: 40
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:5	
+	mutator4_areaDamageMultiplier:5
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+	
+[projectile_oldbombeast]
+	#oldbombeast
+	life: 210
+	speed: 1.2
+	drawSize: 0.6
+	hitSound: true
+	turnSpeed:0.1
+	targetGround:true
+	targetGroundSpread: 30
+	largeHitEffect: true
+	deflectionPower: -1
+	tags: bomb
+	explodeOnEndOfLife:true
+	image: ROOT:\common\OLDbombeast.png
+	areaDamage: 50
+	areaRadius: 40
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:5	
+	mutator4_areaDamageMultiplier:5
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7	
+	
+[projectile_napalm]
+	#napalm
+	life: 300
+	speed: 1
+	drawSize: 0.6
+	hitSound: true
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 20
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: bomb
+	explodeOnEndOfLife:true
+	image: ROOT:\common\mark77.png
+	areaDamage: 50
+	areaRadius: 40
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:2.4	
+	mutator1_areaDamageMultiplier:2.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:3.7
+	mutator2_areaDamageMultiplier:3.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:4.7
+	mutator3_areaDamageMultiplier:4.7	
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:2.4	
+	mutator4_areaDamageMultiplier:2.4
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+	
+	spawnUnit:napalm*1
+
+#-----Strategic_Bombers------	
+
+[projectile_bombwestST]
+	#bombwestST
+	life: 500
+	speed: 0.7
+	drawSize: 0.6
+	hitSound: true
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 30
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: bomb
+	explodeOnEndOfLife:true
+	image: ROOT:\common\mk82.png
+	areaDamage: 50
+	areaRadius: 50
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3	
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:8	
+	mutator4_areaDamageMultiplier:10
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+
+[projectile_bombEastST]
+	#bombeastST
+	life: 500
+	speed: 0.7
+	drawSize: 0.6
+	hitSound: true
+	turnSpeed:0	
+	targetGround:true
+	targetGroundSpread: 30
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: bomb
+	explodeOnEndOfLife:true
+	image: ROOT:\common\bombeast.png
+	areaDamage: 50
+	areaRadius: 40
+	directDamage:105
+	explodeEffect:smallExplosion
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:3.4	
+	mutator1_areaDamageMultiplier:3.4	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4.7
+	mutator2_areaDamageMultiplier:4.7	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:2
+	mutator3_areaDamageMultiplier:3
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:8	
+	mutator4_areaDamageMultiplier:10
+	
+	mutator5_ifUnitWithTags:ship
+	mutator5_directDamageMultiplier:7
+	mutator5_areaDamageMultiplier:7
+
+#-----Strategic_Bombers------	
+
+
+#-----Gunship------
+[projectile_spookygun]
+	#spookygun
+	life: 100
+	speed: 16
+	drawSize: 0.6
+	hitSound: false
+	
+	targetGround:true
+	targetGroundSpread: 20
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 20
+	areaRadius: 25
+	lightColor: #fe5703	
+	explodeEffect:NONE
+	image:ROOT:\common\bala.png
+
+	mutator1_ifUnitWithTags:tank
+	mutator1_directDamageMultiplier:0.8
+	mutator1_areaDamageMultiplier:0.8	
+
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:1
+	mutator2_areaDamageMultiplier:1	
+
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:1.7
+	mutator3_areaDamageMultiplier:1.7	
+
+	mutator4_ifUnitWithTags:building
+	mutator4_directDamageMultiplier:0.8
+	mutator4_areaDamageMultiplier:0.8
+	
+	mutator5_ifUnitWithTags:air
+	mutator5_directDamageMultiplier:2
+	mutator5_areaDamageMultiplier:2
+	
+	mutator6_ifUnitWithTags:ship
+	mutator6_directDamageMultiplier:1
+	mutator6_areaDamageMultiplier:1	
+
+	#trailEffect:CUSTOM:spookytrail
+	#trailEffectRate:0.7	
+
+#-----Gunship------	
+	
+#-----Electromagnetic weaponry------	
+
+
+
+
+
+[projectile_emp]
+	#EM
+	life: 150
+	speed: 6
+	drawSize: 0
+	hitSound: false
+	instant:true
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: 10
+	tags: EW
+	areaDamage: 5
+	areaRadius: 5
+
+	explodeEffect:CUSTOM:lightningShock
+
+
+
+
+
+
+
+
+
+	
+	
+#-----Defenses------	
+
+
+[projectile_gunAADef]
+	#defensive gun AA
+	life: 100
+	speed: 16
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 10
+	areaRadius: 20
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:air
+	mutator2_directDamageMultiplier:2
+	mutator2_areaDamageMultiplier:2
+leadTargetingSpeedCalculation:10	
+
+
+[projectile_gunDef]
+	#defensive gun
+	life: 100
+	speed: 10
+	drawSize: 0.6
+	hitSound: false
+	turnSpeed:0	
+	targetGround:false
+	targetGroundSpread: 0
+	largeHitEffect: false
+	deflectionPower: -1
+	tags: gun
+	areaDamage: 6
+	areaRadius: 8
+	lightSize: 0.2
+	lightColor: #fe5703
+	explodeEffect:NONE
+	image: ROOT:\common\bala.png
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:0.4	
+	mutator1_areaDamageMultiplier:0.4	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:0.7
+	mutator2_areaDamageMultiplier:0.7	
+	
+	
+[projectile_missileDef]
+	#missile
+	drawSize: 0.6
+	directDamage: 20
+	life: 240
+	speed: 0.1
+	targetSpeed: 8
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 7
+	areaRadius: 20
+	tags: rocket
+	mutator1_ifUnitWithTags:tank,building
+	mutator1_directDamageMultiplier:3	
+	mutator1_areaDamageMultiplier:3	
+	mutator2_ifUnitWithTags:vehicle
+	mutator2_directDamageMultiplier:4
+	mutator2_areaDamageMultiplier:4	
+	mutator3_ifUnitWithTags:infantry
+	mutator3_directDamageMultiplier:0.2
+	mutator3_areaDamageMultiplier:0.6
+
+
+
+[projectile_sam]
+	#sam
+	drawSize: 0.8
+	directDamage:500
+	life: 600
+	speed: 0.1
+	targetSpeed: 10
+	turnSpeed:0.7
+	trailEffect: true
+	largeHitEffect: false
+	frame: 4
+	areaDamage: 30
+	areaRadius: 25
+	tags: missileAA
+	retargetingInFlight:true
+	retargetingInFlightSearchOnlyTags:flare
+	mutator1_ifUnitWithTags:air
+	mutator1_directDamageMultiplier:4	
+	mutator1_areaDamageMultiplier:4	
+	mutator2_ifUnitWithTags:heli
+	mutator2_directDamageMultiplier:4	
+	mutator2_areaDamageMultiplier:4
+	image: ROOT:\common\sam.png
+	explodeOnEndOfLife:true
+
+
+
+
+
+[projectile_satellitespawner]
+	#satellitespawner
+	life: 1
+	instant:true
+	speed: 1
+	drawSize: 0.6
+	hitSound: false
+	spawnUnit:satellite
+	invisible:true
+	largeHitEffect: false
+	tags: satellite
+	explodeOnEndOfLife:false
+	image: none
+	directDamage:0
+	explodeEffect:none
+
+
+
+
+[projectile_ERA]
+	#era
+	life: 80
+	speed: 100
+	drawSize: 0.1
+	hitSound: false
+	targetGround:false
+	targetGroundSpread: 0
+	deflectionPower: -10
+	tags: era
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0
+	explodeEffect:NONE
+
+
+[projectile_wall]
+	#wall
+	life: 80
+	speed: 100
+	drawSize: 0.1
+	hitSound: false
+	targetGround:false
+	targetGroundSpread: 0
+	deflectionPower: -10
+	tags: wall
+	areaDamage: 10
+	areaRadius: 10
+	lightSize: 0
+	explodeEffect:NONE
+	spawnUnit:ricochet_bullet
+	
+	
+#-----Effects------	
+
+[effect_shoot]
+life:200
+total_frames: 1
+animateFrameStart:0
+animateFrameEnd:0
+image: ROOT:\common\Bandit.png
+scaleTo: 0.8
+scaleFrom: 0.8
+showInFog:true
+alwayStartDirAtZero:true
+liveAfterAttachedDies:false
+attachedToUnit:true
+
+[effect_sam]
+life:200
+total_frames: 1
+animateFrameStart:0
+animateFrameEnd:0
+image: ROOT:\common\SAMad.png
+scaleTo: 0.8
+scaleFrom: 0.8
+showInFog:true
+alwayStartDirAtZero:true
+liveAfterAttachedDies:false
+attachedToUnit:true
+
+[effect_trail]
+			
+	createWhenZoomedOut: false
+	priority:low
+	xOffsetRelative:0
+	yOffsetRelative:0
+	image: ROOT:\common\trailNoColorLarge.png
+	life: 35
+	fadeOut: true
+	attachedToUnit: false
+	fadeInTime:1
+	scaleFrom: 0.5
+	scaleTo: 0.5
+	alpha: 0.5
+	drawUnderUnits:true
+	#ySpeedRelative:0.2
+	
+
+[effect_spot]
+life:200
+total_frames: 1
+animateFrameStart:0
+animateFrameEnd:0
+image: ROOT:\common\spotted.png
+scaleTo: 0.8
+scaleFrom: 0.8
+showInFog:true
+alwayStartDirAtZero:true
+liveAfterAttachedDies:false
+attachedToUnit:true	
+	
+
+[effect_lightningShock]
+life: 300
+	#alsoEmitEffects:CUSTOM:lightningShock3
+#yOffsetRelative:-10
+#xOffsetRelative:-15
+hOffset: -10
+dirOffset: 0
+scaleFrom: 0.3
+scaleTo: 0.3
+fadeInTime: 0
+delayedStartTimer:13
+fadeOut: false
+#yOffsetRelative:
+attachedToUnit: false
+alwayStartDirAtZero:true
+
+image: ROOT:\common\LightningBurstFRBlue.png
+total_frames: 6
+animateFrameStart: 0
+animateFrameEnd: 5
+animateFramePingPong: false
+animateFrameSpeed: 0.4			
+	
+	
+	
+[resource_localflares]
+displayName: Flares
+displayNameShort: Flares
+priority: 5
+displayColor: #fbff00	
+
+[resource_localsmoke]
+displayName: Smoke
+displayNameShort: Smoke
+priority: 4
+displayColor: #fbff00	
+	
+[effect_flak]
+	life: 90
+
+
+	hOffset: 0
+	dirOffset: 0
+	scaleFrom: 0.5
+	scaleTo: 2
+	fadeInTime: 0
+	fadeOut: true
+
+	attachedToUnit: false
+
+
+	image: ROOT:\common\FlakFire.png
+	total_frames: 5
+	animateFrameStart: 0
+	animateFrameEnd: 4
+	animateFramePingPong: true
+	animateFrameSpeed: 0.3
+
+	liveAfterAttachedDies:true	
+
+
+[effect_credits]
+	life:100
+	image:ROOT:\common\credits.png	
+	ySpeedRelative:0
+	xSpeedRelative:0
+	drawUnderUnits:false			
+	hSpeed: 0.2
+	scaleFrom:0.4
+	scaleTo:0.4	
+	attachedToUnit:false
+alwayStartDirAtZero:true	
+
+[effect_refuel]
+	life:100
+	image:ROOT:\common\fuelicon.png	
+	ySpeedRelative:0
+	xSpeedRelative:0
+	drawUnderUnits:false			
+	hSpeed: 0.2
+	scaleFrom:0.4
+	scaleTo:0.4	
+	attachedToUnit:false
+alwayStartDirAtZero:true
+
+[effect_mortarsound]
+alsoPlaySound: ROOT:sounds/mortarexplosion.ogg		
+life:20
+	
+[effect_sonar]
+life:200
+total_frames: 1
+animateFrameStart:0
+animateFrameEnd:0
+image: ROOT:/common/sonar.png
+scaleTo: 0.8
+scaleFrom: 0.8
+showInFog:true
+alwayStartDirAtZero:true
+liveAfterAttachedDies:false		
+	
+#-----Resources------	
+[global_resource_supplies]
+displayName: Supplies
+displayNameShort: Supplies
+priority: 5
+displayColor: #03f4fc
+
+[resource_localsupplies]
+displayName: Supplies
+displayNameShort: Supplies
+equivalentGlobalResourceForAI:supplies
+priority: 5
+displayColor: #03f4fc
+
+
+[global_resource_oil]
+displayName: Oil
+displayNameShort: Oil
+priority: 5
+displayColor: #0783FF
+iconImage: ROOT:\common\fuelico.png
+displayNameHideWhenIconShownInText: true
+displayWhenZero:true
+displayPos: 2
+
+
+[global_resource_power]
+displayName: Power
+displayNameShort: Power
+priority: 5
+displayColor: #ffbb00
+iconImage: ROOT:\common\powerico.png
+displayNameHideWhenIconShownInText: true
+displayWhenZero:true
+displayPos: 3
+
+[global_resource_fuel]
+displayName: Fuel
+displayNameShort: Fuel
+priority: 5
+displayColor: #03f4fc
+[resource_localfuel]
+displayName: Fuel
+displayNameShort: Fuel
+equivalentGlobalResourceForAI:fuel
+priority: 5
+displayColor: #03f4fc	
+
+[resource_localshortrange]
+displayName: Fox 2
+displayNameShort: Fox 2
+equivalentGlobalResourceForAI:fuel
+priority: 5
+displayColor: #03f4fc	
+
+[resource_locallongrange]
+displayName: Fox 1
+displayNameShort: Fox 1
+equivalentGlobalResourceForAI:fuel
+priority: 5
+displayColor: #03f4fc
+
+[resource_localbombs]
+displayName: Bombs
+displayNameShort: Bombs
+equivalentGlobalResourceForAI:fuel
+priority: 5
+displayColor: #03f4fc
+
+
+[global_resource_prestige]
+displayName: International Prestige
+displayNameShort: IP
+priority: 5
+displayColor: #07acff
+displayWhenZero:true
+displayPos: 4
+iconImage: ROOT:\common\approval.png
+displayNameHideWhenIconShownInText: true
+displayWhenZero:true
+
+[resource_localf18]
+displayName: F18E
+displayNameShort: F18E
+
+[resource_localav8US]
+displayName: AV8B
+displayNameShort: AV8B
+
+[resource_localav8SP]
+displayName: AV8B
+displayNameShort: AV8B
+
+[resource_localrafaleFR]
+displayName: Rafale
+displayNameShort: Rafale
+#-----Resources------		
+	
+#BY GANDALF... FLY YOU FOOLS!!!	
+#BY GANDALF... FLY YOU FOOLS!!!

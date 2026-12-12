@@ -1,0 +1,2 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template

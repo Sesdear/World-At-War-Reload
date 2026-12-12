@@ -1,0 +1,155 @@
+#-----Flags------
+[decal_UN]
+layer:onTop
+onlyWhenSelectedByAnyPlayer:true
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.1
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:20
+yOffsetAbsolute:20
+isVisible:if self.tags(includes='UN')
+image:ROOT:\common/flags/Merc.png
+
+[decal_Mercs]
+layer:onTop
+onlyWhenSelectedByAnyPlayer:true
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.1
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:20
+yOffsetAbsolute:20
+isVisible:if self.tags(includes='Merc')
+image:ROOT:\common/flags/Merc.png
+
+[decal_USA]
+layer:onTop
+onlyWhenSelectedByAnyPlayer:true
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.1
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:20
+yOffsetAbsolute:20
+isVisible:if numberOfUnitsInTeam(withTag='usa', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+image:ROOT:\common/flags/USA.png
+
+[decal_russia]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/RU.png
+isVisible:if numberOfUnitsInTeam(withTag='russia', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_china]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/CH.png
+isVisible:if numberOfUnitsInTeam(withTag='china', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_uk]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/UK.png
+isVisible:if numberOfUnitsInTeam(withTag='uk', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_ukr]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/UKR.png
+isVisible:if numberOfUnitsInTeam(withTag='ukr', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_is]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/IS.png
+isVisible:if numberOfUnitsInTeam(withTag='israel', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_gr]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/GR.png
+isVisible:if numberOfUnitsInTeam(withTag='germany', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_fr]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/FR.png
+isVisible:if numberOfUnitsInTeam(withTag='france', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_sp]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/SP.png
+isVisible:if numberOfUnitsInTeam(withTag='spain', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_tk]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/TK.png
+isVisible:if numberOfUnitsInTeam(withTag='turkey', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_ph]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/PH.png
+isVisible:if numberOfUnitsInTeam(withTag='philippines', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_CN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/CN.png
+isVisible:if numberOfUnitsInTeam(withTag='canada', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_AUS]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/AUS.png
+isVisible:if numberOfUnitsInTeam(withTag='australia', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_ARG]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/ARG.png
+isVisible:if numberOfUnitsInTeam(withTag='argentina', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_DPRK]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/DPRK.png
+isVisible:if numberOfUnitsInTeam(withTag='dprk', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_ROK]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/ROK.png
+isVisible:if numberOfUnitsInTeam(withTag='rok', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_IND]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/IND.png
+isVisible:if numberOfUnitsInTeam(withTag='india', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_IRN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/IRN.png
+isVisible:if numberOfUnitsInTeam(withTag='iran', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_ITA]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/ITA.png
+isVisible:if numberOfUnitsInTeam(withTag='italy', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_JPN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/JPN.png
+isVisible:if numberOfUnitsInTeam(withTag='japan', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_SY]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/SY.png
+isVisible:if numberOfUnitsInTeam(withTag='syria', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_VN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/VN.png
+isVisible:if numberOfUnitsInTeam(withTag='venezuela', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_BR]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/BR.png
+isVisible:if numberOfUnitsInTeam(withTag='br', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+
+[decal_PN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/PN.png
+isVisible:if numberOfUnitsInTeam(withTag='poland', greaterThan=0) and not self.tags(includes='Merc') and not self.tags(includes='UN') and not self.hasParent()
+#-----Flags------	

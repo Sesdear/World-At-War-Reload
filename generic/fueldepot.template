@@ -1,0 +1,106 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template
+
+
+
+[hiddenAction_ai2]
+autoTrigger: if self.isControlledByAI()
+requireConditional: if self.isControlledByAI()
+addResources:  oil=10,40
+#----Actions----
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=11
+#----/Actions----
+
+[core]
+
+displayText:  Fuel depot
+displayDescription: -Produce oil 
+#\n -Refuel near vehicles
+
+
+	price: 700,power=11
+	maxHp: 800
+	mass: 9000
+
+placeOnlyOnResPool: true
+	#footprint: -1,-1,0,0
+	#constructionFootprint: -1,-1,0,0
+
+	#buildingToFootprintOffsetX:0
+	#buildingToFootprintOffsetY:0	
+	#buildingSelectionOffset: -2
+techLevel: 1
+buildSpeed: 20s
+
+radius: 16
+generation_resources:oil=6
+generation_delay:40
+isBuilding: true
+isBio: false
+numBitsOnDeath: 5
+
+	fogOfWarSightRange:10
+
+tags:fueldepot,building		
+#----Actions----
+[hiddenAction_ai]
+autoTrigger: if self.isControlledByAI()
+requireConditional: if self.isControlledByAI()
+addResources: 10
+
+[action_update]
+text:Upgrade T2
+description: Increase the income rate by 50%
+convertTo:FuelDepotCHT2
+price:1400
+buildSpeed:27.8s
+
+
+#----/Actions----	
+[graphics]
+total_frames: 1
+teamColorsOnTurret: false
+imageScale: 0.55
+image:  FuelDepot.png
+image_wreak:  NONE
+image_turret: NONE
+
+#AUTO
+image_shadow: NONE
+shadowOffsetX:0
+shadowOffsetY:0
+
+
+[attack]
+canAttack: false
+canAttackFlyingUnits: true
+canAttackLandUnits:   true
+canAttackUnderwaterUnits: false
+
+turretSize: 0
+turretTurnSpeed: 6
+
+
+maxAttackRange: 0
+shootDelay: 80
+
+
+[movement]
+movementType: NONE
+moveSpeed: 0
+moveAccelerationSpeed: 0.01
+moveDecelerationSpeed: 0.01
+maxTurnSpeed: 0
+turnAcceleration: 0.1
+
+
+
+[ai]
+
+buildPriority: 0.9
+recommendedInEachBaseNum:${AI_GENERIC_FUELDEPOT_RECOMMENDEDINEACHBASENUM_4}
+noneGlobalExtraPriority: 0.9
+noneInBaseExtraPriority:1
+maxEachBase: ${AI_GENERIC_FUELDEPOT_MAXEACHBASE_6}

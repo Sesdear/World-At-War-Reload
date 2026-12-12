@@ -1,0 +1,111 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template
+
+
+
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=16
+[core]
+	displayText: Factory
+	displayDescription: -Create vehicles \n -Repair parked vehicles
+	
+	
+	price: 1000,power=16
+	maxHp: 2000	
+	mass: 9000
+	techLevel: 1
+	buildSpeed: 45s
+	fogOfWarSightRange:10	
+	class: CustomUnitMetadata
+	energyMax: 800
+	energyRegen: 0.5
+	energyNeedsToRechargeToFull: true
+	radius: 20
+	isBuilding: true
+	isBio: false
+	numBitsOnDeath: 12
+
+
+	maxTransportingUnits: 6
+	transportUnitsBlockOtherTransports:false
+	transportUnitsBlockAirAndWaterUnits:true	
+	transportUnitsRequireTag: vehicle,tank,apc	
+	transportUnitsHealBy: 0.5
+	transportUnitsUnloadDelayBetweenEachUnit:2s
+
+	#footprint used for collisions with units (left, up, right, down)
+	footprint: -1,-1,3,1
+	#used for placement, and placement of other buildings
+	constructionFootprint: -1,-1,3,3
+
+	buildingSelectionOffset: -6
+	buildingToFootprintOffsetX:11
+	buildingToFootprintOffsetY:10
+
+				
+	tags: building,factory
+
+	exit_x: 0
+	exit_y: 10
+	
+	[graphics]	
+	total_frames: 1
+	imageScale:0.8	
+	
+
+[attack]
+canAttack: false
+canAttackFlyingUnits: false
+canAttackLandUnits:   false
+canAttackUnderwaterUnits: false
+turretSize: 1
+turretTurnSpeed: 1
+maxAttackRange: 0
+shootDelay: 1s
+
+	
+[movement]
+	movementType: BUILDING
+	moveSpeed: 0
+	moveAccelerationSpeed: 0
+	moveDecelerationSpeed: 0
+	maxTurnSpeed: 0
+	turnAcceleration: 0
+
+[ai]
+buildPriority: 0.7
+noneGlobalExtraPriority: 0.7
+maxEachBase: ${AI_GENERIC_FACTORY_MAXEACHBASE_1}
+noneInBaseExtraPriority: 0.3
+	
+
+[attachment_1]
+x: 45
+y:20
+idleDir: 90
+isUnselectable: false
+canAttack: false
+resetRotationWhenNotAttacking: true
+addTransportedUnits: true
+deattachIfWantingToMove: true
+
+[attachment_2]
+x: 45
+y:0
+idleDir: 90
+isUnselectable: false
+canAttack: false
+resetRotationWhenNotAttacking: true
+addTransportedUnits: true
+deattachIfWantingToMove: true
+
+[attachment_3]
+x: 45
+y:-20
+idleDir: 90
+isUnselectable: false
+canAttack: false
+resetRotationWhenNotAttacking: true
+addTransportedUnits: true
+deattachIfWantingToMove: true	

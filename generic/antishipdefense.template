@@ -1,0 +1,13 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+#----Actions----
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=36
+#----/Actions----
+[core]
+	price: 2200,power=36
+	maxHp: 3000
+[attack]
+canOnlyAttackUnitsWithTags:ship

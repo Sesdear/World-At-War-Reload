@@ -1,0 +1,42 @@
+#------SPOTTED------
+
+[hiddenAction_spotted]
+autoTrigger:if numberOfUnitsInEnemyTeam(greaterThan=0, withinRange=200)
+temporarilyAddTags:spotted
+
+[hiddenAction_nonspotted]
+autoTrigger:if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)
+resetToDefaultTags:true
+requireConditional:if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)
+
+[decal_spotted]
+layer:onTop
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:1
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:20
+yOffsetAbsolute:10
+isVisible:if self.tags(includes='spotted')
+image:ROOT:\common/spotted.png
+
+[hiddenAction_spottedspyplane]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='spyplane',greaterThan=0, withinRange=550)
+temporarilyAddTags:spotted
+
+[hiddenAction_spottedsniper]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='sniper',greaterThan=0, withinRange=300)
+temporarilyAddTags:spotted
+
+[hiddenAction_spottedship]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='ship',greaterThan=0, withinRange=500)
+temporarilyAddTags:spotted
+
+#------SPOTTED------
+
+#------LOS------
+[core]
+	fogOfWarSightRange:10
+	
+#------LOS------	

@@ -1,0 +1,197 @@
+{
+  "source_commit": "08ecb5b",
+  "configuration_files": 1627,
+  "original_bytes_sha256": "5a153e70e6726bffb979022b0c70ce5ac580797eaf2d39f82a69e5baed01b551",
+  "fallbacks": [
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "core",
+      "key": "displayText",
+      "value": "resourceSpawn.ini",
+      "ru": "Создание запасов снабжения"
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "core",
+      "key": "displayDescription",
+      "value": "resourceSpawn.ini",
+      "ru": "Служебный объект размещения запасов снабжения."
+    },
+    {
+      "file": "choser/chooser.ini",
+      "section": "core",
+      "key": "displayDescription",
+      "value": "FactionChooser",
+      "ru": "Выберите государство для игры без фиксированных союзов."
+    },
+    {
+      "file": "choser/chooser vs.ini",
+      "section": "core",
+      "key": "displayDescription",
+      "value": "FactionChooserOposal",
+      "ru": "Выберите государство и сторону конфликта."
+    },
+    {
+      "file": "choser/deletebuilder/deletebuilder.ini",
+      "section": "core",
+      "key": "displayDescription",
+      "value": "deletebuilder",
+      "ru": "Служебный объект замены стартового строителя."
+    }
+  ],
+  "legacy_duplicates": [
+    {
+      "file": "all-units.template",
+      "section": "projectile_stinger",
+      "key": "trailEffect",
+      "values": [
+        "false",
+        "CUSTOM:trail"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_mortar",
+      "key": "explodeEffect",
+      "values": [
+        "smallExplosion, smallExplosion",
+        "CUSTOM:mortarsound"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_mortar",
+      "key": "mutator4_ifUnitWithTags",
+      "values": [
+        "tank",
+        "apc"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_mortar",
+      "key": "mutator4_directDamageMultiplier",
+      "values": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_mortar",
+      "key": "mutator4_areaDamageMultiplier",
+      "values": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_towAPC",
+      "key": "mutator4_ifUnitWithTags",
+      "values": [
+        "heli",
+        "apc"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_towAPC",
+      "key": "mutator4_directDamageMultiplier",
+      "values": [
+        "5",
+        "3"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_towAPC",
+      "key": "mutator4_areaDamageMultiplier",
+      "values": [
+        "5",
+        "3"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_SPACannon",
+      "key": "mutator4_ifUnitWithTags",
+      "values": [
+        "tank",
+        "apc"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_SPACannon",
+      "key": "mutator4_directDamageMultiplier",
+      "values": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_SPACannon",
+      "key": "mutator4_areaDamageMultiplier",
+      "values": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "projectile_harpoon",
+      "key": "image",
+      "values": [
+        "none",
+        "ROOT:\\common\\harpoon.png"
+      ]
+    },
+    {
+      "file": "all-units.template",
+      "section": "global_resource_prestige",
+      "key": "displayWhenZero",
+      "values": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "file": "generic/armoredCavalry.template",
+      "section": "ai",
+      "key": "useAsTransport",
+      "values": [
+        "true",
+        "false"
+      ]
+    },
+    {
+      "file": "generic/mechanizedinfantry.template",
+      "section": "ai",
+      "key": "useAsTransport",
+      "values": [
+        "true",
+        "false"
+      ]
+    },
+    {
+      "file": "generic/utilityaviation.template",
+      "section": "hiddenAction_radardetect",
+      "key": "autoTrigger",
+      "values": [
+        "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=1000)",
+        "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=1000)"
+      ]
+    },
+    {
+      "file": "generic/utilityaviation.template",
+      "section": "hiddenAction_radardetect",
+      "key": "spawnEffects",
+      "values": [
+        "CUSTOM:shoot",
+        "CUSTOM:shoot"
+      ]
+    }
+  ]
+}

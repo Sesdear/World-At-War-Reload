@@ -1,0 +1,5 @@
+/.git-local/
+/references/
+/dist/
+__pycache__/
+*.pyc

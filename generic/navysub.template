@@ -1,0 +1,20 @@
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\sub.png
+
+
+[movement]
+	moveAccelerationSpeed: 0.01
+	moveDecelerationSpeed: 0.004
+	joinsGroupFormations: true
+	maxTurnSpeed:0.4
+	turnAcceleration: 0.05
+	targetHeight: -8
+	targetHeightDrift:0.3
+	moveSlidingMode :true
+	moveIgnoringBody:false
+	moveSlidingDir:  25
+	reverseSpeedPercentage:0
+
+
+[core]
+copyFrom: ROOT:generic/00_flags_decals.template, ROOT:generic/0_common_navy_sub.template

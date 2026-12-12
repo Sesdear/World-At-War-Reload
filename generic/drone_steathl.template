@@ -1,0 +1,74 @@
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/jetenigne.ogg
+#------SOUNDS------
+
+
+[core]
+	buildSpeed: 20s
+
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\uav.png
+	
+[hiddenAction_created]
+autoTriggerOnEvent: created
+addWaypoint_type: attackMove
+addWaypoint_prepend: true
+addWaypoint_position_offsetFromSelf:50,50
+
+
+[hiddenAction_circle]
+autoTrigger: if  not self.hasActiveWaypoint() and not self.hasFlag(id=1) 
+
+clearAllWaypoints: true
+addWaypoint_type: attackMove
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: droneairstrip,hq
+addWaypoint_target_nearestUnit_team: own
+requireConditional:if not self.hasParent()
+
+
+[hiddenAction_circle2]
+autoTrigger:if self.hasParent()
+addResources:setFlag=1,unsetFlag=2
+
+
+[hiddenAction_circle3]
+autoTrigger:if not self.hasParent()
+addResources:unsetFlag=1
+requireConditional:if not self.hasFlag(id=2)
+
+[action_rtbaction]
+text: Return To Base
+description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: droneairstrip,airstrip
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/runway.png
+clearAllWaypoints: true
+addResources:setFlag=2
+
+
+[hiddenAction_rtb]
+autoTrigger: if self.hp(lessThan=300)
+clearAllWaypoints: true
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: droneairstrip
+addWaypoint_target_nearestUnit_team: own
+
+[hiddenAction_takeoff]
+autoTrigger: if self.isControlledByAI() and self.hp(full=true)
+disconnectFromParent:true
+
+
+[core]
+copyFrom: ROOT:generic/00_flags_decals.template
+
+	

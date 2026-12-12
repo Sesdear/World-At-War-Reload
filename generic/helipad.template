@@ -1,0 +1,12 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+
+#----Actions----
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=13
+#----/Actions----
+[core]
+	price: 800,power=13
+	buildSpeed: 30s	

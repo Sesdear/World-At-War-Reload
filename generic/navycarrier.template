@@ -1,0 +1,26 @@
+[core]
+copyFrom: ROOT:generic/0_common_navy.template
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\carrier.png
+	
+[core]	
+	tags: transportable, curable, ship,carrier	
+[ai]
+useAsTransport:false	
+useAsBuilder:false
+
+
+
+
+[movement]
+	moveAccelerationSpeed: 0.01
+	moveDecelerationSpeed: 0.004
+	joinsGroupFormations: true
+	maxTurnSpeed:0.2
+	turnAcceleration: 0.05
+	targetHeightDrift:0.3
+	moveSlidingMode :true
+	moveIgnoringBody:false
+	moveSlidingDir:  25
+	reverseSpeedPercentage:0

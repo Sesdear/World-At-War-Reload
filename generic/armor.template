@@ -1,0 +1,55 @@
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+
+
+
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/tankengine.ogg
+#------SOUNDS------
+[core]
+transportUnitsBlockOtherTransports:false
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\armor.png
+
+[movement]
+	moveAccelerationSpeed: 0.03
+	moveDecelerationSpeed: 0.04
+	joinsGroupFormations: true
+	maxTurnSpeed: 4.1
+	turnAcceleration: 0.03
+	moveSlidingMode :false
+	moveIgnoringBody:false
+	reverseSpeedPercentage:0.5
+
+	
+#----Smoke----
+[hiddenAction_Smoke]
+autoTrigger:if self.hp(lessThan=400) and numberOfUnitsInEnemyTeam(greaterThan=0, withinRange=210)  
+spawnUnits:smoke*2
+addResources: localsmoke=-1
+requireConditional:if self.resource(type='localsmoke',greaterThan=0)
+
+[hiddenAction_createdSmoke]
+autoTriggerOnEvent: created
+addResources:localsmoke=3
+
+[hiddenAction_reloadSmoke]
+autoTrigger:if self.resource(type='localsmoke',lessThan=3) and numberOfUnitsInEnemyTeam(lessThan=1, withinRange=800)
+addResources: localsmoke=1
+requireConditional:if self.resource(type='localsmoke',lessThan=3)
+#----Smoke----	
+
+#----SmokeManual----
+[action_Smokea]
+text:Smoke screen
+description:-Is released to mask the movement or location \n -The effectiveness of incoming missiles is reduced while the screen is active \n -Smoke screen activates automatically when HP runs below 400 \n -Runs out after 3 charges dropped if there are enemies near \n -Are automatically reloaded when there are not enemies around
+price:0
+spawnUnits:smoke*2
+addResources: localsmoke=-1
+requireConditional:if self.resource(type='localsmoke',greaterThan=0)
+ai_isDisabled:true
+buildSpeed:1s
+allowMultipleInQueue:false
+isLocked:if self.resource(type='localsmoke',lessThan=1)
+#----SmokeManual----

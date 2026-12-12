@@ -1,0 +1,19 @@
+[core]
+copyFrom: ROOT:generic/0_common_navy.template
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\patrolship.png
+	
+	
+
+[movement]
+	moveAccelerationSpeed: 0.01
+	moveDecelerationSpeed: 0.008
+	joinsGroupFormations: true
+	maxTurnSpeed:0.6
+	turnAcceleration: 0.05
+	targetHeightDrift:0.3
+	moveSlidingMode :true
+	moveIgnoringBody:false
+	moveSlidingDir:  25
+	reverseSpeedPercentage:0

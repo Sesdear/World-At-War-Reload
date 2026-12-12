@@ -1,0 +1,15 @@
+#----SAMDETECTOR----
+
+[hiddenAction_radardetect]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=1000)
+spawnEffects:CUSTOM:shoot
+
+[hiddenAction_samlaunch]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='sam',greaterThan=0, withinRange=800) and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)
+spawnEffects:CUSTOM:sam
+temporarilyAddTags:samad
+
+[hiddenAction_radar2]
+autoTrigger:if not numberOfUnitsInEnemyTeam(withTag='sam',greaterThan=0, withinRange=800)
+resetToDefaultTags:true
+#----SAMDETECTOR----

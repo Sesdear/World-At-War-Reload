@@ -1,0 +1,50 @@
+#------RANK------
+[hiddenAction_rank1]
+autoTrigger:if self.kills(greaterThan=1) and not self.hasFlag(id=28)
+addResources:setFlag=28
+setUnitStats:maxHp+=100,hp+=100
+
+[decal_rank1]
+layer:onTop
+onlyWhenSelectedByOwnPlayer:true 
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.6
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute: 15
+yOffsetAbsolute:-15
+isVisible:if self.hasFlag(id=28) and self.kills (greaterThan=1) and not self.kills (greaterThan=4)
+image:ROOT:\common/rank_1.png
+teamColors:true
+
+[hiddenAction_rank2]
+autoTrigger:if self.kills(greaterThan=4) and not self.hasFlag(id=29)
+addResources:setFlag=29,unsetFlag=28
+setUnitStats:selfRegenRate+=0.05
+
+[decal_rank2]
+@copyFromSection:decal_rank1
+isVisible:if self.hasFlag(id=29) and self.kills (greaterThan=4) and not self.kills (greaterThan=9)
+image:ROOT:\common/rank_2.png
+
+[hiddenAction_rank3]
+autoTrigger:if self.kills(greaterThan=9) and not self.hasFlag(id=30)
+addResources:setFlag=30,unsetFlag=29
+setUnitStats:maxHp+=150,hp+=150
+
+[decal_rank3]
+@copyFromSection:decal_rank1
+isVisible:if self.hasFlag(id=30) and self.kills (greaterThan=9) and not self.kills (greaterThan=14)
+image:ROOT:\common/rank_3.png
+
+[hiddenAction_rank4]
+autoTrigger:if self.kills(greaterThan=14) and not self.hasFlag(id=31)
+addResources:setFlag=31,unsetFlag=30
+setUnitStats:maxAttackRange+=20,fogOfWarSightRange+=15
+
+[decal_rank4]
+@copyFromSection:decal_rank1
+isVisible:if self.hasFlag(id=31) and self.kills (greaterThan=14)
+image:ROOT:\common/rank_4.png
+#------RANK------

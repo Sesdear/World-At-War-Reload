@@ -1,0 +1,13 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+
+
+#----Actions----
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=40
+#----/Actions----
+[core]
+	price: 3900,power=40
+	maxHp: 2500	

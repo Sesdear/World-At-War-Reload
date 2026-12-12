@@ -1,0 +1,23 @@
+#----FLARES----
+[hiddenAction_flare]
+autoTrigger:if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950)
+spawnUnits:flare*2
+addResources: localflares=-1
+requireConditional:if self.resource(type='localflares',greaterThan=0)
+
+[hiddenAction_IR]
+autoTrigger:if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='missileIR',greaterThan=0, withinRange=500)
+spawnUnits:flare*2
+addResources: localflares=-1
+requireConditional:if self.resource(type='localflares',greaterThan=0)
+
+[hiddenAction_createdflares]
+autoTriggerOnEvent: created
+addResources:localflares=10
+
+[hiddenAction_reloadflare]
+autoTrigger:if not self.isFlying() and self.resource(type='localflares',lessThan=10)
+addResources: localflares=1
+requireConditional:if self.resource(type='localflares',lessThan=10)
+
+#----FLARES----

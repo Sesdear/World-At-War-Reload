@@ -1,0 +1,12 @@
+[core]
+copyFrom: ROOT:generic/0_common_infantry.template
+
+#[hiddenAction_water]
+#autoTrigger: if self.isOverWater()
+#deleteSelf:true
+
+[core]
+	tags: transportable, curable, infantry
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\infantry.png

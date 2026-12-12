@@ -1,0 +1,138 @@
+[hiddenAction_parent]
+autoTrigger:if self.hasParent(withTag='carrier') or self.hasParent(withTag='carrierVTOL')
+playAnimation:carrier
+
+[animation_carrier]
+body_0s:{scale: 0.2}
+body_1s:{scale: 0.2}
+body_2s:{scale: 0.2}
+body_3s:{scale:  0.2}
+body_4s:{scale:  0.2}
+body_5s:{scale:  0.2}
+body_6s:{scale:  0.2}
+pingPong:false
+
+[hiddenAction_grow]
+autoTrigger:if not self.hasParent()
+stopLastAnimation:true
+
+#------EJECT-------
+[hiddenAction_killed]
+autoTriggerOnEvent: destroyed
+spawnUnits:pilot*1
+#------EJECT-------
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/jetenigne.ogg
+#------SOUNDS------
+
+
+[core]
+	buildSpeed: 20s
+[core]
+copyFrom: ROOT:generic/00_flags_decals.template, ROOT:generic/0_sam_detector.template, ROOT:generic/flares.template
+
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\aviation.png
+	
+[hiddenAction_created]
+autoTriggerOnEvent: created
+addWaypoint_type: attackMove
+addWaypoint_prepend: true
+addWaypoint_position_offsetFromSelf:50,50
+
+
+
+[hiddenAction_circle]
+autoTrigger: if  not self.hasActiveWaypoint() and not self.hasFlag(id=1) 
+
+clearAllWaypoints: true
+addWaypoint_type: attackMove
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: carrier,airstrip,hq,gastankerair
+addWaypoint_target_nearestUnit_team: own
+requireConditional:if not self.hasParent()
+
+
+[hiddenAction_circle2]
+autoTrigger:if self.hasParent()
+addResources:setFlag=1,unsetFlag=2
+
+
+[hiddenAction_circle3]
+autoTrigger:if not self.hasParent()
+addResources:unsetFlag=1
+requireConditional:if not self.hasFlag(id=2)
+
+[action_rtbactioncarrier]
+text: Return To Carrier
+description: -Order the vehicle to return to the carrier. \n -It will try to land at the nearest carrier if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: carrier
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/carrierButton.png
+clearAllWaypoints: true
+addResources:setFlag=2
+
+[action_rtbaction]
+text: Return To Airstrip
+description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: airstrip
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/runway.png
+clearAllWaypoints: true
+addResources:setFlag=2
+
+
+
+
+[hiddenAction_rtb]
+autoTrigger: if self.hp(lessThan=300)
+clearAllWaypoints: true
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: carrier
+addWaypoint_target_nearestUnit_team: own
+
+[hiddenAction_takeoff]
+autoTrigger: if self.isControlledByAI() and self.hp(full=true)
+disconnectFromParent:true
+
+
+
+[action_movetosupply]
+text: Start refuelling operation
+description: Order the refueling of other vehicles
+clearAllWaypoints:true
+alsoTriggerAction:movetosupply2
+buildSpeed: 0s
+
+[hiddenAction_movetosupply2]
+autoTrigger: if not self.hasFlag(id=1) and numberOfUnitsInTeam(greaterThan=0, withTag='fuelairneeded')
+requireConditional:if self.isControlledByAI()
+addWaypoint_type: loadUp
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: fuelairneeded
+addWaypoint_target_nearestUnit_team: own
+addResources:unsetFlag=1
+ai_isDisabled:true
+
+[action_stop]
+text: Stop refuelling operation
+description: Order the refueling of other vehicles
+buildSpeed: 0s
+clearAllWaypoints:true
+addResources: setFlag=1
+ai_isDisabled:true

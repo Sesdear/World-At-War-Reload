@@ -1,0 +1,29 @@
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+
+[ai]
+useAsTransport:true
+
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/carengine.ogg
+#------SOUNDS------
+
+[core]
+transportUnitsBlockOtherTransports:false
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\mechanizedinfantry.png
+[ai]
+useAsTransport:false	
+
+
+[movement]
+	moveAccelerationSpeed: 0.03
+	moveDecelerationSpeed: 0.04
+	joinsGroupFormations: true
+	maxTurnSpeed: 4.1
+	turnAcceleration: 0.03
+	moveSlidingMode :false
+	moveIgnoringBody:false
+	reverseSpeedPercentage:0.5

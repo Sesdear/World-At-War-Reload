@@ -1,0 +1,74 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+[core]
+radius:50
+
+[hiddenAction_ai2]
+autoTrigger: if self.isControlledByAI()
+requireConditional: if self.isControlledByAI()
+addResources:  oil=10,10
+#30
+[action_buy350oil]
+#ai_isDisabled:true
+buildSpeed:0s
+price:500
+addResources:oil=350
+text:Buy 350 barrels of oil
+description: -Pay 500$ in exchange of 350 oil barrels \n -A 30% it is lost in taxes
+iconImage:ROOT:\common\fuel.png
+pos:0.1
+
+
+[action_sell400oil]
+#ai_isDisabled:true
+buildSpeed:0s
+price:oil=500
+addResources:350
+text:Sell 500 barrels of oil
+description: -Sell 500 oil barrels in exchange of 350$ \n -A 30% it is lost in taxes
+iconImage:ROOT:\common\money.png
+pos:0.1
+
+#20
+[action_buy800oil]
+#ai_isDisabled:true
+buildSpeed:0s
+price:1000
+addResources:oil=800
+text:Buy 800 barrels of oil
+description: -Pay 1000$ in exchange of 800 oil barrels \n -A 20% it is lost in taxes
+iconImage:ROOT:\common\fuel.png
+pos:0.1
+
+[action_sell800oil]
+#ai_isDisabled:true
+buildSpeed:0s
+price:oil=800
+addResources:640
+text:Sell 800 barrels of oil
+description: -Sell 800 oil barrels in exchange of 640$  \n -A 20% it is lost in taxes
+iconImage:ROOT:\common\money.png
+pos:0.1
+
+#10
+[action_buy1800oil]
+#ai_isDisabled:true
+buildSpeed:0s
+price:2000
+addResources:oil=1800
+text:Buy 1800 barrels of oil
+description: -Pay 2000$ in exchange of 1800 oil barrels \n -A 10% it is lost in taxes
+iconImage:ROOT:\common\fuel.png
+pos:0.1
+
+[action_sell1600oil]
+#ai_isDisabled:true
+buildSpeed:0s
+price:oil=1600
+addResources:1440
+text:Sell 1600 barrels of oil
+description: -Sell 1600 oil barrels in exchange of 1440$ \n -A 10% it is lost in taxes
+iconImage:ROOT:\common\money.png
+pos:0.1
+#-----------SUPLYRESET------

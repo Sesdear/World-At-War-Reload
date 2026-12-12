@@ -1,0 +1,118 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template
+
+#----Actions----
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=10
+#----/Actions----
+[core]
+
+
+	displayDescription: -AAA ranged turret \n -Rapid fire \n -Can not attack ground \n -Can intercept cruise missiles
+	
+	class: CustomUnitMetadata
+	
+	price: 600,power=10
+	maxHp: 2000	
+	mass: 9000
+
+
+	energyMax: 30
+	energyRegen: 0.3
+	energyNeedsToRechargeToFull: true
+	#footprint used for collisions with units (left, up, right, down)
+	footprint: -1,-1,0,0
+	#used for placement, and placement of other buildings
+	constructionFootprint: -1,-1,0,0
+	techLevel: 1
+	experimental: false
+	buildSpeed: 30s
+	#availableInDemo: true
+	buildingSelectionOffset: -10
+	radius: 10
+	isBio: false
+	isBug: false
+
+buildingToFootprintOffsetY: 0
+buildingToFootprintOffsetX: 0
+	isBuilding: true
+	numBitsOnDeath: 5
+	hideScorchMark: false
+	selfRegenRate:0.01
+
+	tags: defense,building,phalanx	
+#soundOnAttackOrder:
+	
+	fogOfWarSightRange:15
+
+
+	
+[graphics]
+	imageScale: 0.8
+	total_frames: 1
+
+	image:  PhalanxBase.png
+	image_wreak:  PhalanxBaseWreck.png
+	image_turret: Phalanx.png
+	scaleTurretImagesTo:25
+
+	#AUTO
+	image_shadow: NONE
+	#shadowOffsetX:1
+	#shadowOffsetY:1
+
+
+
+[attack]
+	canAttack: true
+	canAttackFlyingUnits: true
+	canAttackLandUnits:   false
+	canAttackUnderwaterUnits: false
+
+isFixedFiring: false
+turretMultiTargeting: true
+	turretSize: 10
+	turretTurnSpeed: 4
+
+	maxAttackRange: 350
+	shootDelay: 1
+
+
+
+[turret_1]
+	x: 0
+	y:0
+	shoot_sound:  gun_fire
+	shoot_sound_vol:0.3
+	shoot_light:#ffcc00
+	projectile:gunAADef
+	idleSpin:0.1
+	size:7
+	idleDir:0
+	#energyUsage:1
+
+
+	
+
+	
+	
+[movement]
+	movementType: BUILDING
+	moveSpeed: 0
+	moveAccelerationSpeed: 0
+	moveDecelerationSpeed: 0
+	maxTurnSpeed: 0
+	turnAcceleration: 0
+	
+[ai]
+
+buildPriority: 0.3
+
+noneInBaseExtraPriority: 0.3
+
+noneGlobalExtraPriority: 0.4
+
+
+maxEachBase: ${AI_GENERIC_PHALANX_MAXEACHBASE_3}
+maxGlobal: ${AI_GENERIC_PHALANX_MAXGLOBAL_8}

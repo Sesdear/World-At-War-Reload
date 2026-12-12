@@ -1,0 +1,14 @@
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+	transportSlotsNeeded:2	
+
+
+[hiddenAction_deployAI]
+alsoQueueAction:deploy
+autoTrigger:if self.isControlledByAI() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=350)
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\heavyweapons.png
+
+[action_deploy]
+ai_isDisabled:true

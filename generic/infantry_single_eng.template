@@ -1,0 +1,5 @@
+[core]
+copyFrom: ROOT:generic/0_common_infantry_single.template
+
+[core]
+	tags: transportable, curable, infantry,engteam,minesweeperground

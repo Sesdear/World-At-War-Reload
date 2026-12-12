@@ -1,0 +1,12 @@
+
+[core]
+copyFrom: ROOT:generic/0_sam_detector.template
+
+
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/jetenigne.ogg
+#------SOUNDS------
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\aviation.png

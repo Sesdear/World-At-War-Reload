@@ -1,0 +1,38 @@
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\engineers.png
+
+[turret_01]
+	x: 0
+	y: 0
+	canOnlyAttackUnitsWithTags:nonaligned
+	delay:0.1s
+	invisible:true
+	projectile:capture
+	limitingRange:150
+	
+[projectile_capture]
+#capture
+life: 10000000
+speed: 50
+explodeEffect:CUSTOM:capture
+drawSize: 0.1
+hitSound: false
+largeHitEffect: false
+directDamage:0
+lightSize: 0
+instant: true
+convertHitToSourceTeam:true	
+
+[effect_capture]
+	life:100
+	image:../../../../common/neutralflag.png
+	ySpeedRelative:0
+	xSpeedRelative:0
+	drawUnderUnits:false			
+	hSpeed: 0.2
+	scaleFrom:0.8
+	scaleTo:0.8
+	alwayStartDirAtZero:true

@@ -1,0 +1,78 @@
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/helisound.ogg
+#------SOUNDS------
+
+[ai]	
+useAsHarvester:true	
+whenUsingAsHarvester_recommendedInEachBase:${AI_GENERIC_CARGO_WHENUSINGASHARVESTER_RECOMMENDEDINEACHBASE_5}
+whenUsingAsHarvester_recommendedGlobal:${AI_GENERIC_CARGO_WHENUSINGASHARVESTER_RECOMMENDEDGLOBAL_15}
+whenUsingAsHarvester_includeOtherHarvesterCounts:true
+onlyUseAsHarvester_ifBaseHasUnitTagged:hq,supplypost
+
+
+[core]
+copyFrom: ROOT:generic/00_flags_decals.template, ROOT:generic/0_sam_detector.template, ROOT:generic/0_common_aviation_rank.template, ROOT:config/unit_limits.template
+
+[hiddenAction_parent]
+autoTrigger:if self.hasParent(withTag='ship') or self.hasParent(withTag='carrierVTOL')
+playAnimation:carrier
+
+[animation_carrier]
+body_0s:{scale: 0.2}
+body_1s:{scale: 0.2}
+body_2s:{scale: 0.2}
+body_3s:{scale:  0.2}
+body_4s:{scale:  0.2}
+body_5s:{scale:  0.2}
+body_6s:{scale:  0.2}
+pingPong:false
+
+[hiddenAction_grow]
+autoTrigger:if not self.hasParent()
+stopLastAnimation:true
+
+#----------RTB actions-----------------
+
+[hiddenAction_rtb]
+autoTrigger: if self.hp(lessThan=300)
+clearAllWaypoints: true
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: helipad,airstrip,carrier,carrierVTOL
+addWaypoint_target_nearestUnit_team: own
+
+[hiddenAction_takeoff]
+autoTrigger: if self.isControlledByAI() and self.hp(full=true) 
+disconnectFromParent:true
+
+[action_rtbaction]
+text: Return To Base
+description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: helipad,airstrip,
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/runway.png
+clearAllWaypoints: true
+
+[action_rtbactioncarrier]
+text: Return To Carrier
+description: -Order the vehicle to return to the carrier. \n -It will try to land at the nearest carrier if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: carrierVTOL, carrier
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/carrierButton.png
+clearAllWaypoints: true
+addResources:setFlag=2
+
+#----------RTB actions-----------------

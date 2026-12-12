@@ -1,0 +1,13 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+#----Actions----
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=16
+#----/Actions----
+[core]
+	price: 1000,power=16
+	maxHp: 1500
+	extraBuildRangeWhenBuildingThis:150	
+	buildSpeed: 30s	

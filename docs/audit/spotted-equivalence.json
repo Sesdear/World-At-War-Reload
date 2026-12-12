@@ -1,0 +1,22 @@
+{
+  "generic/0_common_ground.template": {
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  "generic/0_common_builds.template": {
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  "generic/0_common_infantry.template": {
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  "generic/0_common_infantry_single.template": {
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  "generic/0_common_navy.template": {
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500) or numberOfUnitsInEnemyTeam(withTag='sonar',lessThan=1, withinRange=1000)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  }
+}

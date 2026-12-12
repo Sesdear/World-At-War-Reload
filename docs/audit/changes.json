@@ -1,0 +1,4748 @@
+[
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/oil derrick/oilderrickUS.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_OIL_DERRICK_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/oil derrick/oilderrickUS.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "2",
+    "after": "${AI_OIL_DERRICK_RECOMMENDEDINEACHBASENUM_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/oil derrick/oilderrickUS.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostCH/dropzoneCH.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostCH/dropzoneCH.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostCH/dropzoneCH.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "supplypostCH.ini",
+    "after": "supplypostCH.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostCH/supplypostCH.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostCH/supplypostCH.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostCH/supplypostCH.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/supplypost.template",
+    "after": "ROOT:generic/supplypost.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostRU/dropzoneRU.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostRU/dropzoneRU.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostRU/dropzoneRU.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "supplypostRU.ini",
+    "after": "supplypostRU.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostRU/supplypostRU.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostRU/supplypostRU.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostRU/supplypostRU.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/supplypost.template",
+    "after": "ROOT:generic/supplypost.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzoneUS.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzoneUS.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzoneUS.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "supplypostUS.ini",
+    "after": "supplypostUS.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzonegreen.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzonegreen.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzonegreen.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "supplypostUS.ini",
+    "after": "supplypostUS.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzonegreenReds.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzonegreenReds.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzonegreenReds.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "supplypostUS.ini",
+    "after": "supplypostUS.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/supplypostUS.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/supplypostUS.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/supplypostUS.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/supplypost.template",
+    "after": "ROOT:generic/supplypost.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostkaki/dropzonekaki.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostkaki/dropzonekaki.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostkaki/dropzonekaki.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "supplypostkaki.ini",
+    "after": "supplypostkaki.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostkaki/supplypostkaki.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostkaki/supplypostkaki.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "1",
+    "after": "${AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/supplypost/supplypostkaki/supplypostkaki.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/supplypost.template",
+    "after": "ROOT:generic/supplypost.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEP.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEP.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_RECOMMENDEDINEACHBASENUM_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEP.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPON.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPON.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_RECOMMENDEDINEACHBASENUM_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPON.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "TEP.ini",
+    "after": "TEP.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPkaki.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPkaki.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_RECOMMENDEDINEACHBASENUM_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPkaki.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "TEP.ini",
+    "after": "TEP.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPkakiON.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPkakiON.ini",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "2",
+    "after": "${AI_TACTICALELECTRICPOWER_TEP_RECOMMENDEDINEACHBASENUM_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEPkakiON.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "TEP.ini",
+    "after": "TEP.ini, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq ARG/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq ARG/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq AUS/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq AUS/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq BR/hq_BR.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq BR/hq_BR.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq CH/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq CH/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq CN/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq CN/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq DPRK/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq DPRK/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq FR/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq FR/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq GR/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq GR/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq IND/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq IND/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq IRN/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq IRN/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq IS/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq IS/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq ITA/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq ITA/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq JPN/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq JPN/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq PH/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq PH/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq PK/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq PK/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq PN/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq PN/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq ROK/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq ROK/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq RU/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq RU/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq SP/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq SP/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq SY/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq SY/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq TK/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq TK/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq UK/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq UK/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq UKR/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq UKR/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq US/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq US/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq VN/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0C_HQ_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0c_hq/hq VN/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/hq.template",
+    "after": "ROOT:generic/hq.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret0.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_SAM_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret0.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_SAM_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret0.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret1.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_SAM_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret1.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_SAM_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret1.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret2.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_SAM_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret2.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_SAM_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret2.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret3.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_SAM_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret3.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_SAM_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/SAMturret3.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/turret.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "4",
+    "after": "${AI_DEFENSE_SAM_MAXEACHBASE_4}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/turret.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "4",
+    "after": "${AI_DEFENSE_SAM_MAXGLOBAL_4}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SAM/turret.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/SAM.template, ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/SAM.template, ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/SA_2turret0.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_SA_2_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/SA_2turret0.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_SA_2_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/SA_2turret0.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/SA_2turret1.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_SA_2_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/SA_2turret1.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_SA_2_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/SA_2turret1.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/turret.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "4",
+    "after": "${AI_DEFENSE_SA_2_MAXEACHBASE_4}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/turret.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "4",
+    "after": "${AI_DEFENSE_SA_2_MAXGLOBAL_4}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/SA_2/turret.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/SAM.template, ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/SAM.template, ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefense.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefense.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefense.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/antishipdefense.template",
+    "after": "ROOT:generic/antishipdefense.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseEast.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseEast.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseEast.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/antishipdefense.template",
+    "after": "ROOT:generic/antishipdefense.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseEastkaki.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseEastkaki.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseEastkaki.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/antishipdefense.template",
+    "after": "ROOT:generic/antishipdefense.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseWestkaki.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseWestkaki.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_ANTISHIPDEFENSE_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/antishipdefense/antishipdefenseWestkaki.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/antishipdefense.template",
+    "after": "ROOT:generic/antishipdefense.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/artydugout/artillery.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_DEFENSE_ARTYDUGOUT_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/artydugout/artillery.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_ARTYDUGOUT_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/artydugout/artillery.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/barbedwire/barbedwire.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "5",
+    "after": "${AI_DEFENSE_BARBEDWIRE_MAXEACHBASE_5}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/barbedwire/barbedwire.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "10",
+    "after": "${AI_DEFENSE_BARBEDWIRE_MAXGLOBAL_10}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/barbedwire/barbedwire.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/gate/walldoor.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_GATE_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/gate/walldoor.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/gatevertical/gate_vertical.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_GATEVERTICAL_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/gatevertical/gate_vertical.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/laserDefense/laserKaki.ini",
+    "section": "core",
+    "key": "name",
+    "before": null,
+    "after": "laserDefenseKaki"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/laserDefense/turret.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_DEFENSE_LASERDEFENSE_MAXEACHBASE_3}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/laserDefense/turret.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_LASERDEFENSE_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/laserDefense/turret.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/laserdefense.template",
+    "after": "ROOT:generic/laserdefense.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/minefield_at_ap/minefield_ap.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "10",
+    "after": "${AI_DEFENSE_MINEFIELD_AT_AP_MAXEACHBASE_10}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/minefield_at_ap/minefield_ap.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "40",
+    "after": "${AI_DEFENSE_MINEFIELD_AT_AP_MAXGLOBAL_40}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/minefield_at_ap/minefield_ap.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/minefield_at_ap/minefield_at.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "10",
+    "after": "${AI_DEFENSE_MINEFIELD_AT_AP_MAXEACHBASE_10}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/minefield_at_ap/minefield_at.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "40",
+    "after": "${AI_DEFENSE_MINEFIELD_AT_AP_MAXGLOBAL_40}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/minefield_at_ap/minefield_at.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/radar/radarmod.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_DEFENSE_RADAR_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/radar/radarmod.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "4",
+    "after": "${AI_DEFENSE_RADAR_MAXGLOBAL_4}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/radar/radarmod.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/seamine/seamine.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "10",
+    "after": "${AI_DEFENSE_SEAMINE_MAXEACHBASE_10}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/seamine/seamine.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "40",
+    "after": "${AI_DEFENSE_SEAMINE_MAXGLOBAL_40}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/seamine/seamine.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/sonoboy/sonoboy.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_DEFENSE_SONOBOY_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/sonoboy/sonoboy.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "4",
+    "after": "${AI_DEFENSE_SONOBOY_MAXGLOBAL_4}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/sonoboy/sonoboy.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/stingerdefense/stingerdefense.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_DEFENSE_STINGERDEFENSE_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/stingerdefense/stingerdefense.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_STINGERDEFENSE_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/stingerdefense/stingerdefense.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/tanktrap/tankTrap.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "5",
+    "after": "${AI_DEFENSE_TANKTRAP_MAXEACHBASE_5}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/tanktrap/tankTrap.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "10",
+    "after": "${AI_DEFENSE_TANKTRAP_MAXGLOBAL_10}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/tanktrap/tankTrap.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/towdefense/towdefense.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_DEFENSE_TOWDEFENSE_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/towdefense/towdefense.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_TOWDEFENSE_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/towdefense/towdefense.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/turret/turret0.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "2",
+    "after": "${AI_DEFENSE_TURRET_MAXEACHBASE_2}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/turret/turret0.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_DEFENSE_TURRET_MAXGLOBAL_8}"
+  },
+  {
+    "file": "Factions/0_Builds/0d_base_defenses/turret/turret0.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad ARG/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad ARG/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad AUS/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad AUS/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad BR/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad BR/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad CH/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad CH/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad CN/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad CN/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad DPRK/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad DPRK/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad FR/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad FR/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad GR/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad GR/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad IND/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad IND/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad IRN/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad IRN/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad IS/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad IS/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad ITA/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad ITA/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad JPN/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad JPN/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad PH/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad PH/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad PN/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad PN/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad ROK/ROK_helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad ROK/ROK_helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad RU/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad RU/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad SP/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad SP/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad SY/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad SY/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad TK/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad TK/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad UK/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad UK/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad UKR/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad UKR/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad US/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad US/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad VN/helipad.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3A_HELIPAD_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3a_helipad/helipad VN/helipad.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/helipad.template",
+    "after": "ROOT:generic/helipad.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3c_strategic_airstrips/strategic_airstrips_generic/strategic_airstrips_Generic.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3C_STRATEGIC_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3c_strategic_airstrips/strategic_airstrips_generic/strategic_airstrips_Generic.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/airstrip_tactical.template",
+    "after": "ROOT:generic/airstrip_tactical.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aiistripdrone.template",
+    "after": "ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aiistripdrone.template",
+    "after": "ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/IND/IND_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/IND/IND_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/IND/IND_droneairstrip.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aiistripdrone.template",
+    "after": "ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/ROK/ROK_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/ROK/ROK_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/ROK/ROK_droneairstrip.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aiistripdrone.template",
+    "after": "ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aiistripdrone.template",
+    "after": "ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aiistripdrone.template",
+    "after": "ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aiistripdrone.template",
+    "after": "ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ARG/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ARG/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ARG/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock AUS/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock AUS/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock AUS/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock BR/BR_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock BR/BR_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock BR/BR_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock CH/CH_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock CH/CH_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock CH/CH_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock CN/CN_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock CN/CN_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock CN/CN_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock DPRK/DPRK_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock DPRK/DPRK_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock DPRK/DPRK_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock FR/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock FR/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock FR/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock GR/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock GR/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock GR/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IND/IND_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IND/IND_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IND/IND_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IRN/IRN_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IRN/IRN_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IRN/IRN_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IS/IS_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IS/IS_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IS/IS_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ITA/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ITA/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ITA/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock JPN/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock JPN/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock JPN/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PH/PH_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PH/PH_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PH/PH_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PN/PN_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PN/PN_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PN/PN_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ROK/ROK_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ROK/ROK_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ROK/ROK_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock RU/RU_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock RU/RU_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock RU/RU_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock SP/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock SP/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock SP/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock SY/SY_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock SY/SY_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock SY/SY_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock TK/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock TK/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock TK/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock UK/dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock UK/dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock UK/dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock UKR/UKR_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock UKR/UKR_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock UKR/UKR_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock US/US_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock US/US_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock US/US_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock VN/VN_dock.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_4A_DOCKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock VN/VN_dock.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_4A_DOCKS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock VN/VN_dock.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/dock.template",
+    "after": "ROOT:generic/dock.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/9a_nuclear_structures/nuke_launcher esat.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "0",
+    "after": "${AI_9A_NUCLEAR_STRUCTURES_MAXEACHBASE_0}"
+  },
+  {
+    "file": "Factions/0_Builds/9a_nuclear_structures/nuke_launcher esat.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Builds/9a_nuclear_structures/nuke_launcher.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_9A_NUCLEAR_STRUCTURES_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Builds/9a_nuclear_structures/nuke_launcher.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/Merc/hq Merc/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0_NEUTRAL_MERC_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Neutral/Merc/hq Merc/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/UN/hq UN/hq.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_0_NEUTRAL_UN_MAXEACHBASE_1}"
+  },
+  {
+    "file": "Factions/0_Neutral/UN/hq UN/hq.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/flare/flare.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/flare/flare.ini",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": null,
+    "after": "${TEMPORARY_HELPERS_IGNORE_CAP}"
+  },
+  {
+    "file": "Factions/0_Neutral/flare/flare.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Neutral/harpoon/harpoon.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Neutral/napalm/napalm.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "5",
+    "after": "${AI_0_NEUTRAL_NAPALM_MAXEACHBASE_5}"
+  },
+  {
+    "file": "Factions/0_Neutral/napalm/napalm.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "10",
+    "after": "${AI_0_NEUTRAL_NAPALM_MAXGLOBAL_10}"
+  },
+  {
+    "file": "Factions/0_Neutral/napalm/napalm.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/napalm/napalm.ini",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": null,
+    "after": "${TEMPORARY_HELPERS_IGNORE_CAP}"
+  },
+  {
+    "file": "Factions/0_Neutral/parachute/Parachute.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/parachute/Parachute.ini",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": null,
+    "after": "${TEMPORARY_HELPERS_IGNORE_CAP}"
+  },
+  {
+    "file": "Factions/0_Neutral/parachute/Parachute1.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/parachute/Parachute1.ini",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": null,
+    "after": "${TEMPORARY_HELPERS_IGNORE_CAP}"
+  },
+  {
+    "file": "Factions/0_Neutral/parachute/Parachute2.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/parachute/Parachute2.ini",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": null,
+    "after": "${TEMPORARY_HELPERS_IGNORE_CAP}"
+  },
+  {
+    "file": "Factions/0_Neutral/smoke/smoke.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Neutral/smoke/smoke.ini",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": null,
+    "after": "${TEMPORARY_HELPERS_IGNORE_CAP}"
+  },
+  {
+    "file": "Factions/0_Neutral/smoke/smoke.ini",
+    "section": "effect_smoke",
+    "key": "life",
+    "before": "300",
+    "after": "210"
+  },
+  {
+    "file": "Factions/0_Neutral/smoke/smoke.ini",
+    "section": "hiddenAction_smoke",
+    "key": "spawnEffects",
+    "before": "CUSTOM:smoke*3",
+    "after": "CUSTOM:smoke*2"
+  },
+  {
+    "file": "Factions/0_Neutral/tomahawk/tomahawk.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/AW_E2 US/E2.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "1",
+    "after": "${AI_0_UNITS_AIR_AWACS_MAXGLOBAL_1}"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/AW_E2 US/E2.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationnavy.template",
+    "after": "ROOT:generic/aviationnavy.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/Beriev A-50/Beriev A-50.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "1",
+    "after": "${AI_0_UNITS_AIR_AWACS_MAXGLOBAL_1}"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/Beriev A-50/Beriev A-50.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationbigslow.template",
+    "after": "ROOT:generic/aviationbigslow.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/Beriev A-50/Beriev A-50.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/E3 Sentry/E3 Sentry.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "1",
+    "after": "${AI_0_UNITS_AIR_AWACS_MAXGLOBAL_1}"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/E3 Sentry/E3 Sentry.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationbigslow.template",
+    "after": "ROOT:generic/aviationbigslow.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/E3 Sentry/E3 Sentry.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/KJ600/Kj600.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "1",
+    "after": "${AI_0_UNITS_AIR_AWACS_MAXGLOBAL_1}"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/KJ600/Kj600.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationnavy.template",
+    "after": "ROOT:generic/aviationnavy.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/TR_Shaanxi Y-8 CH/Shaanxi KJ-500.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "1",
+    "after": "${AI_0_UNITS_AIR_AWACS_MAXGLOBAL_1}"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/TR_Shaanxi Y-8 CH/Shaanxi KJ-500.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationbigslow.template",
+    "after": "ROOT:generic/aviationbigslow.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/TR_Shaanxi Y-8 CH/Shaanxi KJ-500.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/aew&c/E7 Sentry.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "1",
+    "after": "${AI_0_UNITS_AIR_AWACS_MAXGLOBAL_1}"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/aew&c/E7 Sentry.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviation.template",
+    "after": "ROOT:generic/aviation.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/AWACS/aew&c/E7 Sentry.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F14 IRN/F14.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14B.ini",
+    "section": "arm_2",
+    "key": "image_end",
+    "before": "F14WingR.png",
+    "after": "f14wingR.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14Fast.ini",
+    "section": "arm_2",
+    "key": "image_end",
+    "before": "F14WingR.png",
+    "after": "f14wingR.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14FastGuided.ini",
+    "section": "arm_2",
+    "key": "image_end",
+    "before": "F14WingR.png",
+    "after": "f14wingR.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14Fastbomb.ini",
+    "section": "arm_2",
+    "key": "image_end",
+    "before": "F14WingR.png",
+    "after": "f14wingR.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14bomb.ini",
+    "section": "arm_2",
+    "key": "image_end",
+    "before": "F14WingR.png",
+    "after": "f14wingR.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14guided.ini",
+    "section": "arm_2",
+    "key": "image_end",
+    "before": "F14WingR.png",
+    "after": "f14wingR.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F15 JPN/f15.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F15D Ra'am IS/f15.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F15c US/f15.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/F15stolmtd US/F15stolmtd_US.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su-27/Sukhoi27.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su-37/Sukhoi37.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su-47/Sukhoi47.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su27M_Su35/Sukhoi35.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/RU_su-35s/Sukhoi35s.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/Su27 UKR/Sukhoi27.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air superiority Fighters/j11/j11.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/a400base.template",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/an12.template",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/c130base.template",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/c17base.template",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/il76base.template",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/CH_y_20/y_20.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/TR_c5/c5.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Air transports/c130 US/c130.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/AT_F15E/f15.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/AT_F15E IS/f15.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/AT_F15K/f15.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/Su25a RU/su25.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/Xian JH-7/Xian JH-7.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/a10 US/a10.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/a10 US/a10a.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/a37b/a37b.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/amx/amx.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/embraer super tucano PH_BR/supertucano.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/f111 US/F111.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/f111 cold war/F111.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/f117 US/f117.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/ia58 ARG/ia58.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/j16 CH/j16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/su24 RU/su24.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/su24 UKR/su24.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/su25 UKR/su25.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/su25T RU/su25.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/su34 RU/su34.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/su34m RU/su34.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/tornado ADV/tornadoADV.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/tornado GR/tornadoGR.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Attakers_FighterBombers/tornado ITA/tornadoITA.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Electronic Warfare/EA-18G Growler/EA-18G Growler.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Electronic Warfare/EA-18G Growler/EA-18G GrowlerReload.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Electronic Warfare/ea6prowler/ea6prowler.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Electronic Warfare/ea6prowler/ea6prowlerReload.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/A-4AR ARG/A-4AR.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-16 ROK/f16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-16 UKR/f16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-16 US/f16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-16 VN/f16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-16I Sufa IS/f16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-16XL US/f16xl.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-2 JPN/f16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/F-5 BR/F-5.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/FA50 PH/fa50.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/FR_mirage2000c/mirage2000fr.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/Su30 IND/Sukhoi30.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/Su30 VN/Sukhoi30.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/eurofighter GR/eurofighter.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/eurofighter ITA/eurofighter.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/eurofighter SP/eurofighter.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/eurofighter UK/eurofighter.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/f4 IRN/f4.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/f4 JPN/f4.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/f4 TK/f4.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/j10 CH/j10.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "J10wreck.png",
+    "after": "J10Wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/j10 CH/j10.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/jas39/jas39.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig17 sovietera/mig17.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig21 DPRK/mig21.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig21 SY/mig21.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig21 sovietera/mig21.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig29 DPRK/mig29.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig29 IRN/mig29.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig29 PN/mig29.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig29 RU/mig29.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig29 SY/mig29.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters/mig29 UKR/mig29.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters Navy/NV_av8 SP/av8_carrier.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters Navy/NV_av8 US/av8 vtol carrier.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters Navy/NV_f18 AUS CN/f18CN.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters Navy/NV_f18 US/f18US_carrier.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Fighters Navy/NV_rafale FR/rafale_carrier.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Gunships/GN_ac130U US/ac130u.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Gunships/GN_ac130a US/ac130a.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Attack/AHNV_ah1w/AH1.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Attack/AHNV_ah1z/AH1.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Attack/IND_HalLCH/HalLCH.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Attack/JPN_oh1/OH1.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Attack/ah1 PH/AH1.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Attack/rah-66 US/rah-66rockets.ini",
+    "section": "action_radar",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800) and not self.transportingUnitWithTags(includes='samad') and self.isFlying()",
+    "after": "if not self.transportingUnitWithTags(includes='samad') and self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Attack/rah-66 US/rah-66rockets.ini",
+    "section": "hiddenAction_flare",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950) and self.isFlying()",
+    "after": "if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950)"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Trans/mh47g US/mh47g.ini",
+    "section": "graphics",
+    "key": "image_turret",
+    "before": "ROOT:/common/minigun.png",
+    "after": "ROOT:/common/Minigun.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Trans/uh60 US/uh60.ini",
+    "section": "graphics",
+    "key": "image_turret",
+    "before": "ROOT:/common/minigun.png",
+    "after": "ROOT:/common/Minigun.png"
+  },
+  {
+    "file": "Factions/0_Units Air/Heli Trans/v22 US/v22.ini",
+    "section": "graphics",
+    "key": "image_turret",
+    "before": "ROOT:/common/minigun.png",
+    "after": "ROOT:/common/Minigun.png"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/ARG_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/BR_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/CN_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/GR_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/IRN_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/JPN_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/ROK_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/SP_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/UK_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/US_p3/p3.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/antisub aircraft/p8/p8.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/drones/DR_bayraktartb2/DR_bayraktartb2.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/drones/DR_su70/su70.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/drones/eurodrone/eurodrone.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/drones/forpost-r/forpost-r.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/drones/wz10/wz10.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/interceptor/mig_31k/mig31k_.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/SR71/sr71.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "2",
+    "after": "${AI_0_UNITS_AIR_SPYPLANE_MAXGLOBAL_2}"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/SR71/sr71.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviation.template",
+    "after": "ROOT:generic/aviation.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/SR71/sr71.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/U2/u2.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "2",
+    "after": "${AI_0_UNITS_AIR_SPYPLANE_MAXGLOBAL_2}"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/U2/u2.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviation.template",
+    "after": "ROOT:generic/aviation.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/U2/u2.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/balloon/balloon - Copy.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "2",
+    "after": "${AI_0_UNITS_AIR_SPYPLANE_MAXGLOBAL_2}"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/balloon/balloon - Copy.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/balloon/balloon - Copy.ini",
+    "section": "hiddenAction_radar",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800) and not self.transportingUnitWithTags(includes='samad') and self.isFlying()",
+    "after": "if not self.transportingUnitWithTags(includes='samad') and self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/balloon/balloon.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "2",
+    "after": "${AI_0_UNITS_AIR_SPYPLANE_MAXGLOBAL_2}"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/balloon/balloon.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/balloon/balloon.ini",
+    "section": "hiddenAction_radar",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800) and not self.transportingUnitWithTags(includes='samad') and self.isFlying()",
+    "after": "if not self.transportingUnitWithTags(includes='samad') and self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/m55/m55.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "2",
+    "after": "${AI_0_UNITS_AIR_SPYPLANE_MAXGLOBAL_2}"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/m55/m55.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviation.template",
+    "after": "ROOT:generic/aviation.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/spyplane/m55/m55.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/CH_j20/j20.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/IS_F-35I Adir/f35.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/RU_su57/pak_fa.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/RU_su57/su57.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/RU_su75/su75.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_b2/b2.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_f22/f22.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_f35A/f35a.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_f35B/f35AirToAir.ini",
+    "section": "hiddenAction_flare",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950) and self.isFlying()",
+    "after": "if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950)"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_f35B/f35AirToAir.ini",
+    "section": "hiddenAction_radar",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800) and not self.transportingUnitWithTags(includes='samad') and self.isFlying()",
+    "after": "if not self.transportingUnitWithTags(includes='samad') and self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_f35B/f35GPbombs.ini",
+    "section": "hiddenAction_flare",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950) and self.isFlying()",
+    "after": "if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950)"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_f35B/f35GPbombs.ini",
+    "section": "hiddenAction_radar",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800) and not self.transportingUnitWithTags(includes='samad') and self.isFlying()",
+    "after": "if not self.transportingUnitWithTags(includes='samad') and self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)"
+  },
+  {
+    "file": "Factions/0_Units Air/stealth/US_yf22/yf22.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/strategic bombers/Tu160/tu160.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/strategic bombers/Xian H6/tu16.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/strategic bombers/b1b/b1b.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/strategic bombers/b52/b52.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/strategic bombers/tu22/tu22.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/strategic bombers/tu95/tu142.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/strategic bombers/tu95/tu95.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/0_tankerplanebase/kc130base.template",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_0_UNITS_AIR_TANKERS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/0_tankerplanebase/kc130base.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationtanker.template",
+    "after": "ROOT:generic/aviationtanker.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/0_tankerplanebase/kc130base.template",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/CH_hy_6/CH_hy_6.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_0_UNITS_AIR_TANKERS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/CH_hy_6/CH_hy_6.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationtanker.template",
+    "after": "ROOT:generic/aviationtanker.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/CH_hy_6/CH_hy_6.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/CH_yu20/CH_yu20.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_0_UNITS_AIR_TANKERS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/CH_yu20/CH_yu20.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationtanker.template",
+    "after": "ROOT:generic/aviationtanker.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/CH_yu20/CH_yu20.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/IND_il78/il78ind.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_0_UNITS_AIR_TANKERS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/IND_il78/il78ind.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationtanker.template",
+    "after": "ROOT:generic/aviationtanker.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/IND_il78/il78ind.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/KA_6D/KA_6D.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_0_UNITS_AIR_TANKERS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/KA_6D/KA_6D.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationtankerNAVY.template",
+    "after": "ROOT:generic/aviationtankerNAVY.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/RU_il78/il78ru.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_0_UNITS_AIR_TANKERS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/RU_il78/il78ru.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationtanker.template",
+    "after": "ROOT:generic/aviationtanker.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/RU_il78/il78ru.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/US_kc135/k135.ini",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_0_UNITS_AIR_TANKERS_MAXGLOBAL_3}"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/US_kc135/k135.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/aviationtanker.template",
+    "after": "ROOT:generic/aviationtanker.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "Factions/0_Units Air/tankers/US_kc135/k135.ini",
+    "section": "graphics",
+    "key": "movementEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Mortar team/Mortar CH/mortar.ini",
+    "section": "hiddenAction_deployAI",
+    "key": "autoTrigger",
+    "before": "if self.isControlledByAI() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry') and not self.isOverWater()",
+    "after": "if self.isControlledByAI() and not self.isOverWater() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry')"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Mortar team/Mortar EU/mortar.ini",
+    "section": "hiddenAction_deployAI",
+    "key": "autoTrigger",
+    "before": "if self.isControlledByAI() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry') and not self.isOverWater()",
+    "after": "if self.isControlledByAI() and not self.isOverWater() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry')"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Mortar team/Mortar RU/mortar.ini",
+    "section": "hiddenAction_deployAI",
+    "key": "autoTrigger",
+    "before": "if self.isControlledByAI() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry') and not self.isOverWater()",
+    "after": "if self.isControlledByAI() and not self.isOverWater() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry')"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Mortar team/Mortar US/mortar.ini",
+    "section": "hiddenAction_deployAI",
+    "key": "autoTrigger",
+    "before": "if self.isControlledByAI() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry') and not self.isOverWater()",
+    "after": "if self.isControlledByAI() and not self.isOverWater() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry')"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Mortar team/Mortar kaki/mortar.ini",
+    "section": "hiddenAction_deployAI",
+    "key": "autoTrigger",
+    "before": "if self.isControlledByAI() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry') and not self.isOverWater()",
+    "after": "if self.isControlledByAI() and not self.isOverWater() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=380,withTag='infantry')"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Stinger/stinger CN/stinger.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "../../../../common/inf5LegsRU.png",
+    "after": "../../../../common/inf5legsRU.png"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Stinger/stinger FR/stinger.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "../../../../common/inf5LegsRU.png",
+    "after": "../../../../common/inf5legsRU.png"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Stinger/stinger GR/stinger.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "../../../../common/inf5LegsRU.png",
+    "after": "../../../../common/inf5legsRU.png"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Stinger/stinger IS/stinger.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "../../../../common/inf5LegsRU.png",
+    "after": "../../../../common/inf5legsRU.png"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Stinger/stinger SP/stinger.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "../../../../common/inf5LegsRU.png",
+    "after": "../../../../common/inf5legsRU.png"
+  },
+  {
+    "file": "Factions/0_Units Infantry/Stinger/stinger UK/stinger.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "../../../../common/inf5LegsRU.png",
+    "after": "../../../../common/inf5legsRU.png"
+  },
+  {
+    "file": "Factions/0_Units Land/0b_fuel_vehicle/gastruckwestgreen.ini",
+    "section": "hiddenAction_movetosupply2",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInTeam(greaterThan=0, withTag='fuellandneeded') and not self.hasFlag(id=1)",
+    "after": "if not self.hasFlag(id=1) and numberOfUnitsInTeam(greaterThan=0, withTag='fuellandneeded')"
+  },
+  {
+    "file": "Factions/0_Units Land/4a_apc_ifv_mcv/JPN_type_16/type16.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/4a_apc_ifv_mcv/ROK_kw2/kw2.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/4a_apc_ifv_mcv/US_M1283/US_M1283.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "M113.png",
+    "after": "m113.png"
+  },
+  {
+    "file": "Factions/0_Units Land/4a_apc_ifv_mcv/US_m1128/m1128.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/4a_apc_ifv_mcv/ee9_cascavel/ee9_cascavel.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5a_spa/M1287/m1287.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "wreck.png",
+    "after": "Wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/PL k239_chunmoo/k239.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/ROK k239_chunmoo/KTSSM.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/ROK k239_chunmoo/k239.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/bm21 IND/bm21.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/bm21 IRN/bm21.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/bm21 RU/bm21.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/bm21 SY/bm21.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/bm30 IND/bm30.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/cp30/cp30.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/k136 ROK/k136.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/5b_mlrs/phl_03 CH/phl_03.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "BodyWreck.png",
+    "after": "Bodywreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/CH_type88-96/type96.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/RU_ t14/t14armata.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/RU_t64/t64b.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/RU_t80U/t80.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/T84/t84.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/T84/t84_oplot.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/k1a2 ROK/k1a2.ini",
+    "section": "turret_3",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/k2 ROK/k2.ini",
+    "section": "turret_3",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m10_booker/m10_booker.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m10_booker/m10_booker.ini",
+    "section": "graphics",
+    "key": "image_turret",
+    "before": "Turret.png",
+    "after": "turret.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m10_booker/m10_booker_ERA.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "BodyRA.png",
+    "after": "bodyRA.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m1a2/M1A2SEPv2.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m1a2/M1A2SEPv3.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m1a2/M1A2SEPv4.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m1a2/abrams.ini",
+    "section": "turret_2",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m1a2 AUS/abrams.ini",
+    "section": "turret_3",
+    "key": "image",
+    "before": "cannon.png",
+    "after": "Cannon.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m1a2_green/M1A2SEPv2.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/m1a2_green/abrams.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/merkava iii/merkava iii.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/merkava iv/merkava iv.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/merkava iv/merkava iv.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/pt76/pt76.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/pt76/pt76.ini",
+    "section": "graphics",
+    "key": "image_turret",
+    "before": "TurretF.png",
+    "after": "turretF.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/pt76/pt76.ini",
+    "section": "graphics",
+    "key": "image_wreak",
+    "before": "Wreck.png",
+    "after": "wreck.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/t80U/t80.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Land/6a_mbt/t90s IND/t90.ini",
+    "section": "graphics",
+    "key": "image",
+    "before": "Body.png",
+    "after": "body.png"
+  },
+  {
+    "file": "Factions/0_Units Navy/0a_oil_tanker/gasship.ini",
+    "section": "hiddenAction_movetosupply2",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInTeam(greaterThan=0, withTag='fuelshipneeded') and not self.hasFlag(id=1)",
+    "after": "if not self.hasFlag(id=1) and numberOfUnitsInTeam(greaterThan=0, withTag='fuelshipneeded')"
+  },
+  {
+    "file": "Factions/0_Units Navy/1a_patrolships/halifax-class IS/halifax-class.ini",
+    "section": "core",
+    "key": "name",
+    "before": "halifax",
+    "after": "halifaxIS"
+  },
+  {
+    "file": "all-units.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "all-units.template",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": "true",
+    "after": null
+  },
+  {
+    "file": "all-units.template",
+    "section": "effect_flak",
+    "key": "fadeOut",
+    "before": "false",
+    "after": "true"
+  },
+  {
+    "file": "all-units.template",
+    "section": "effect_flak",
+    "key": "life",
+    "before": "2000",
+    "after": "90"
+  },
+  {
+    "file": "all-units.template",
+    "section": "effect_trail",
+    "key": "life",
+    "before": "50",
+    "after": "35"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_100MBT",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_105MBT",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_115MBT",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_120MBT",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_125MBT",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_76MBT",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_90MBT",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_SPACannon",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_cannoncruiser",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_cannonpatrol",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_flak",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_grenadelauncher",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_grenadelauncherinfantry",
+    "key": "trailEffectRate",
+    "before": "1",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_mortar",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "all-units.template",
+    "section": "projectile_stinger",
+    "key": "trailEffectRate",
+    "before": "0.5",
+    "after": "2"
+  },
+  {
+    "file": "choser/chooser vs.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_CHOOSER_CHOOSER_VS_MAXEACHBASE_3}"
+  },
+  {
+    "file": "choser/chooser vs.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "choser/chooser vs.ini",
+    "section": "core",
+    "key": "displayText",
+    "before": "MW:WAW Factions East vs West",
+    "after": "World At War Reload by HLNikNiky - East vs West"
+  },
+  {
+    "file": "choser/chooser.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_CHOOSER_CHOOSER_MAXEACHBASE_3}"
+  },
+  {
+    "file": "choser/chooser.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "choser/chooser.ini",
+    "section": "core",
+    "key": "displayText",
+    "before": "MW:WAW Factions Free for All",
+    "after": "World At War Reload by HLNikNiky - Free for All"
+  },
+  {
+    "file": "choser/deletebuilder/deletebuilder.ini",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_CHOOSER_DELETEBUILDER_MAXEACHBASE_3}"
+  },
+  {
+    "file": "choser/deletebuilder/deletebuilder.ini",
+    "section": "core",
+    "key": "copyFrom",
+    "before": null,
+    "after": "ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "choser/deletebuilder/deletebuilder.ini",
+    "section": "core",
+    "key": "ignoreInUnitCapCalculation",
+    "before": null,
+    "after": "${TEMPORARY_HELPERS_IGNORE_CAP}"
+  },
+  {
+    "file": "generic/0_common_builds.template",
+    "section": "hiddenAction_nonspotted",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  {
+    "file": "generic/0_common_ground.template",
+    "section": "hiddenAction_nonspotted",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  {
+    "file": "generic/0_common_infantry.template",
+    "section": "hiddenAction_nonspotted",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  {
+    "file": "generic/0_common_infantry_single.template",
+    "section": "hiddenAction_leaderabsent",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInTeam(withTag='leader',lessThan=1, withinRange=50) and self.hasFlag(id=1)",
+    "after": "if self.hasFlag(id=1) and numberOfUnitsInTeam(withTag='leader',lessThan=1, withinRange=50)"
+  },
+  {
+    "file": "generic/0_common_infantry_single.template",
+    "section": "hiddenAction_leaderpresent",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInTeam(withTag='leader',greaterThan=0, withinRange=50) and not self.hasFlag(id=1)",
+    "after": "if not self.hasFlag(id=1) and numberOfUnitsInTeam(withTag='leader',greaterThan=0, withinRange=50)"
+  },
+  {
+    "file": "generic/0_common_infantry_single.template",
+    "section": "hiddenAction_nonspotted",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  {
+    "file": "generic/0_common_navy.template",
+    "section": "hiddenAction_nonspotted",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane',lessThan=1, withinRange=550)or numberOfUnitsInEnemyTeam(withTag='sniper',lessThan=1, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship',lessThan=1, withinRange=500) or numberOfUnitsInEnemyTeam(withTag='sonar',lessThan=1, withinRange=1000)",
+    "after": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)"
+  },
+  {
+    "file": "generic/BUILD_heavyBarracks.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_BUILD_HEAVYBARRACKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/BUILD_heavyBarracks.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/BUILD_ops.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_BUILD_OPS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/BUILD_ops.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/airstrip.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_AIRSTRIP_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/airstrip.template",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_GENERIC_AIRSTRIP_MAXGLOBAL_3}"
+  },
+  {
+    "file": "generic/airstrip.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/airstrip_navy.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_AIRSTRIP_NAVY_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/airstrip_navy.template",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "3",
+    "after": "${AI_GENERIC_AIRSTRIP_NAVY_MAXGLOBAL_3}"
+  },
+  {
+    "file": "generic/airstrip_navy.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/airstrip_strategic.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_AIRSTRIP_STRATEGIC_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/airstrip_strategic.template",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "1",
+    "after": "${AI_GENERIC_AIRSTRIP_STRATEGIC_MAXGLOBAL_1}"
+  },
+  {
+    "file": "generic/airstrip_strategic.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/armor.template",
+    "section": "hiddenAction_reloadSmoke",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=800) and self.resource(type='localsmoke',lessThan=3)",
+    "after": "if self.resource(type='localsmoke',lessThan=3) and numberOfUnitsInEnemyTeam(lessThan=1, withinRange=800)"
+  },
+  {
+    "file": "generic/armor.template",
+    "section": "",
+    "key": "<syntax>",
+    "before": "core]",
+    "after": "[core]"
+  },
+  {
+    "file": "generic/armoredCavalry.template",
+    "section": "hiddenAction_reloadSmoke",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=800) and self.resource(type='localsmoke',lessThan=3)",
+    "after": "if self.resource(type='localsmoke',lessThan=3) and numberOfUnitsInEnemyTeam(lessThan=1, withinRange=800)"
+  },
+  {
+    "file": "generic/armoredCavalry.template",
+    "section": "",
+    "key": "<syntax>",
+    "before": "core]",
+    "after": "[core]"
+  },
+  {
+    "file": "generic/aviationtanker.template",
+    "section": "hiddenAction_movetosupply2",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInTeam(greaterThan=0, withTag='fuelairneeded') and not self.hasFlag(id=1)",
+    "after": "if not self.hasFlag(id=1) and numberOfUnitsInTeam(greaterThan=0, withTag='fuelairneeded')"
+  },
+  {
+    "file": "generic/aviationtankerNAVY.template",
+    "section": "hiddenAction_movetosupply2",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInTeam(greaterThan=0, withTag='fuelairneeded') and not self.hasFlag(id=1)",
+    "after": "if not self.hasFlag(id=1) and numberOfUnitsInTeam(greaterThan=0, withTag='fuelairneeded')"
+  },
+  {
+    "file": "generic/barracks.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_BARRACKS_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/barracks.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/cargo.template",
+    "section": "ai",
+    "key": "whenUsingAsHarvester_recommendedGlobal",
+    "before": "15",
+    "after": "${AI_GENERIC_CARGO_WHENUSINGASHARVESTER_RECOMMENDEDGLOBAL_15}"
+  },
+  {
+    "file": "generic/cargo.template",
+    "section": "ai",
+    "key": "whenUsingAsHarvester_recommendedInEachBase",
+    "before": "5",
+    "after": "${AI_GENERIC_CARGO_WHENUSINGASHARVESTER_RECOMMENDEDINEACHBASE_5}"
+  },
+  {
+    "file": "generic/cargo.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/00_flags_decals.template, ROOT:generic/0_sam_detector.template, ROOT:generic/0_common_aviation_rank.template",
+    "after": "ROOT:generic/00_flags_decals.template, ROOT:generic/0_sam_detector.template, ROOT:generic/0_common_aviation_rank.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/cargo_ground.template",
+    "section": "ai",
+    "key": "whenUsingAsHarvester_recommendedGlobal",
+    "before": "15",
+    "after": "${AI_GENERIC_CARGO_GROUND_WHENUSINGASHARVESTER_RECOMMENDEDGLOBAL_15}"
+  },
+  {
+    "file": "generic/cargo_ground.template",
+    "section": "ai",
+    "key": "whenUsingAsHarvester_recommendedInEachBase",
+    "before": "5",
+    "after": "${AI_GENERIC_CARGO_GROUND_WHENUSINGASHARVESTER_RECOMMENDEDINEACHBASE_5}"
+  },
+  {
+    "file": "generic/cargo_ground.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_ground.template",
+    "after": "ROOT:generic/0_common_ground.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/drone.template",
+    "section": "action_radar",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800) and not self.transportingUnitWithTags(includes='samad')",
+    "after": "if not self.transportingUnitWithTags(includes='samad') and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)"
+  },
+  {
+    "file": "generic/factory.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_FACTORY_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/factory.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/flares.template",
+    "section": "hiddenAction_IR",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='missileIR',greaterThan=0, withinRange=500) and self.isFlying()",
+    "after": "if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='missileIR',greaterThan=0, withinRange=500)"
+  },
+  {
+    "file": "generic/flares.template",
+    "section": "hiddenAction_flare",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950) and self.isFlying()",
+    "after": "if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950)"
+  },
+  {
+    "file": "generic/fueldepot.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "6",
+    "after": "${AI_GENERIC_FUELDEPOT_MAXEACHBASE_6}"
+  },
+  {
+    "file": "generic/fueldepot.template",
+    "section": "ai",
+    "key": "recommendedInEachBaseNum",
+    "before": "4",
+    "after": "${AI_GENERIC_FUELDEPOT_RECOMMENDEDINEACHBASENUM_4}"
+  },
+  {
+    "file": "generic/fueldepot.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/helicopter.template",
+    "section": "",
+    "key": "<syntax>",
+    "before": "core]",
+    "after": "[core]"
+  },
+  {
+    "file": "generic/helicopternull.template",
+    "section": "",
+    "key": "<syntax>",
+    "before": "core]",
+    "after": "[core]"
+  },
+  {
+    "file": "generic/helicoptertorp.template",
+    "section": "",
+    "key": "<syntax>",
+    "before": "core]",
+    "after": "[core]"
+  },
+  {
+    "file": "generic/helicopterutility.template",
+    "section": "",
+    "key": "<syntax>",
+    "before": "core]",
+    "after": "[core]"
+  },
+  {
+    "file": "generic/lightfactory.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "1",
+    "after": "${AI_GENERIC_LIGHTFACTORY_MAXEACHBASE_1}"
+  },
+  {
+    "file": "generic/lightfactory.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/mechanizedinfantry.template",
+    "section": "",
+    "key": "<syntax>",
+    "before": "core]",
+    "after": "[core]"
+  },
+  {
+    "file": "generic/phalanx.template",
+    "section": "ai",
+    "key": "maxEachBase",
+    "before": "3",
+    "after": "${AI_GENERIC_PHALANX_MAXEACHBASE_3}"
+  },
+  {
+    "file": "generic/phalanx.template",
+    "section": "ai",
+    "key": "maxGlobal",
+    "before": "8",
+    "after": "${AI_GENERIC_PHALANX_MAXGLOBAL_8}"
+  },
+  {
+    "file": "generic/phalanx.template",
+    "section": "core",
+    "key": "copyFrom",
+    "before": "ROOT:generic/0_common_builds.template",
+    "after": "ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template"
+  },
+  {
+    "file": "generic/utilityaviation.template",
+    "section": "hiddenAction_flare",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950) and self.isFlying()",
+    "after": "if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950)"
+  },
+  {
+    "file": "generic/utilityaviation.template",
+    "section": "hiddenAction_radar",
+    "key": "autoTrigger",
+    "before": "if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800) and not self.transportingUnitWithTags(includes='samad') and self.isFlying()",
+    "after": "if not self.transportingUnitWithTags(includes='samad') and self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)"
+  },
+  {
+    "file": "Factions/0_Units Land/2b_ordnance/AT_kaki/deployed.ini",
+    "section": "core",
+    "key": "fogOfWarSightRange",
+    "before": "1013",
+    "after": "13"
+  }
+]

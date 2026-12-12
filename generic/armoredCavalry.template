@@ -1,0 +1,181 @@
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+
+[ai]
+useAsTransport:true	
+
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/tankengine.ogg
+#------SOUNDS------
+
+[core]
+transportUnitsBlockOtherTransports:false
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\armoredcavalry.png
+
+[movement]
+	moveAccelerationSpeed: 0.03
+	moveDecelerationSpeed: 0.04
+	joinsGroupFormations: true
+	maxTurnSpeed: 4.1
+	turnAcceleration: 0.03
+	moveSlidingMode :false
+	moveIgnoringBody:false
+	reverseSpeedPercentage:0.5
+
+[ai]
+useAsTransport:false	
+#----Smoke----
+[hiddenAction_Smoke]
+autoTrigger:if self.hp(lessThan=400) and numberOfUnitsInEnemyTeam(greaterThan=0, withinRange=210)  
+spawnUnits:smoke*2
+addResources: localsmoke=-1
+requireConditional:if self.resource(type='localsmoke',greaterThan=0)
+
+[hiddenAction_createdSmoke]
+autoTriggerOnEvent: created
+addResources:localsmoke=3
+
+[hiddenAction_reloadSmoke]
+autoTrigger:if self.resource(type='localsmoke',lessThan=3) and numberOfUnitsInEnemyTeam(lessThan=1, withinRange=800)
+addResources: localsmoke=1
+requireConditional:if self.resource(type='localsmoke',lessThan=3)
+#----Smoke----	
+
+#----SmokeManual----
+[action_Smokea]
+text:Smoke screen
+description:-Is released to mask the movement or location \n -The effectiveness of incoming missiles is reduced while the screen is active \n -Smoke screen activates automatically when HP runs below 400 \n -Runs out after 3 charges dropped if there are enemies near \n -Are automatically reloaded when there are not enemies around
+price:0
+spawnUnits:smoke*2
+addResources: localsmoke=-1
+requireConditional:if self.resource(type='localsmoke',greaterThan=0)
+ai_isDisabled:true
+buildSpeed:1s
+allowMultipleInQueue:false
+isLocked:if self.resource(type='localsmoke',lessThan=1)
+#----SmokeManual----
+
+
+
+
+#-----Flags------
+[decal_USA]
+layer:onTop
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.1
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:20
+yOffsetAbsolute:20
+isVisible:if numberOfUnitsInTeam(withTag='usa', greaterThan=0)
+image:ROOT:\common/flags/USA.png
+
+[decal_russia]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/RU.png
+isVisible:if numberOfUnitsInTeam(withTag='russia', greaterThan=0)
+
+[decal_china]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/CH.png
+isVisible:if numberOfUnitsInTeam(withTag='china', greaterThan=0)
+
+[decal_uk]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/UK.png
+isVisible:if numberOfUnitsInTeam(withTag='uk', greaterThan=0)
+
+[decal_ukr]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/UKR.png
+isVisible:if numberOfUnitsInTeam(withTag='ukr', greaterThan=0)
+
+[decal_is]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/IS.png
+isVisible:if numberOfUnitsInTeam(withTag='israel', greaterThan=0)
+
+[decal_gr]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/GR.png
+isVisible:if numberOfUnitsInTeam(withTag='germany', greaterThan=0)
+
+[decal_fr]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/FR.png
+isVisible:if numberOfUnitsInTeam(withTag='france', greaterThan=0)
+
+[decal_sp]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/SP.png
+isVisible:if numberOfUnitsInTeam(withTag='spain', greaterThan=0)
+
+[decal_tk]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/TK.png
+isVisible:if numberOfUnitsInTeam(withTag='turkey', greaterThan=0)
+
+[decal_ph]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/PH.png
+isVisible:if numberOfUnitsInTeam(withTag='philippines', greaterThan=0)
+
+[decal_CN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/CN.png
+isVisible:if numberOfUnitsInTeam(withTag='canada', greaterThan=0)
+
+[decal_AUS]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/AUS.png
+isVisible:if numberOfUnitsInTeam(withTag='australia', greaterThan=0)
+
+[decal_ARG]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/ARG.png
+isVisible:if numberOfUnitsInTeam(withTag='argentina', greaterThan=0)
+
+[decal_DPRK]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/DPRK.png
+isVisible:if numberOfUnitsInTeam(withTag='dprk', greaterThan=0)
+
+[decal_ROK]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/ROK.png
+isVisible:if numberOfUnitsInTeam(withTag='rok', greaterThan=0)
+
+[decal_IND]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/IND.png
+isVisible:if numberOfUnitsInTeam(withTag='india', greaterThan=0)
+
+[decal_IRN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/IRN.png
+isVisible:if numberOfUnitsInTeam(withTag='iran', greaterThan=0)
+
+[decal_ITA]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/ITA.png
+isVisible:if numberOfUnitsInTeam(withTag='italy', greaterThan=0)
+
+[decal_JPN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/JPN.png
+isVisible:if numberOfUnitsInTeam(withTag='japan', greaterThan=0)
+
+[decal_SY]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/SY.png
+isVisible:if numberOfUnitsInTeam(withTag='syria', greaterThan=0)
+
+[decal_VN]
+@copyFromSection:decal_USA
+image:ROOT:\common/flags/VN.png
+isVisible:if numberOfUnitsInTeam(withTag='venezuela', greaterThan=0)
+#-----Flags------

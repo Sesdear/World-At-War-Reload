@@ -1,0 +1,15 @@
+[mod]
+title: World At War Reload by HLNikNiky
+description: Modern warfare total conversion with 24 selectable factions. Reload optimization by HLNikNiky. Original mod by GANDALF; collaborators: Xakigoe, rw23201, Modvane.
+Mod collaborators: Xakigoe, rw23201, Modvane
+
+tags: units, Total Conversion, mod, ships, batallion, soldier, infantry, factions, army, modern warfare, planes, usa, rusia
+
+minVersion: 1.15p9
+
+thumbnail: mod-thumbnail.png
+
+
+[music]
+sourceFolder: soundtrack
+whenUsingUnitsFromThisMod_playExclusively: true

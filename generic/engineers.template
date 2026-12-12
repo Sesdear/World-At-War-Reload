@@ -1,0 +1,44 @@
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+
+
+
+
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\engineers.png
+	
+[core]
+		
+	canBuild_7_name: sam	
+	canBuild_7_pos:  4	
+	#canBuild_7_isLocked:if numberOfUnitsInTeam(withTag='samturret',greaterThan=4)	
+	#canBuild_7_isLockedMessage:-Limited to 5		
+
+	canBuild_8_name: walldoor,gate_verticalclosed,radarSAM,artillerydugout,minefield_ap,minefield_at		
+	canBuild_8_pos:  4.1	
+
+	canBuild_12_name: hqUN	
+	canBuild_12_pos:  11	
+	canBuild_12_isLocked:if self.resource(type='prestige',lessThan=99)	
+	canBuild_12_isLockedMessage: -International prestige must be 100
+	
+	canBuild_13_name: hqMerc	
+	canBuild_13_pos:  11	
+	canBuild_13_isLocked: if self.resource(type='prestige',greaterThan=-99)	
+	canBuild_13_isLockedMessage: -International prestige must be -100
+
+	autoRepair: true
+	canRepairUnits: true
+	canRepairBuildings: true
+	canRepairUnitsOnlyWithTags:	vehicle, apc, tank, building		
+	
+[movement]
+	moveAccelerationSpeed: 0.03
+	moveDecelerationSpeed: 0.04
+	joinsGroupFormations: true
+	maxTurnSpeed: 4.1
+	turnAcceleration: 0.03
+	moveSlidingMode :false
+	moveIgnoringBody:false
+	reverseSpeedPercentage:0.5

@@ -1,0 +1,139 @@
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+from check_localization import ROOT, check, config_paths, supported, tokens
+
+
+class LocalizationChecker(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+
+    def write(self, name, value):
+        path = self.root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(value, encoding='utf-8')
+        return path
+
+    def test_native_keys_are_section_specific(self):
+        for section, key in [('core', 'displayText'), ('core', 'energyDisplayName'),
+                             ('core', 'canBuild_3_isLockedAltMessage'),
+                             ('core', 'builtFrom_1_isLockedMessage'), ('core', 'action_1_text'),
+                             ('action_test', 'showMessageToPlayer'), ('resource_oil', 'displayName'),
+                             ('placementRule_trees', 'cannotPlaceMessage')]:
+            self.assertTrue(supported(section, key))
+        for section, key in [('core', 'name'), ('core', 'price'), ('mod', 'title'),
+                             ('turret_test', 'text'), ('core', 'displayLocaleKey'),
+                             ('core', 'action_1_showMessageToPlayer'),
+                             ('core', 'action_51_text'), ('core', 'builtFrom_30_isLockedMessage')]:
+            self.assertFalse(supported(section, key))
+
+    def test_inheritance_last_parent_defaults_and_section(self):
+        self.write('all-units.template', '[action_default]\ntext: Default\ntext_ru: По умолчанию\n')
+        self.write('first.template', '[action_base]\ntext: First\ntext_ru: Первый\n')
+        self.write('second.template', '[action_base]\ntext: Second\ntext_ru: Второй\n')
+        self.write('units/sub/unit.ini', '[core]\ncopyFrom: ROOT:first.template, ROOT:second.template\n'
+                   '[action_copied]\n@copyFromSection: action_base\n')
+        report = check(self.root)
+        self.assertEqual(report['errors'], [])
+        self.assertEqual(report['coverage_percent'], 100)
+        # A local RU override must match the second parent's placeholders.
+        self.write('second.template', '[action_base]\ntext: Second %{self.hp}\ntext_ru: Второй %{self.hp}\n')
+        self.write('units/sub/unit.ini', '[core]\ncopyFrom: ROOT:first.template, ROOT:second.template\n'
+                   '[action_base]\ntext_ru: Второй %{self.hp}\n')
+        self.assertEqual(check(self.root)['errors'], [])
+
+    def test_changed_english_cannot_use_unrelated_parent_translation(self):
+        self.write('base.template', '[action_base]\ntext: Tank\ntext_ru: Танк\n')
+        self.write('unit.ini', '[core]\ncopyFrom: base.template\n[action_base]\ntext: Truck\n')
+        report = check(self.root)
+        self.assertTrue(any('different English source' in e for e in report['errors']))
+        self.assertIn('unit.ini', report['files_requiring_translation'])
+
+    def test_missing_empty_duplicate_unsupported_and_utf8(self):
+        self.write('unit.ini', '[action_test]\ntext: Test\ntext_ru:\ntext_ru:\nprice_ru: Цена\n')
+        self.write('missing.template', '[action_other]\ntext: Missing\n')
+        (self.root / 'bad.ini').write_bytes(b'[action_bad]\ntext: \xff\n')
+        messages = '\n'.join(check(self.root)['errors'])
+        for expected in ('missing Russian', 'empty Russian', 'duplicate key', 'unsupported localization', 'UTF-8'):
+            self.assertIn(expected, messages)
+
+    def test_dynamic_tokens_and_control_sequences(self):
+        self.assertEqual(tokens('HP %{self.hp} / ${MAX}\\n{0} %1$s'),
+                         tokens('ОЗ %{self.hp} / ${MAX}\\n{0} %1$s'))
+        self.write('unit.ini', '[action_test]\ntext: HP %{self.hp}\\n${MAX}\n'
+                   'text_ru: ОЗ %{self.maxHp}\\n${MAX}\n')
+        self.assertTrue(any('placeholders' in e for e in check(self.root)['errors']))
+
+    def test_builtin_translation_references_and_blank_sources(self):
+        self.write('unit.ini', '[core]\nname: silo\ndisplayLocaleKey: NukeLaucher\n'
+                   '[action_launch]\ntext: i:gui.actions.launchNuke\ndescription:\n')
+        report = check(self.root)
+        self.assertEqual(report['errors'], [])
+        self.assertEqual(report['total_strings'], 0)
+        self.assertEqual(len(report['excluded']), 3)
+
+    def test_cycles_and_missing_inheritance_fail(self):
+        self.write('a.template', '[core]\ncopyFrom: b.template\n')
+        self.write('b.template', '[core]\ncopyFrom: a.template\n')
+        self.write('unit.ini', '[core]\ncopyFrom: missing.template\n')
+        messages = '\n'.join(check(self.root)['errors'])
+        self.assertIn('cycle/depth', messages)
+        self.assertIn('missing copyFrom', messages)
+
+    def test_recursive_scan_ignores_references_and_fails_for_future_maps(self):
+        self.write('references/test.ini', '[action_test]\ntext: ignored\n')
+        self.write('nested/more/template.template', '[action_test]\ntext: Translate me\n')
+        self.write('maps/test.tmx', '<map/>')
+        report = check(self.root)
+        self.assertEqual(report['configuration_files'], 1)
+        self.assertEqual(report['files_requiring_translation'], ['nested/more/template.template'])
+        self.assertTrue(any('map localization' in e for e in report['errors']))
+
+    def test_ci_exit_status_and_read_only(self):
+        path = self.write('test.template', '[action_x]\ntext: Missing\n')
+        before = path.read_bytes()
+        result = subprocess.run([sys.executable, str(ROOT / 'tools/check_localization.py'),
+                                 '--root', str(self.root), '--json'], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 1)
+        self.assertEqual(json.loads(result.stdout)['untranslated_strings'], 1)
+        self.assertEqual(path.read_bytes(), before)
+
+
+class LocalizationRegression(unittest.TestCase):
+    def test_all_original_bytes_preserved_except_explicit_fallback_fields(self):
+        baseline = json.loads((ROOT / 'docs/localization/baseline.json').read_text(encoding='utf-8'))
+        fallbacks = {(r['file'], r['section'], r['key']): r['value'] for r in baseline['fallbacks']}
+        sha = hashlib.sha256()
+        paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt']
+        self.assertEqual(len(paths), baseline['configuration_files'])
+        for path in paths:
+            rel = path.relative_to(ROOT).as_posix()
+            original, section = [], ''
+            for line in path.read_bytes().splitlines(keepends=True):
+                text = line.decode('utf-8-sig').strip()
+                if re.fullmatch(r'\[[^\]]+\]', text):
+                    section = text[1:-1]
+                match = re.match(r'([^:=]+?)\s*[:=]\s*(.*)', text)
+                if match:
+                    key, value = match[1].strip(), match[2].strip()
+                    if key.endswith('_ru') and supported(section, key[:-3]):
+                        continue
+                    if (rel, section, key) in fallbacks and value == fallbacks[rel, section, key]:
+                        continue
+                original.append(line)
+            sha.update(rel.encode() + b'\0' + b''.join(original) + b'\0')
+        self.assertEqual(sha.hexdigest(), baseline['original_bytes_sha256'],
+                         'An English/gameplay byte changed; do not refresh the baseline.')
+
+
+if __name__ == '__main__':
+    unittest.main()

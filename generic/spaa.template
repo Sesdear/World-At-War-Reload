@@ -1,0 +1,26 @@
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+
+
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/tankengine.ogg
+#------SOUNDS------
+
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\aa.png
+	
+[attack]
+    showRangeUIGuide: true	
+	
+
+[movement]
+	moveAccelerationSpeed: 0.03
+	moveDecelerationSpeed: 0.04
+	joinsGroupFormations: true
+	maxTurnSpeed: 4.1
+	turnAcceleration: 0.03
+	moveSlidingMode :false
+	moveIgnoringBody:false
+	reverseSpeedPercentage:0.5

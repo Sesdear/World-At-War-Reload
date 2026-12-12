@@ -1,0 +1,5 @@
+ak_47.ogg
+
+lmg_mg.ogg
+
+semiautorifleshot.ogg

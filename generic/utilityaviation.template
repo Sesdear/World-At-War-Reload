@@ -1,0 +1,109 @@
+#------EJECT-------
+[hiddenAction_killed]
+autoTriggerOnEvent: destroyed
+spawnUnits:pilot*1
+#------EJECT-------
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/propellerengine.ogg
+#------SOUNDS------
+#----SAMDETECTOR----
+
+[hiddenAction_radardetect]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=1000)
+spawnEffects:CUSTOM:shoot
+
+[hiddenAction_samlaunch]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)
+spawnEffects:CUSTOM:sam
+
+[hiddenAction_radar]
+autoTrigger:if not self.transportingUnitWithTags(includes='samad') and self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=800)
+temporarilyAddTags:samad
+isVisible:false
+
+[action_radar2]
+autoTrigger:if not self.transportingUnitWithTags(includes='samad')
+resetToDefaultTags:true
+isVisible:false	
+
+#----SAMDETECTOR----
+
+	
+	
+#----FLARES----
+[hiddenAction_flare]
+autoTrigger:if self.isFlying() and numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=950)
+spawnUnits:flare*5
+addResources: localflares=-1
+requireConditional:if self.resource(type='localflares',greaterThan=0)
+
+[hiddenAction_createdflares]
+autoTriggerOnEvent: created
+addResources:localflares=3
+
+[hiddenAction_reloadflare]
+autoTrigger:if not self.isFlying() and self.resource(type='localflares',lessThan=3)
+addResources: localflares=1
+requireConditional:if self.resource(type='localflares',lessThan=3)
+
+#[hiddenAction_flaring]
+#autoTriggerOnEvent:tookDamage(withTag="missileAA")
+#spawnUnits:flare*5
+#addResources: localflares=-1
+#requireConditional:if self.resource(type='localflares',greaterThan=0)
+
+#----FLARES----
+
+[core]
+	buildSpeed: 12s
+
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\utilityaviation.png
+
+[action_unload]
+text:Paradrop troops
+description:Deploy troops in the cargo bay in parachutes
+forceUnloadTransportNow: true
+isActive:if not self.isOverwater() and self.transportingCount(greaterThan=0)
+attachments_disconnect:true
+buildSpeed:0s
+autoTrigger:if self.isControlledByAI() and self.transportingCount(greaterThan=0) and not self.isOverwater() and self.hasTakenDamage(withinSeconds=1)
+
+
+[action_rtbaction]
+text: Return To Base
+description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: airstrip
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/runway.png
+clearAllWaypoints: true
+addResources:setFlag=2
+
+[hiddenAction_rtb]
+autoTrigger: if self.hp(lessThan=300)
+clearAllWaypoints: true
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: airstrip
+addWaypoint_target_nearestUnit_team: own
+
+[hiddenAction_takeoff]
+autoTrigger: if self.isControlledByAI() and self.hp(full=true)
+disconnectFromParent:true
+
+
+
+[hiddenAction_radardetect]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='radar',greaterThan=0, withinRange=1000)
+spawnEffects:CUSTOM:shoot
+
+[core]
+copyFrom: ROOT:generic/00_flags_decals.template, ROOT:generic/0_common_aviation_rank.template

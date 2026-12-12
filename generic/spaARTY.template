@@ -1,0 +1,39 @@
+#------ARTY------
+[core]
+copyFrom: ROOT:generic/0_common_ground.template
+	fogOfWarSightRange:13
+	displayDescription: -Long range artillery \n -Cannot attack non spotted units \n -Can perform long range shots even without direct visual of the target	as long as the enemy unit/build is spotted by any other ground unit \n -Spotted units will appear with a green binocular symbol
+
+	transportSlotsNeeded:2	
+	
+[attack]
+	canOnlyAttackUnitsWithTags:spotted
+	
+#------ARTY------	
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/tankengine.ogg
+#------SOUNDS------
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\spa.png
+	
+[hiddenAction_deployAI]
+alsoQueueAction:deploy
+autoTrigger:if self.isControlledByAI() and numberOfUnitsInEnemyTeam(greaterThan=0,withinRange=710)
+
+[attack]
+    showRangeUIGuide: true
+	
+[turret_2]
+limitingMinRange:150
+
+[movement]
+	moveAccelerationSpeed: 0.03
+	moveDecelerationSpeed: 0.04
+	joinsGroupFormations: true
+	maxTurnSpeed: 4.1
+	turnAcceleration: 0.03
+	moveSlidingMode :false
+	moveIgnoringBody:false
+	reverseSpeedPercentage:0.5

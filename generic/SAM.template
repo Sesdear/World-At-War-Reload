@@ -1,0 +1,11 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+
+
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\SAM.png
+	
+[attack]
+    showRangeUIGuide: true	

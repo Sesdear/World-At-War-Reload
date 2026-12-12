@@ -1,0 +1,107 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template
+
+[core]
+
+	displayText: Airstrip
+	displayDescription: -Create air units \n -Repair landed planes
+
+	class: CustomUnitMetadata
+	transportUnitsHealBy: 0.5
+	extraBuildRangeWhenBuildingThis:150
+	buildSpeed: 30s	
+
+	maxTransportingUnits: 8
+	transportUnitsBlockOtherTransports:false
+	transportUnitsBlockAirAndWaterUnits:false	
+	transportUnitsRequireTag: air	
+	transportUnitsUnloadDelayBetweenEachUnit:2s
+
+	fogOfWarSightRange:10
+						
+	tags: building,factory,airstrip,mainairstrip
+
+	exit_x: 20
+	exit_y: -50
+	exit_moveAwayAmount:140
+	exit_dirOffset:90
+
+	[graphics]
+	total_frames: 1
+	imageScale:1
+	image: Nullairfield.png
+	image_back: airfield.png
+	image_wreak: airfieldwreck.png
+	image_turret: NONE
+	image_shadow: NONE
+
+[attack]
+canAttack: false
+canAttackFlyingUnits: false
+canAttackLandUnits:   false
+canAttackUnderwaterUnits: false
+turretSize: 1
+turretTurnSpeed: 1
+maxAttackRange: 0
+shootDelay: 1s
+
+	
+[movement]
+	movementType: BUILDING
+	moveSpeed: 0
+	moveAccelerationSpeed: 0
+	moveDecelerationSpeed: 0
+	maxTurnSpeed: 0
+	turnAcceleration: 0
+
+[ai]
+	buildPriority: 0.2
+	noneGlobalExtraPriority: 0.3
+	maxEachBase: ${AI_GENERIC_AIRSTRIP_MAXEACHBASE_1}
+	noneInBaseExtraPriority: 0.3
+	maxGlobal: ${AI_GENERIC_AIRSTRIP_MAXGLOBAL_3}
+
+[attachment_1]
+x: 12
+y:30
+idleDir: 135
+isUnselectable: false
+canAttack: false
+resetRotationWhenNotAttacking: true
+addTransportedUnits: true
+deattachIfWantingToMove: true
+[attachment_2]
+x: -60
+y:-30
+idleDir: 90
+@copyFromSection:attachment_1
+
+[attachment_3]
+x: -70
+y:30
+@copyFromSection:attachment_1
+[attachment_4]
+x: -30
+y:30
+@copyFromSection:attachment_1
+
+[attachment_5]
+x: -30
+y:-10
+idleDir: 90
+@copyFromSection:attachment_1
+[attachment_6]
+x: 0
+y:-30
+idleDir: 90
+@copyFromSection:attachment_1
+[attachment_7]
+x: 70
+y:-30
+idleDir: 90
+@copyFromSection:attachment_1
+[attachment_8]
+x: 30
+y:-10
+idleDir: 90
+@copyFromSection:attachment_1	

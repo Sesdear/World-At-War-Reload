@@ -1,0 +1,225 @@
+{
+  "png_files": 3325,
+  "png_disk_bytes": 27475112,
+  "nominal_rgba_bytes_if_all_loaded_once": 89301800,
+  "largest_png_by_pixels": [
+    {
+      "file": "Factions/0_Builds/0c_hq/hq CH/HQ.png",
+      "width": 750,
+      "height": 150,
+      "disk_bytes": 17055
+    },
+    {
+      "file": "Factions/0_Builds/0c_hq/hq US/USHQFR.png",
+      "width": 750,
+      "height": 150,
+      "disk_bytes": 25999
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/tu95/tu142FR.png",
+      "width": 450,
+      "height": 150,
+      "disk_bytes": 17039
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/tu95/tu95FR.png",
+      "width": 450,
+      "height": 150,
+      "disk_bytes": 22973
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/JPN_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 17101
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/GR_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 16052
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/SP_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 16965
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/BR_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 15928
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/IRN_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 22603
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/ARG_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 15839
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/ROK_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 16052
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/US_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 16960
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/UK_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 16966
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/CN_p3/bodyFR.png",
+      "width": 390,
+      "height": 150,
+      "disk_bytes": 15117
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/tu22/shadowslow.png",
+      "width": 300,
+      "height": 180,
+      "disk_bytes": 1430
+    }
+  ],
+  "factions": [
+    {
+      "name": "USA",
+      "headquarters": "hqus"
+    },
+    {
+      "name": "Russian Federation",
+      "headquarters": "hqRU"
+    },
+    {
+      "name": "French Republic",
+      "headquarters": "hqFR"
+    },
+    {
+      "name": "People's Republic of China",
+      "headquarters": "hqCH"
+    },
+    {
+      "name": "United Kingdom",
+      "headquarters": "hquk"
+    },
+    {
+      "name": "Federal Republic of Germany",
+      "headquarters": "hqGR"
+    },
+    {
+      "name": "Kingdom of Spain",
+      "headquarters": "hqSP"
+    },
+    {
+      "name": "Canada",
+      "headquarters": "hqcn"
+    },
+    {
+      "name": "State of Israel",
+      "headquarters": "hqis"
+    },
+    {
+      "name": "Islamic Republic of Iran",
+      "headquarters": "hqIRN"
+    },
+    {
+      "name": "Bolivarian Republic of Venezuela",
+      "headquarters": "hqVN"
+    },
+    {
+      "name": "Syrian Arab Republic",
+      "headquarters": "hqSY"
+    },
+    {
+      "name": "Republic of Turkey",
+      "headquarters": "hqTK"
+    },
+    {
+      "name": "Ukraine",
+      "headquarters": "hqUKR"
+    },
+    {
+      "name": "Commonwealth of Australia",
+      "headquarters": "hqAUS"
+    },
+    {
+      "name": "Japan",
+      "headquarters": "hqJPN"
+    },
+    {
+      "name": "Republic of the Philippines",
+      "headquarters": "hqPH"
+    },
+    {
+      "name": "Argentine Republic",
+      "headquarters": "hqARG"
+    },
+    {
+      "name": "Republic of India",
+      "headquarters": "hqIND"
+    },
+    {
+      "name": "Italian Republic",
+      "headquarters": "hqITA"
+    },
+    {
+      "name": "Republic of Korea",
+      "headquarters": "hqROK"
+    },
+    {
+      "name": "Democratic Peoples Republic of Korea",
+      "headquarters": "hqDPRK"
+    },
+    {
+      "name": "Federative Republic of Brazil",
+      "headquarters": "hqbr"
+    },
+    {
+      "name": "Republic of Poland",
+      "headquarters": "hqPN"
+    }
+  ],
+  "source_definition_counts": {
+    "hiddenAction_": 1464,
+    "action_": 965,
+    "projectile_": 157,
+    "effect_": 480,
+    "attachment_": 606,
+    "turret_": 3396
+  },
+  "changed_fields_by_key": {
+    "maxEachBase": 140,
+    "recommendedInEachBaseNum": 16,
+    "copyFrom": 166,
+    "maxGlobal": 78,
+    "name": 2,
+    "ignoreInUnitCapCalculation": 8,
+    "movementEffectRate": 138,
+    "life": 3,
+    "spawnEffects": 1,
+    "image_end": 6,
+    "image_wreak": 24,
+    "autoTrigger": 31,
+    "image_turret": 5,
+    "image": 30,
+    "fadeOut": 1,
+    "trailEffectRate": 15,
+    "displayText": 2,
+    "<syntax>": 7,
+    "whenUsingAsHarvester_recommendedGlobal": 2,
+    "whenUsingAsHarvester_recommendedInEachBase": 2
+  }
+}

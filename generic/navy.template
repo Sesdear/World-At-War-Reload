@@ -1,0 +1,20 @@
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\navy.png
+[ai]
+useAsTransport:false	
+
+[movement]
+	moveAccelerationSpeed: 0.01
+	moveDecelerationSpeed: 0.004
+	joinsGroupFormations: true
+	maxTurnSpeed:0.5
+	turnAcceleration: 0.05
+	targetHeightDrift:0.3
+	moveSlidingMode :true
+	moveIgnoringBody:false
+	moveSlidingDir:  25
+	reverseSpeedPercentage:0
+
+
+[core]
+copyFrom: ROOT:generic/0_common_navy.template

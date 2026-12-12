@@ -1,0 +1,276 @@
+[hiddenAction_parent]
+autoTrigger:if self.hasParent(withTag='ship') or self.hasParent(withTag='carrierVTOL')
+playAnimation:carrier
+
+[animation_carrier]
+body_0s:{scale: 0.2}
+body_1s:{scale: 0.2}
+body_2s:{scale: 0.2}
+body_3s:{scale:  0.2}
+body_4s:{scale:  0.2}
+body_5s:{scale:  0.2}
+body_6s:{scale:  0.2}
+pingPong:false
+
+[hiddenAction_grow]
+autoTrigger:if not self.hasParent()
+stopLastAnimation:true
+
+#------SOUNDS------
+[core]
+soundOnMoveOrder: ROOT:/sounds/helisound.ogg
+#------SOUNDS------
+
+	displayDescription: -Anti-ship/submarine \n -Armed with torpedoes \n -Navy helicopter \n -Can deploy sonobuoys
+
+
+[core]
+	buildSpeed: 14s
+[core]
+transportUnitsBlockOtherTransports:false
+
+[graphics]
+	icon_zoomed_out:ROOT:\NATO_simbols\aviation.png
+
+[hiddenAction_rtb]
+autoTrigger: if self.hp(lessThan=300)
+clearAllWaypoints: true
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: helipad,airstrip,carrier,carrierVTOL
+addWaypoint_target_nearestUnit_team: own
+
+[hiddenAction_takeoff]
+autoTrigger: if self.isControlledByAI() and self.hp(full=true)
+disconnectFromParent:true
+
+[action_rtbaction]
+text: Return To Base
+description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: helipad,airstrip,
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/runway.png
+clearAllWaypoints: true
+
+
+
+[action_rtbactioncarrier]
+text: Return To Carrier
+description: -Order the vehicle to return to the carrier. \n -It will try to land at the nearest carrier if possible.
+
+buildSpeed: 0s
+price:0 
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: carrierVTOL, carrier
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/carrierButton.png
+clearAllWaypoints: true
+addResources:setFlag=2
+
+
+
+
+[action_sonobuoy]
+textAddUnitName:  sonobuoy
+descriptionAddFromUnit: sonobuoy
+descriptionAddUnitStats:sonobuoy
+buildSpeed:5s
+unitShownInUI:sonobuoy
+ai_considerSameAsBuilding:sonobuoy
+produceUnits:sonobuoy
+ai_isHighPriority:true
+isLocked:if not self.isOverwater()	
+isLockedMessage:-Can only be launched over water
+allowMultipleInQueue:false	
+price:localsupplies=1
+whenBuilding_cannotMove:true
+
+[hiddenAction_createdsupplies]
+autoTriggerOnEvent: created
+addResources:localsupplies=1
+
+[hiddenAction_reloadsupplies]
+autoTrigger:if not self.isFlying() and self.resource(type='localsupplies',lessThan=1)
+addResources: localsupplies=1
+requireConditional:if self.resource(type='localsupplies',lessThan=1)
+
+
+#-----fuel------
+
+
+
+[hiddenAction_fuelcreated]
+autoTriggerOnEvent:created
+addResources: localfuel=100
+
+[hiddenAction_fuelcomp]
+autoTrigger: if self.isFlying() and not self.isControlledByAI()
+addResources: localfuel=-0.5
+requireConditional:if self.resource(type='localfuel',greaterThan=0)
+
+[hiddenAction_fuelempty]
+autoTrigger:if self.resource(type='localfuel',lessThan=2) and not self.hasParent()
+clearAllWaypoints: true
+addWaypoint_type: touchTarget
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: carrier,airstrip,gastankerair,helipad
+addWaypoint_target_nearestUnit_team: own
+requireConditional:if not self.hasParent()
+
+[hiddenAction_fuelbingo]
+autoTrigger:if self.resource(type='localfuel',lessThan=1)
+temporarilyAddTags:fuelairneeded
+addResources: localfuel=1
+requireConditional:if not self.resource(type='localfuel',greaterThan=0)
+
+[hiddenAction_land]
+autoTriggerOnEvent: touchTargetSuccess
+clearAllWaypoints: true
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: carrier,airstrip,hq,gastankerair,helipad
+addWaypoint_target_nearestUnit_team: own
+requireConditional:if not self.hasParent()
+
+
+[hiddenAction_fuelhalf]
+autoTrigger:if self.resource(type='localfuel',greaterThan=96)
+resetToDefaultTags:true
+
+[hiddenAction_refuelairstrip]
+autoTrigger:if self.hasParent()
+addResources: localfuel=5
+requireConditional:if self.resource(type='localfuel',lessThan=96)
+spawnEffects:refuel
+
+[hiddenAction_tankerdisconnect]
+autoTrigger: if self.hasParent(withTag='gastankerair') and self.resource(type='localfuel',greaterThan=95)
+disconnectFromParent:true
+
+
+[decal_fuel100]
+layer:onTop
+onlyWhenSelectedByOwnPlayer:true 
+onlyWhileActive:true
+onlyWhileAlive:true
+image:ROOT:\common/fuel100.png
+imageScale:0.4
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:20
+yOffsetAbsolute:10
+isVisible:if self.resource(type='localfuel',lessThan=101) or  self.resource(type='localfuel',greaterThan=99) 
+
+[decal_fuel95]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel95.png
+isVisible:if self.resource(type='localfuel',lessThan=95)
+
+[decal_fuel90]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel90.png
+isVisible:if self.resource(type='localfuel',lessThan=90)
+
+[decal_fuel85]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel85.png
+isVisible:if self.resource(type='localfuel',lessThan=85)
+
+[decal_fuel80]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel80.png
+isVisible:if self.resource(type='localfuel',lessThan=80)
+
+[decal_fuel75]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel75.png
+isVisible:if self.resource(type='localfuel',lessThan=75)
+
+[decal_fuel70]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel70.png
+isVisible:if self.resource(type='localfuel',lessThan=70)
+
+[decal_fuel65]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel65.png
+isVisible:if self.resource(type='localfuel',lessThan=65)
+
+[decal_fuel60]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel60.png
+isVisible:if self.resource(type='localfuel',lessThan=60)
+
+[decal_fuel55]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel55.png
+isVisible:if self.resource(type='localfuel',lessThan=55)
+
+[decal_fuel50]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel50.png
+isVisible:if self.resource(type='localfuel',lessThan=50)
+
+[decal_fuel45]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel45.png
+isVisible:if self.resource(type='localfuel',lessThan=45)
+
+[decal_fuel40]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel40.png
+isVisible:if self.resource(type='localfuel',lessThan=40)
+
+[decal_fuel35]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel35.png
+isVisible:if self.resource(type='localfuel',lessThan=35)
+
+[decal_fuel30]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel30.png
+isVisible:if self.resource(type='localfuel',lessThan=30)
+
+[decal_fuel25]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel25.png
+isVisible:if self.resource(type='localfuel',lessThan=25)
+
+[decal_fuel20]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel20.png
+isVisible:if self.resource(type='localfuel',lessThan=20)
+
+[decal_fuel15]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel15.png
+isVisible:if self.resource(type='localfuel',lessThan=15)
+
+[decal_fuel10]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel10.png
+isVisible:if self.resource(type='localfuel',lessThan=10)
+
+[decal_fuel5]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel5.png
+isVisible:if self.resource(type='localfuel',lessThan=5)
+
+[decal_fuel0]
+@copyFromSection:decal_fuel100
+image:ROOT:\common/fuel0.png
+isVisible:if self.resource(type='localfuel',lessThan=2)
+
+#-----fuel------
+
+
+[core]
+copyFrom: ROOT:generic/00_flags_decals.template, ROOT:generic/0_sam_detector.template, ROOT:generic/0_common_aviation_rank.template, ROOT:generic/flares.template

@@ -1,0 +1,121 @@
+[core]
+copyFrom: ROOT:generic/00_flags_decals_infantry_single.template
+
+#---------HP and stats---------
+	maxHp: 410
+	mass: 180
+
+#------SPOTTED------
+
+[hiddenAction_spotted]
+autoTrigger:if numberOfUnitsInEnemyTeam(greaterThan=0, withinRange=200)
+temporarilyAddTags:spotted
+
+[hiddenAction_nonspotted]
+autoTrigger:if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)
+resetToDefaultTags:true
+requireConditional:if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)
+
+[decal_spotted]
+layer:onTop
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.5
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:-6
+yOffsetAbsolute:5
+isVisible:if self.tags(includes='spotted')
+image:ROOT:\common/spotted.png
+
+[hiddenAction_spottedspyplane]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='spyplane',greaterThan=0, withinRange=550)
+temporarilyAddTags:spotted
+
+[hiddenAction_spottedsniper]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='sniper',greaterThan=0, withinRange=300)
+temporarilyAddTags:spotted
+
+[hiddenAction_spottedship]
+autoTrigger:if numberOfUnitsInEnemyTeam(withTag='ship',greaterThan=0, withinRange=500)
+temporarilyAddTags:spotted
+
+#------SPOTTED------
+
+#------LEADER------
+[hiddenAction_leaderpresent]
+autoTrigger:if not self.hasFlag(id=1) and numberOfUnitsInTeam(withTag='leader',greaterThan=0, withinRange=50)
+addResources:setFlag=1
+setUnitStats:shootDelayMultiplier-=0.3
+
+[hiddenAction_leaderabsent]
+autoTrigger:if self.hasFlag(id=1) and numberOfUnitsInTeam(withTag='leader',lessThan=1, withinRange=50)
+addResources:unsetFlag=1
+setUnitStats:shootDelayMultiplier+=0.3
+
+[decal_sgt]
+layer:onTop
+onlyWhenSelectedByOwnPlayer:true 
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.35
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute:-6
+yOffsetAbsolute:-5
+isVisible:if numberOfUnitsInTeam(withTag='leader',greaterThan=0, withinRange=50)
+image:ROOT:\common/sgt_boost.png
+teamColors:true
+#------LEADER------
+
+
+#------RANK------
+[hiddenAction_rank1]
+autoTrigger:if self.kills(greaterThan=1) and not self.hasFlag(id=28)
+addResources:setFlag=28
+setUnitStats:maxHp+=50,hp+=50
+
+[decal_rank1]
+layer:onTop
+onlyWhenSelectedByOwnPlayer:true 
+onlyWhileActive:true
+onlyWhileAlive:true
+imageScale:0.4
+alpha:1
+alwaysStartDirAtZero:true
+xOffsetAbsolute: 6
+yOffsetAbsolute:-5
+isVisible:if self.hasFlag(id=28) and self.kills (greaterThan=1) and not self.kills (greaterThan=4)
+image:ROOT:\common/rank_1.png
+teamColors:true
+
+[hiddenAction_rank2]
+autoTrigger:if self.kills(greaterThan=4) and not self.hasFlag(id=29)
+addResources:setFlag=29,unsetFlag=28
+setUnitStats:selfRegenRate+=0.05
+
+[decal_rank2]
+@copyFromSection:decal_rank1
+isVisible:if self.hasFlag(id=29) and self.kills (greaterThan=4) and not self.kills (greaterThan=9)
+image:ROOT:\common/rank_2.png
+
+[hiddenAction_rank3]
+autoTrigger:if self.kills(greaterThan=9) and not self.hasFlag(id=30)
+addResources:setFlag=30,unsetFlag=29
+setUnitStats:maxHp+=50,hp+=50
+
+[decal_rank3]
+@copyFromSection:decal_rank1
+isVisible:if self.hasFlag(id=30) and self.kills (greaterThan=9) and not self.kills (greaterThan=14)
+image:ROOT:\common/rank_3.png
+
+[hiddenAction_rank4]
+autoTrigger:if self.kills(greaterThan=14) and not self.hasFlag(id=31)
+addResources:setFlag=31,unsetFlag=30
+setUnitStats:maxAttackRange+=20,fogOfWarSightRange+=15
+
+[decal_rank4]
+@copyFromSection:decal_rank1
+isVisible:if self.hasFlag(id=31) and self.kills (greaterThan=14)
+image:ROOT:\common/rank_4.png
+#------RANK------

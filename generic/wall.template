@@ -1,0 +1,86 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+	displayText: Wall
+
+	displayDescription: -Defensive wall \n -Work as an obstacle
+	#dont_load: true	
+	class: CustomUnitMetadata
+
+	price: 50
+	maxHp: 3000
+	mass: 9000
+
+
+	energyMax: 5
+	energyRegen: 0.1
+
+	#footprint used for collisions with units (left, up, right, down)
+	footprint: 0,0,0,0
+	#used for placement, and placement of other buildings
+	constructionFootprint: 0,0,0,0
+	fogOfWarSightRange:5
+	techLevel: 1
+	buildSpeed: 10s
+
+	tags: building,wall
+	radius: 10
+	#displayRadius: 25
+	
+	buildingSelectionOffset: 0
+	buildingToFootprintOffsetX:10
+	buildingToFootprintOffsetY: 10
+	
+	isBuilding: true
+	isBio: false
+	numBitsOnDeath: 12
+
+
+	[graphics]
+		total_frames: 1
+		imageScale: 0.8
+		image: wall2.png
+		#image_back:   back.png
+		image_wreak: wallwreck.png
+		image_turret: NONE
+		image_shadow: NONE
+		showEnergyBar:false
+
+
+[attack]
+	canAttack: true
+	canAttackFlyingUnits: true
+	canAttackLandUnits:   true
+	canAttackUnderwaterUnits: false
+	turretSize: 0
+	turretTurnSpeed: 20
+
+
+	maxAttackRange: 10
+	shootDelay: 3s
+[turret_1]
+	x:0
+	y:0
+	projectile:wall
+	size:0
+	interceptProjectiles_withTags:gun,smaw,
+	invisible:true
+	interceptProjectiles_andUnderDistance:20
+	resourceUsage:hp=10, energy=5
+	shoot_sound:  ROOT:sounds/ricochet_bullet.ogg,ROOT:sounds/ricochet_bullet_2.ogg,ROOT:sounds/ricochet_bullet_3.ogg
+	shoot_sound_vol:0.05
+	shoot_flame:smoke
+
+[movement]
+	movementType: BUILDING
+	moveSpeed: 0
+	moveAccelerationSpeed: 0
+	moveDecelerationSpeed: 0
+	maxTurnSpeed: 0
+	turnAcceleration: 0
+	
+[ai]
+
+disableUse:true
+lowPriorityTargetForOtherUnits:true
+#notPassivelyTargetedByOtherUnits:true

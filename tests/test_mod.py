@@ -1,0 +1,112 @@
+import itertools
+import json
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+from modlib import ROOT, AI_COUNTS, conjunction, configs, expand, fields, globals_for, snapshot, spotted_equivalence
+
+
+class ModRegression(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.baseline = json.loads((ROOT / 'docs/audit/baseline.json').read_text())
+        cls.current = snapshot()
+
+    def test_all_protected_configuration_properties(self):
+        self.assertEqual(self.baseline['configs'], self.current['configs'],
+                         'A protected property changed; inspect the file, do not refresh the baseline.')
+
+    def test_assets_and_author_history_unchanged(self):
+        self.assertEqual(self.baseline['assets_and_history'], self.current['assets_and_history'])
+
+    def test_only_central_limits_added_to_inheritance(self):
+        for path, before in self.baseline['inheritance'].items():
+            with self.subTest(path=path):
+                now = self.current['inheritance'][path]
+                clean = lambda v: [r.strip() for r in v.split(',') if r.strip() and r.strip() != 'ROOT:config/unit_limits.template']
+                self.assertEqual(clean(before), clean(now))
+
+    def test_every_existing_ai_count_preserved(self):
+        variables = globals_for(ROOT)
+        for path, values in self.baseline['ai_limits'].items():
+            now = fields(ROOT / path)['ai']
+            self.assertEqual(values, {k: expand(v, variables) for k, v in now.items() if k in AI_COUNTS}, path)
+
+    def test_towed_guns_keep_local_vision_when_deployed(self):
+        ordnance = ROOT / 'Factions/0_Units Land/2b_ordnance'
+        folders = sorted(ordnance.glob('AT_*')) + sorted(ordnance.glob('arty_*'))
+        self.assertEqual({p.name for p in folders}, {
+            'AT_CH', 'AT_Green', 'AT_RU', 'AT_US', 'AT_kaki',
+            'arty_CH', 'arty_US', 'arty_green', 'arty_kaki'})
+        artillery = fields(ROOT / 'generic/ARTY.template')['core']
+        self.assertEqual(artillery['fogOfWarSightRange'], '13')
+        for folder in folders:
+            is_artillery = folder.name.startswith('arty_')
+            base_name = 'artillery.ini' if is_artillery else 'AT.ini'
+            deployed_name = 'artillerydeployed.ini' if is_artillery else 'deployed.ini'
+            base = fields(folder / base_name)['core']
+            deployed = fields(folder / deployed_name)['core']
+            with self.subTest(unit=folder.name):
+                self.assertEqual(deployed['copyFrom'], base_name)
+                if is_artillery:
+                    self.assertEqual(base['copyFrom'], 'ROOT:generic/ARTY.template')
+                sight = base.get('fogOfWarSightRange', artillery['fogOfWarSightRange'])
+                self.assertEqual(sight, '13')
+                self.assertEqual(deployed.get('fogOfWarSightRange', sight), sight,
+                                 'Deployment must not reveal the whole map.')
+
+    def test_and_reordering_truth_table(self):
+        source = "if numberOfUnitsInTeam(withTag='leader',greaterThan=0, withinRange=50) and not self.hasFlag(id=1)"
+        terms = conjunction(source)
+        self.assertEqual(len(terms), 2)
+        reordered = conjunction('if ' + ' and '.join(reversed(terms)))
+        for states in itertools.product((False, True), repeat=len(terms)):
+            assignment = dict(zip(terms, states))
+            self.assertEqual(all(assignment[t] for t in terms), all(assignment[t] for t in reordered))
+        self.assertIsNone(conjunction('if self.isFlying() or self.hasParent()'))
+        self.assertIsNone(conjunction('if self.isFlying() and rnd(0,1)>0.5'))
+
+    def test_spotted_query_removal_preserves_actions_and_cooldown(self):
+        rows = spotted_equivalence()
+        files = {path: fields(ROOT / path) for path in rows}
+        expected_a = 'if numberOfUnitsInEnemyTeam(lessThan=1, withinRange=200)'
+        expected_not_a = 'if numberOfUnitsInEnemyTeam(greaterThan=0, withinRange=200)'
+        for path, data in files.items():
+            spotted, clear = data['hiddenAction_spotted'], data['hiddenAction_nonspotted']
+            self.assertEqual(spotted, {'autoTrigger': expected_not_a, 'temporarilyAddTags': 'spotted'})
+            self.assertEqual(clear, {'autoTrigger': expected_a, 'requireConditional': expected_a,
+                                     'resetToDefaultTags': 'true'})
+            # A=absence nearby; other absence predicates used to trigger rejected actions.
+            count = rows[path]['before'].count('numberOfUnitsInEnemyTeam(') - 1
+            self.assertIn(count, (3, 4))
+            for a, *others in itertools.product((False, True), repeat=count + 1):
+                old_clear = (a or any(others)) and a
+                new_clear = a
+                old_cooldown = (not a) or (a or any(others))
+                new_cooldown = (not a) or a
+                self.assertEqual((old_clear, old_cooldown), (new_clear, new_cooldown))
+        for path in configs():
+            if path.relative_to(ROOT).as_posix() in rows:
+                continue
+            data = fields(path)
+            self.assertFalse({'hiddenAction_spotted', 'hiddenAction_nonspotted'} & data.keys(), str(path))
+            for sec, values in data.items():
+                for key in ('alsoTriggerAction', 'alsoQueueAction', 'onShoot_triggerActions'):
+                    self.assertFalse({'spotted', 'nonspotted'} & {s.strip() for s in values.get(key, '').split(',')})
+
+    def test_reviewed_change_values(self):
+        path = ROOT / 'docs/audit/changes.json'
+        if not path.exists():
+            self.skipTest('Implementation not started: baseline-only verification')
+        changes = json.loads(path.read_text())
+        for row in changes:
+            if row['key'] == '<syntax>':
+                continue
+            now = fields(ROOT / row['file']).get(row['section'], {}).get(row['key'])
+            self.assertEqual(now, row['after'], row['file'] + ' ' + row['key'])
+
+
+if __name__ == '__main__':
+    unittest.main()

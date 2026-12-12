@@ -1,0 +1,20 @@
+[core]
+copyFrom: ROOT:generic/0_common_builds.template
+
+
+
+#----Actions----
+[hiddenAction_points]	
+autoTriggerOnEvent: destroyed
+addResources: power=50
+#----/Actions----
+[core]
+	price: 3000,power=50
+	maxHp: 3000	
+	
+	canBuild_5_name: minesweeper
+	canBuild_5_pos:  1	
+
+#oiltanker
+
+	tags: building,dock
