@@ -189,8 +189,11 @@ class BatteryConfiguration(unittest.TestCase):
         self.assertEqual(core['borrowResourcesWhileBuilt'], 'batteryCount=-1')
         self.assertNotIn('0_common_builds.template', core['copyFrom'])
         ai = fields(FOLDER / 'battery_foundation.ini')['ai']
-        self.assertEqual(node.macro(ai['maxGlobal']), '12')
-        self.assertIn('isControlledByAI()', foundation['builtFrom_1_isLocked'])
+        self.assertEqual(ai['disableUse'], 'true')
+        self.assertNotIn('builtFrom_1_isLocked', foundation)
+        for key in ('maxGlobal', 'maxEachBase', 'recommendedInEachBaseNum'):
+            self.assertNotIn(key, ai)
+        self.assertNotIn('unit_limits.template', core['copyFrom'])
         self.assertEqual(core['isUnrepairableUnit'], 'true')
         self.assertEqual(foundation['isUnrepairableUnit'], 'false')
         self.assertEqual(foundation['borrowResourcesWhileBuilt'], 'batteryCount=0')
@@ -198,7 +201,8 @@ class BatteryConfiguration(unittest.TestCase):
         sell = node.sections['action_batterySell']
         self.assertEqual(node.macro(sell['addResources']), 'credits=1600.0')
         self.assertEqual(sell['deleteSelf'], 'true')
-        self.assertEqual(fields(FOLDER / 'battery_storage.ini')['ai']['upgradedFrom'], 'batteryStorageFoundation')
+        self.assertEqual(fields(FOLDER / 'battery_storage.ini')['ai']['disableUse'], 'true')
+        self.assertNotIn('upgradedFrom', fields(FOLDER / 'battery_storage.ini')['ai'])
         self.assertEqual(ai['@copyFrom_skipThisSection'], 'true')
         spotting = node.sections['hiddenAction_batteryMarkSpotted']['requireConditional']
         self.assertEqual(spotting.count('numberOfUnitsInEnemyTeam'), 4)

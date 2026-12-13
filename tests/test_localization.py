@@ -168,20 +168,6 @@ class LocalizationRegression(unittest.TestCase):
             rel = path.relative_to(ROOT).as_posix()
             original, section = [], ''
             content = path.read_bytes()
-            if rel == 'config/unit_limits.template':
-                battery_addition = (
-                    b'\n# Battery storage: AI reserves only; no player-specific building cap.\n'
-                    b'@global AI_BATTERY_RECOMMENDED_PER_BASE: 1\n'
-                    b'@global AI_BATTERY_MAX_PER_BASE: 3\n'
-                    b'@global AI_BATTERY_MAX_GLOBAL: 12\n')
-                self.assertTrue(content.endswith(battery_addition))
-                content = content[:-len(battery_addition)]
-                addition = (b'\n# Wind generator: AI construction targets only; players have no type-specific cap.\n'
-                            b'@global AI_WIND_GENERATOR_RECOMMENDED_PER_BASE: 1\n'
-                            b'@global AI_WIND_GENERATOR_MAX_PER_BASE: 2\n'
-                            b'@global AI_WIND_GENERATOR_MAX_GLOBAL: 6\n')
-                self.assertTrue(content.endswith(addition))
-                content = content[:-len(addition)]
             for line in content.splitlines(keepends=True):
                 text = line.decode('utf-8-sig').strip()
                 if re.fullmatch(r'\[[^\]]+\]', text):

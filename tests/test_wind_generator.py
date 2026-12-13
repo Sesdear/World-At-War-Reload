@@ -6,7 +6,7 @@ import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from modlib import ROOT, configs, expand, fields, globals_for
+from modlib import ROOT, configs, fields, globals_for
 
 FOLDER = ROOT / 'Factions/0_Builds/0b_resource_structures/wind generator'
 
@@ -46,14 +46,14 @@ class WindGenerator(unittest.TestCase):
         self.assertTrue(set(builders) <= ids)
         self.assertEqual(len(expected), 34)
 
-    def test_ai_caps_are_centralized_and_bounded(self):
-        ai, variables = self.data['ai'], globals_for(ROOT)
-        self.assertEqual(expand(ai['recommendedInEachBaseNum'], variables), '1')
-        self.assertEqual(expand(ai['maxEachBase'], variables), '2')
-        self.assertEqual(expand(ai['maxGlobal'], variables), '6')
-        self.assertLess(float(ai['buildPriority']), 1)
-        self.assertEqual(self.data['core']['copyFrom'],
-                         'ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template')
+    def test_manual_building_without_type_limits(self):
+        self.assertEqual(self.data['ai']['disableUse'], 'true')
+        self.assertEqual(self.data['ai']['@copyFrom_skipThisSection'], 'true')
+        self.assertNotIn('builtFrom_1_isLocked', self.data['core'])
+        self.assertEqual(self.data['core']['copyFrom'], 'ROOT:generic/0_common_builds.template')
+        for key in ('maxGlobal', 'maxEachBase', 'recommendedInEachBaseNum'):
+            self.assertNotIn(key, self.data['ai'])
+        self.assertFalse(any(k.startswith('AI_WIND_GENERATOR_') for k in globals_for(ROOT)))
 
     def test_localization_and_static_visuals(self):
         core, graphics = self.data['core'], self.data['graphics']
