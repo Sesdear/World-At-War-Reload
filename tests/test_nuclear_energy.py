@@ -108,7 +108,7 @@ class NuclearEnergy(unittest.TestCase):
                 (self.plant, 30000, 6000, '120s', (5, 5))):
             with self.subTest(size=size):
                 core = config['core']
-                self.assertEqual(self.number(core['price']), price)
+                self.assertEqual(self.number(core['price'].split(',', 1)[0]), price)
                 self.assertEqual(self.number(core['maxHp']), hp)
                 self.assertEqual(expand(core['buildSpeed'], self.variables), seconds)
                 self.assertEqual(core['isBuilding'], 'true')
@@ -120,7 +120,7 @@ class NuclearEnergy(unittest.TestCase):
         self.assertEqual(self.extractor['core']['placeOnlyOnResPool'], 'true')
         self.assertNotIn('placeOnlyOnResPool', self.plant['core'])
 
-    def test_native_uranium_generation_and_capacity_borrow(self):
+    def test_native_uranium_generation_and_fuel_depot_power_price(self):
         core = self.extractor['core']
         self.assertNotIn('fueldepot', core['copyFrom'].lower())
         amounts = dict((key, self.number(value)) for key, value in
@@ -128,9 +128,17 @@ class NuclearEnergy(unittest.TestCase):
         self.assertEqual(amounts, {'uranium': 25})
         self.assertEqual(self.number(core['generation_delay']), 60)
         self.assertEqual(amounts['uranium'] * 60 / self.number(core['generation_delay']), 25)
-        self.assertEqual(self.numeric.macro(core['borrowResourcesWhileBuilt']), 'power=100')
-        self.assertNotIn('power', core['price'])
-        self.assertIn('self.hasResources(power=', core['builtFrom_1_isLocked'])
+        self.assertEqual(self.numeric.macro(core['price']), '3000,power=100')
+        fuel_depot = fields(ROOT / 'generic/fueldepot.template')
+        self.assertIn(',power=', fuel_depot['core']['price'])
+        self.assertNotIn('borrowResourcesWhileBuilt', core)
+        self.assertNotIn('borrowResourcesWhileAlive', core)
+        self.assertFalse(any(key.startswith('builtFrom_1_isLocked') for key in core))
+        returned = self.extractor['hiddenAction_returnPower']
+        self.assertEqual(returned['autoTriggerOnEvent'], 'destroyed')
+        self.assertEqual(self.numeric.macro(returned['addResources']), 'power=100')
+        self.assertNotIn('Reserves', core['displayDescription'])
+        self.assertNotIn('резервирует', core['displayDescription_ru'])
         self.assertEqual(self.numeric.borrow(self.offline['core']['name']), 0)
         self.assertEqual(self.numeric.borrow(self.online['core']['name']), -12000)
         for config in (self.offline, self.online, self.plant):
@@ -306,14 +314,14 @@ class NuclearEnergy(unittest.TestCase):
         extraction = self.number(self.extractor['core']['generation_resources'].split('=', 1)[1])
         tick_seconds = self.number(self.extractor['core']['generation_delay']) / 60
         consumption = -self.number(self.plant['hiddenAction_nuclearPayFuel']['addResources'].split('=', 1)[1])
-        reserve = self.number(self.extractor['core']['borrowResourcesWhileBuilt'].split('=', 1)[1])
+        reserve = self.number(self.extractor['core']['price'].split('power=', 1)[1])
         output = -self.numeric.borrow(self.online['core']['name'])
         for extractors, plants, net in ((2, 1, 11800), (4, 2, 23600), (10, 5, 59000),
                                        (20, 10, 118000), (100, 50, 590000)):
             with self.subTest(plants=plants):
                 self.assertEqual(extractors * extraction / tick_seconds, plants * consumption)
                 self.assertEqual(plants * output - extractors * reserve, net)
-        cost = self.number(self.plant['core']['price']) + 2 * self.number(self.extractor['core']['price'])
+        cost = self.number(self.plant['core']['price']) + 2 * self.number(self.extractor['core']['price'].split(',', 1)[0])
         self.assertEqual(cost, 36000)
         self.assertGreater(11800 / cost, 350 / 1800)
 
