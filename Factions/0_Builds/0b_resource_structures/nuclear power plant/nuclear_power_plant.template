@@ -29,8 +29,11 @@ image: nuclear_power_plant.png
 image_wreak: nuclear_power_plant_wreck.png
 image_turret: NONE
 image_shadow: NONE
+scaleImagesTo: 100
 imageScale: 1
-image_offsetY: -12
+imageSmoothing: false
+image_offsetX: 0
+image_offsetY: -10
 teamColorsOnTurret: false
 
 [attack]
