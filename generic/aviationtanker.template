@@ -66,7 +66,9 @@ addResources:unsetFlag=1
 requireConditional:if not self.hasFlag(id=2)
 
 [action_rtbaction]
+text_ru: Вернуться на базу
 text: Return To Base
+description_ru: -Приказать вернуться на базу. \n -По возможности попытается сесть на ближайшем аэродроме.
 description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
 
 buildSpeed: 0s
@@ -98,7 +100,9 @@ disconnectFromParent:true
 
 
 [action_movetosupply]
+text_ru: Начать заправку
 text: Start refuelling operation
+description_ru: Приказать заправлять другую технику
 description: Order the refueling of other vehicles
 clearAllWaypoints:true
 alsoTriggerAction:movetosupply2
@@ -115,7 +119,9 @@ addResources:unsetFlag=1
 ai_isDisabled:true
 
 [action_stop]
+text_ru: Прекратить заправку
 text: Stop refuelling operation
+description_ru: Приказать заправлять другую технику
 description: Order the refueling of other vehicles
 buildSpeed: 0s
 clearAllWaypoints:true

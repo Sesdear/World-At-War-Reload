@@ -1,0 +1,28 @@
+[core]
+@global BMD_INITIALLY_ENABLED: false
+isBuilding: false
+footprint: 0,0,0,0
+constructionFootprint: 0,0,0,0
+
+[attack]
+maxAttackRange: 0
+showRangeUIGuide: false
+
+[action_bmdDeploy]
+text: Deploy
+text_ru: Развернуть
+description: Converts the vehicle into a stationary installation in ${BMD_DEPLOY_TIME} game seconds, free of charge. Activates interception. Needs free, buildable ground; health, ammunition and reload progress are preserved.
+description_ru: Превращает машину в стационарную установку за ${BMD_DEPLOY_TIME} игровых секунд без оплаты. Включает перехват. Нужна свободная площадка для строительства; здоровье, боекомплект и прогресс перезарядки сохраняются.
+price: 0
+buildSpeed: ${BMD_DEPLOY_TIME}s
+whenBuilding_cannotMove: true
+allowMultipleInQueue: false
+isLocked: if not (self.x >= 0 and self.y >= 0 and self.isOverPassableTile(type='BUILDING') and createMarker(int(self.x/${BMD_TILE_SIZE})*${BMD_TILE_SIZE}+${BMD_TILE_HALF},int(self.y/${BMD_TILE_SIZE})*${BMD_TILE_SIZE}+${BMD_TILE_HALF},teamId=self.teamId).numberOfUnitsInAllTeams(withinRange=15,incompleteBuildings=true,lessThan=2))
+isLockedMessage: Needs free, buildable ground.
+isLockedMessage_ru: Нужна свободная площадка для строительства.
+# Snap before native convertTo so its footprint uses the same tile as this check.
+requireConditional: if self.x >= 0 and self.y >= 0 and self.isOverPassableTile(type='BUILDING') and createMarker(int(self.x/${BMD_TILE_SIZE})*${BMD_TILE_SIZE}+${BMD_TILE_HALF},int(self.y/${BMD_TILE_SIZE})*${BMD_TILE_SIZE}+${BMD_TILE_HALF},teamId=self.teamId).numberOfUnitsInAllTeams(withinRange=15,incompleteBuildings=true,lessThan=2)
+teleportTo: createMarker(int(self.x/${BMD_TILE_SIZE})*${BMD_TILE_SIZE}+${BMD_TILE_HALF},int(self.y/${BMD_TILE_SIZE})*${BMD_TILE_SIZE}+${BMD_TILE_HALF},teamId=self.teamId)
+alsoTriggerAction: bmdPrepareConversion
+setUnitMemory: bmdEnabled=true
+ai_isHighPriority: true

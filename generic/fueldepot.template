@@ -15,7 +15,9 @@ addResources: power=11
 
 [core]
 
+displayText_ru: Топливный склад
 displayText:  Fuel depot
+displayDescription_ru: -Добывает нефть
 displayDescription: -Produce oil 
 #\n -Refuel near vehicles
 
@@ -51,7 +53,9 @@ requireConditional: if self.isControlledByAI()
 addResources: 10
 
 [action_update]
+text_ru: Улучшить до Т2
 text:Upgrade T2
+description_ru: Увеличивает доход на 50%
 description: Increase the income rate by 50%
 convertTo:FuelDepotCHT2
 price:1400

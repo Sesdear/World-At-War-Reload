@@ -9,7 +9,9 @@ addResources: power=15
 [core]
 
 
+	displayText_ru: Оперативный центр
 	displayText: Operations Center
+	displayDescription_ru: -Открывает передовые технологии для ведущих держав \n -Позволяет вести спутниковую разведку противника \n -Открывает силы специальных операций, разведывательные аэростаты и самолёты тем странам, у которых они есть \n -Открывает ядерные пусковые установки, если они разрешены
 	displayDescription: -Allows the usage of advanced technology to top countries \n -Can use satellites to spy the enemy \n -Unlocks spec ops, spy balloons and spy planes for those countries with them. \n -Unlocks Nuke launchers when are enabled
 	
 	#showInEditor:false
@@ -53,7 +55,9 @@ addResources: power=15
 
 #----Actions----
 [action_satellite]
+text_ru: Спутниковая разведка
 text: Satellite scan
+description_ru: -Проводит спутниковую разведку выбранной области в течение 30 с
 description: -Performs a 30s satellital scan to the selected area
 displayType: action
 buildSpeed: 0s

@@ -11,7 +11,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-SKIP = {'references', 'dist', '.git', '.git-local', '.omx', '.codex', '.agents',
+SKIP = {'references', 'photos', 'dist', '.git', '.git-local', '.omx', '.codex', '.agents',
         '__pycache__', 'docs', 'tests', 'tools'}
 FALLBACK_CORE = {'displayText', 'displayDescription'}
 CORE = FALLBACK_CORE | {'energyDisplayName'}
@@ -104,7 +104,7 @@ def parse(path):
 def tokens(value):
     """Keep expressions verbatim, allow translators to reorder placeholders."""
     pattern = (r'[$%]\{[^}]*\}|\{\d+(?:,[^}]*)?\}|'
-               r'%(?:\d+\$)?[-+#0 ]*\d*(?:\.\d+)?[sdif]|'
+               r'(?<![\w%])%(?:\d+\$)?[-+#0]*\d*(?:\.\d+)?[sdif]|'
                r'\\[nrt\\]|\n|\r|\t')
     return Counter(re.findall(pattern, value))
 
@@ -118,7 +118,7 @@ def check(root=ROOT):
     def label(row):
         return f'{row.file.relative_to(root).as_posix()}:{row.line}: [{row.section}] {row.key}'
 
-    baseline_path = root / 'docs/localization/baseline.json'
+    baseline_path = root / 'tests/fixtures/localization-baseline.json'
     baseline = json.loads(baseline_path.read_text(encoding='utf-8')) if baseline_path.is_file() else {}
     legacy = {(d['file'], d['section'], d['key']): d['values']
               for d in baseline.get('legacy_duplicates', [])}
@@ -154,74 +154,70 @@ def check(root=ROOT):
             if ref.startswith('CORE:'):
                 errors.append(label(ref_row) + ': external CORE inheritance requires an explicit audit')
                 continue
-            parent = (root / ref[5:] if ref.startswith('ROOT:') else path.parent / ref).resolve()
+            if '..' in ref:
+                errors.append(label(ref_row) + ': native copyFrom forbids ..')
+                continue
+            parent = (root / ref[5:].lstrip('/') if ref.startswith('ROOT:') else path.parent / ref).resolve()
             edges[path].append(parent)
 
     def fill(target, source):
         for sec, fields in source.items():
             dest = target.setdefault(sec, {})
             skip = dest.get('@copyFrom_skipThisSection')
-            if skip and skip.value.lower() == 'true':
+            if skip and skip.value.lower() in {'true', '1'}:
                 continue
             for key, row in fields.items():
                 dest.setdefault(key, row)
 
-    cache = {}
-
-    def merged(path, chain=()):
-        if path in chain or len(chain) > 10:
+    def inherit(dest, path, chain=(), depth=0):
+        if path in chain or depth > 10:
             errors.append(f'{path.relative_to(root)}: copyFrom cycle/depth exceeds 10')
-            return {}
-        if path not in data:
-            errors.append(f'{path}: missing copyFrom target')
-            return {}
-        if path in cache:
-            return cache[path]
-        result = {s: dict(v) for s, v in data[path].items()}
-        # Native loader fills absent fields, traversing each last parent before the previous.
-        for parent in reversed(edges[path]):
-            fill(result, merged(parent, (*chain, path)))
-        cache[path] = result
-        return result
+            return
+        for parent in reversed(edges.get(path, [])):
+            if parent not in data:
+                errors.append(f'{parent}: missing copyFrom target')
+                continue
+            # Fill the final destination from raw files: skipThisSection belongs to dest.
+            fill(dest, data[parent])
+            inherit(dest, parent, (*chain, path), depth + 1)
 
     effective_cache = {}
 
     def effective(path):
         if path in effective_cache:
             return effective_cache[path]
-        combined = {s: dict(v) for s, v in merged(path).items()}
+        combined = {s: dict(v) for s, v in data[path].items()}
+        inherit(combined, path)
         if path.suffix == '.ini':
             # Nearest all-units.template, as selected by the native directory loader.
             folder = path.parent
             while folder.is_relative_to(root):
                 defaults = folder / 'all-units.template'
                 if defaults in data:
-                    fill(combined, merged(defaults))
+                    fill(combined, data[defaults])
+                    inherit(combined, defaults, depth=1)
                     break
                 if folder == root:
                     break
                 folder = folder.parent
-        sections = {}
-
-        def section(name, chain=()):
+        def copy_section(dest, name, chain=()):
             if name in chain or len(chain) > 10:
                 errors.append(f'{path.relative_to(root)}: @copyFromSection cycle/depth: {name}')
-                return {}
-            if name in sections:
-                return sections[name]
-            result = dict(combined.get(name, {}))
-            refs = result.get('@copyFromSection')
+                return
+            refs = combined.get(name, {}).get('@copyFromSection')
             for ref in reversed((refs.value if refs else '').split(',')):
                 ref = ref.strip()
                 if ref:
-                    if ref not in combined:
+                    source = {k: r for k, r in combined.get(ref, {}).items() if r.value != 'IGNORE'}
+                    if not source:
                         errors.append(f'{path.relative_to(root)}: missing section {ref}')
-                    for key, row in section(ref, (*chain, name)).items():
-                        result.setdefault(key, row)
-            sections[name] = result
-            return result
+                    for key, row in source.items():
+                        combined[dest].setdefault(key, row)
+                    copy_section(dest, ref, (*chain, name))
 
-        effective_cache[path] = {name: section(name) for name in combined}
+        for name in list(combined):
+            copy_section(name, name)
+        effective_cache[path] = combined
         return effective_cache[path]
 
     def validate(source, ru, loc):

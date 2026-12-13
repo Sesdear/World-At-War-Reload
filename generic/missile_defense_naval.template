@@ -1,0 +1,20 @@
+# Tier 3 retrofit. Existing hull, armament, cost, health and naval build chain stay intact.
+[core]
+copyFrom: ROOT:generic/missile_defense.template
+[action_bmdNavalRetrofit]
+@global BMD_TIER: 3
+@global BMD_INITIALLY_ENABLED: false
+isVisible: if not memory.bmdEnabled
+text: Install Aegis BMD (Tier 3)
+text_ru: Установить Aegis BMD (эшелон 3)
+description: Installs tier 3 missile defense for ${BMD_TIER3_PRICE} credits in 30s. The ship keeps its existing hull and weapons.\nAmmunition: ${BMD_TIER3_AMMO}; restores one every ${BMD_TIER3_RELOAD}s. Autonomous: ${BMD_STANDALONE_RANGE} world units, ${BMD_TIER3_STANDALONE_CHANCE * 100}%; with active owner radar covering launcher and target: up to ${BMD_RADAR_RANGE}, ${BMD_TIER3_RADAR_CHANCE * 100}%.\nEach eligible attempt consumes one interceptor even on failure. Launch interval >= ${BMD_SHOT_INTERVAL}s; radar bonuses do not stack. Live ammunition and readiness appear in status actions after installation.
+description_ru: Устанавливает ПРО эшелона 3 за ${BMD_TIER3_PRICE} кредитов и 30 сек. Корабль сохраняет существующие корпус и вооружение.\nБоекомплект: ${BMD_TIER3_AMMO}; восстанавливает один каждые ${BMD_TIER3_RELOAD} сек. Автономно: ${BMD_STANDALONE_RANGE} игровых единиц, ${BMD_TIER3_STANDALONE_CHANCE * 100}%; с активной РЛС владельца, покрывающей комплекс и цель: до ${BMD_RADAR_RANGE}, ${BMD_TIER3_RADAR_CHANCE * 100}%.\nКаждая допустимая попытка расходует перехватчик и при неудаче. Интервал пусков >= ${BMD_SHOT_INTERVAL} сек.; бонусы РЛС не суммируются. Текущий боекомплект и готовность отображаются в действиях статуса после установки.
+price: ${BMD_TIER3_PRICE}
+buildSpeed: 30s
+setUnitMemory: bmdEnabled=true
+alsoTriggerAction: bmdArm
+ai_isDisabled: true
+
+# Retrofitting missile defense must not introduce a button that destroys an old hull.
+[action_modDispose]
+@copyFrom_skipThisSection: true

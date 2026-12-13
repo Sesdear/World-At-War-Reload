@@ -1,0 +1,146 @@
+# Mechanics only: safe to add to an existing ship without replacing its weapons.
+[core]
+copyFrom: ROOT:config/missile_defense.template, ROOT:config/unit_limits.template, ROOT:generic/missile_defense_actions.template
+@global BMD_INITIALLY_ENABLED: true
+defineUnitMemory: bool bmdEnabled, bool bmdAssisted, bool bmdHit, float bmdRoll, float bmdSecond, float bmdNextShot, float bmdNextReload, unit bmdRadar, unit bmdTargetRadar
+autoTriggerCheckRate: every8Frames
+autoTriggerCooldownTime: 0.2s
+
+[resource_bmdAmmo]
+displayName: Interceptors
+displayName_ru: Перехватчики
+displayRoundedDown: true
+hidden: true
+[resource_bmdSoloGate]
+hidden: true
+[resource_bmdRadarGate]
+hidden: true
+
+[hiddenAction_bmdInitialize]
+autoTriggerOnEvent: created
+setResourcesWithLogic: bmdAmmo=select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})), bmdSoloGate=0, bmdRadarGate=0
+setUnitMemory: bmdEnabled=${BMD_INITIALLY_ENABLED}, bmdNextReload=self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD})), bmdSecond=-1
+
+# Cheap clock predicate; spatial queries run at most once per game second.
+[hiddenAction_bmdClock]
+autoTrigger: if int(self.timeAlive()/${BMD_STATE_INTERVAL}) > memory.bmdSecond
+setUnitMemory: bmdSecond=int(self.timeAlive()/${BMD_STATE_INTERVAL})
+alsoTriggerAction: bmdRefreshRadar, bmdReload, bmdArm
+
+[hiddenAction_bmdRefreshRadar]
+setUnitMemory: bmdRadar=select(memory.bmdEnabled,nearestUnit(withTag='bmdRadarOnline', withinRange=${BMD_RADAR_COVERAGE}, relation='own'),null)
+alsoTriggerAction: bmdSetMode
+[hiddenAction_bmdSetMode]
+setUnitMemory: bmdAssisted=memory.bmdEnabled and memory.bmdRadar != null and memory.bmdRadar.completed and memory.bmdRadar.readUnitMemory('radarEnabled',type='bool',default=false) and memory.bmdRadar.resource(type='power') >= 0
+
+[hiddenAction_bmdReload]
+requireConditional: if self.resource(type='bmdAmmo') < select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})) and self.timeAlive() >= memory.bmdNextReload
+setResourcesWithLogic: bmdAmmo=min(select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})), self.resource(type='bmdAmmo')+1)
+setUnitMemory: bmdNextReload=self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))
+[hiddenAction_bmdArm]
+requireConditional: if memory.bmdEnabled and self.completed and self.timeAlive() >= memory.bmdNextShot
+setResourcesWithLogic: bmdSoloGate=select(memory.bmdAssisted,0,1), bmdRadarGate=select(memory.bmdAssisted,1,0)
+
+# Called by native interception only AFTER one round and a gate have been spent.
+# No random expression in autoTrigger or altProjectileCondition.
+[hiddenAction_bmdAttempt]
+setResourcesWithLogic: bmdSoloGate=0, bmdRadarGate=0
+setUnitMemory: bmdRoll=rnd(0,1), bmdNextShot=self.timeAlive()+${BMD_SHOT_INTERVAL}, bmdNextReload=select(self.resource(type='bmdAmmo') == (select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))-1),self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD})),memory.bmdNextReload), bmdTargetRadar=createMarker(thisActionTarget.x,thisActionTarget.y,teamId=self.teamId).nearestUnit(withTag='bmdRadarOnline',withinRange=${BMD_RADAR_COVERAGE},relation='own')
+alsoTriggerAction: bmdRefreshRadar, bmdResolveAttempt
+[hiddenAction_bmdResolveAttempt]
+setUnitMemory: bmdHit=memory.bmdRoll < min(${BMD_MAX_INTERCEPT_CHANCE},select(memory.bmdAssisted and memory.bmdTargetRadar != null and memory.bmdTargetRadar.completed and memory.bmdTargetRadar.readUnitMemory('radarEnabled',type='bool',default=false) and memory.bmdTargetRadar.resource(type='power') >= 0,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(distanceBetween(self,thisActionTarget) < ${BMD_STANDALONE_RANGE},select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})),0)))
+
+[turret_bmdSolo]
+x: 0
+y: 0
+height: ${BMD_LAUNCH_HEIGHT}
+invisible: true
+canShoot: false
+projectile: bmdMiss
+altProjectile: bmdHit
+altProjectileCondition: if memory.bmdHit
+resourceUsage: bmdAmmo=1,bmdSoloGate=1
+interceptProjectiles_withTags: bmdTarget
+interceptProjectiles_andUnderDistance: ${BMD_STANDALONE_RANGE}
+interceptProjectiles_andTargetingGroundUnderDistance: -1
+interceptProjectiles_andOverHeight: 0
+onShoot_triggerActions: bmdAttempt
+[turret_bmdRadar]
+x: 0
+y: 0
+height: ${BMD_LAUNCH_HEIGHT}
+copyFrom: bmdSolo
+# Native turret copyFrom does not copy onShoot_triggerActions (bn.a(bn)).
+# Both launch paths must invoke the same paid, deterministic attempt action.
+onShoot_triggerActions: bmdAttempt
+resourceUsage: bmdAmmo=1,bmdRadarGate=1
+interceptProjectiles_andUnderDistance: ${BMD_RADAR_RANGE}
+
+[projectile_bmdMiss]
+# Expiry alone is unsafe: the engine tests collision before deleting life=0.
+# Negative launch height + zero velocity guarantees separation from height>0 targets.
+life: 0
+speed: 0
+targetSpeed: 0
+initialUnguidedSpeedHeight: 0
+initialUnguidedSpeedX: 0
+initialUnguidedSpeedY: 0
+gravity: 0
+instant: false
+ballistic: false
+explodeOnEndOfLife: false
+directDamage: 0
+areaDamage: 0
+areaRadius: 0
+invisible: true
+explodeEffect: NONE
+explodeEffectOnShield: NONE
+deflectionPower: -1
+interceptProjectile_removeTargetLifeOnly: false
+[projectile_bmdHit]
+@copyFromSection: projectile_bmdMiss
+instant: true
+life: 1
+explodeEffect: CUSTOM:bmdIntercept
+
+[effect_bmdIntercept]
+life: 10
+priority: low
+color: #c2e9ff
+scaleFrom: 0.4
+scaleTo: 1.2
+alpha: 0.6
+drawUnderUnits: false
+
+[action_bmdStatus]
+displayType: infoOnly
+isVisible: if memory.bmdEnabled
+text: Tier ${BMD_TIER}: %{self.resource(type='bmdAmmo')} / %{select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))}
+text_ru: Эшелон ${BMD_TIER}: %{self.resource(type='bmdAmmo')} / %{select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))}
+description: Chance: %{select(memory.bmdAssisted,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})))*100}% per eligible attempt\nRange: %{select(memory.bmdAssisted,${BMD_RADAR_RANGE},${BMD_STANDALONE_RANGE})}\nOne interceptor / %{select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))}s; shot interval >= ${BMD_SHOT_INTERVAL}s. Restoration is checked once per game second. Target must be covered by radar for assisted interception.
+description_ru: Шанс: %{select(memory.bmdAssisted,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})))*100}% на допустимую попытку\nРадиус: %{select(memory.bmdAssisted,${BMD_RADAR_RANGE},${BMD_STANDALONE_RANGE})}\nОдин перехватчик / %{select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))} сек.; интервал пусков >= ${BMD_SHOT_INTERVAL} сек. Восстановление проверяется раз в игровую секунду. Усиленный перехват требует покрытия цели РЛС.
+[action_bmdAutonomous]
+displayType: infoOnly
+isVisible: if memory.bmdEnabled and not memory.bmdAssisted
+text: Autonomous mode
+text_ru: Автономный режим
+[action_bmdAssisted]
+displayType: infoOnly
+isVisible: if memory.bmdEnabled and memory.bmdAssisted
+text: Radar assisted
+text_ru: Поддержка РЛС
+[action_bmdEmpty]
+displayType: infoOnly
+isVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') < 1
+text: Out of interceptors
+text_ru: Нет перехватчиков
+[action_bmdReloading]
+displayType: infoOnly
+isVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') > 0 and self.resource(type='bmdAmmo') < select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))
+text: Reloading
+text_ru: Перезарядка
+[action_bmdReady]
+displayType: infoOnly
+isVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') > 0 and self.timeAlive() >= memory.bmdNextShot
+text: Operational
+text_ru: Готов к перехвату

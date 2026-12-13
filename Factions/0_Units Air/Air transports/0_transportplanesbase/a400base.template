@@ -5,8 +5,10 @@
 [core]
 copyFrom: ROOT:generic/utilityaviation.template
 
+	displayText_ru: A400M Atlas
 	displayText: A400M Atlas
 
+	displayDescription_ru: -Тяжёлый воздушный транспорт и средство поддержки \n -Перевозит технику \n -Может садиться на землю для погрузки и выгрузки либо на аэродром \n -Медленный \n -Беззащитен \n -Быстрее других транспортов
 	displayDescription: -Heavy air transport and support vehicle \n -Can transport vehicles \n -Can be landed on the ground to deploy/pick cargo or in an airfield \n -Slow \n -Defenseless \n -Faster than other transports
 
 	class: CustomUnitMetadata

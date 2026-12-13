@@ -1,0 +1,64 @@
+# Native 1.15p9 INI macros; all battery gameplay constants live here.
+[core]
+@global BATTERY_PRICE: 2000
+@global BATTERY_WIDTH: 2
+@global BATTERY_HEIGHT: 2
+@global BATTERY_CAPACITY: 1000
+@global BATTERY_CHARGE_TIME: 300
+@global BATTERY_DISCHARGE_TIME: 30
+@global BATTERY_CHARGE_THRESHOLD: 1000
+@global BATTERY_MAX_SYSTEM_OUTPUT: 1000
+@global BATTERY_INITIAL_CHARGE: 0
+# Native building reclaim refund; sale uses deleteSelf to preserve cleanup events.
+@global BATTERY_REFUND_FACTOR: 0.8
+@global BATTERY_UPDATE_INTERVAL: 1
+# Thirds make both rates integral: +10 / battery / s, -100 / player / s.
+@global BATTERY_FIXED_POINT_SCALE: 3
+# Short polling cooldown, NOT the accounting interval. No spatial queries.
+@global BATTERY_POLL_COOLDOWN: 0.1
+# Main power contributions in this mod are integral; remove float cancellation.
+@global BATTERY_MAIN_POWER_ROUNDING: 0.5
+defineUnitMemory: float charge, float epoch, float rejoinAfter, float delta, float nextOutput, float lastSecond, float nextMode, float spottedSecond, bool registered, unit controller
+autoTriggerCooldownTime: ${BATTERY_POLL_COOLDOWN}s
+
+[global_resource_batteryCount]
+hidden: true
+displayName: Batteries
+displayName_ru: Аккумуляторы
+
+[global_resource_batteryCharge]
+hidden: true
+displayName: Stored charge (thirds)
+displayName_ru: Накопленный заряд (трети)
+
+[global_resource_batteryOutput]
+hidden: true
+displayName: Backup power
+displayName_ru: Резервная мощность
+
+[global_resource_batteryEpoch]
+hidden: true
+displayName: Battery update
+displayName_ru: Обновление аккумуляторов
+
+[global_resource_batteryBudget]
+hidden: true
+displayName: Discharge budget
+displayName_ru: Бюджет разрядки
+
+[global_resource_batteryMode]
+hidden: true
+displayName: Battery state
+displayName_ru: Состояние аккумуляторов
+
+# Shared, explicitly invoked O(1) calculation. select is lazy (zero count safe).
+[hiddenAction_batteryRefreshOutput]
+setUnitMemory: nextOutput=select(self.resource(type='batteryMode') == 3 and self.resource(type='batteryCount') > 0 and int(self.resource(type='power') - self.resource(type='batteryOutput') + ${BATTERY_MAIN_POWER_ROUNDING}) < ${BATTERY_CHARGE_THRESHOLD}, min(${BATTERY_MAX_SYSTEM_OUTPUT}, max(0, ${BATTERY_MAX_SYSTEM_OUTPUT} * self.resource(type='batteryCharge') / (self.resource(type='batteryCount') * ${BATTERY_CAPACITY * BATTERY_FIXED_POINT_SCALE}))), 0)
+alsoTriggerAction: batteryApplyOutputDelta, batteryStoreOutput
+
+# Separate actions are essential: the native module runs SET before ADD.
+[hiddenAction_batteryApplyOutputDelta]
+addResourcesWithLogic: power=memory.nextOutput - self.resource(type='batteryOutput')
+
+[hiddenAction_batteryStoreOutput]
+setResourcesWithLogic: batteryOutput=memory.nextOutput

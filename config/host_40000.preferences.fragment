@@ -1,4 +1,5 @@
 # Merge ONLY this native setting into the existing preferences.ini with the game closed.
 # This is a fragment, never a replacement preferences.ini. See docs/UNIT_LIMITS.md.
 [settings]
-teamUnitCapHostedGame:40000
+# Legacy filename retained for existing links; the current target is 150000.
+teamUnitCapHostedGame:150000

@@ -9,6 +9,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from check_localization import ROOT, check, config_paths, supported, tokens
+from modlib import modernization_manifest, modernization_original_bytes
 
 
 class LocalizationChecker(unittest.TestCase):
@@ -72,6 +73,40 @@ class LocalizationChecker(unittest.TestCase):
         self.write('unit.ini', '[action_test]\ntext: HP %{self.hp}\\n${MAX}\n'
                    'text_ru: ОЗ %{self.maxHp}\\n${MAX}\n')
         self.assertTrue(any('placeholders' in e for e in check(self.root)['errors']))
+        self.assertEqual(tokens('30% it is lost'), tokens('Теряется 30%'))
+
+    def test_skip_section_is_evaluated_on_final_destination(self):
+        self.write('grand.template', '[action_test]\ntext: Grand\ntext_ru: Предок\n')
+        self.write('parent.template', '[core]\ncopyFrom: grand.template\n'
+                   '[action_test]\n@copyFrom_skipThisSection: true\n')
+        self.write('unit.ini', '[core]\ncopyFrom: parent.template\n'
+                   '[action_test]\n@copyFrom_skipThisSection: false\n')
+        self.assertEqual(check(self.root)['errors'], [])
+        self.write('unit.ini', '[core]\ncopyFrom: parent.template\n'
+                   '[action_test]\n@copyFrom_skipThisSection: 1\ntext: Local\ntext_ru: Свой\n')
+        self.assertEqual(check(self.root)['errors'], [])
+
+    def test_section_ignore_does_not_shadow_valid_earlier_parent(self):
+        self.write('unit.ini', '[hiddenAction_A]\ntext: Alpha\ntext_ru: Альфа\n'
+                   '[hiddenAction_B]\ntext: IGNORE\ntext_ru: IGNORE\ndescription: Bravo\ndescription_ru: Браво\n'
+                   '[action_test]\n@copyFromSection: hiddenAction_A,hiddenAction_B\n'
+                   'text_ru: Альфа\n')
+        self.assertEqual(check(self.root)['errors'], [])
+
+    def test_depth_limit_cannot_be_bypassed_by_cache(self):
+        for i in range(12):
+            self.write(f'{i:02}.template', '[core]\n' + (f'copyFrom: {i-1:02}.template\n' if i else ''))
+        self.assertTrue(any('copyFrom cycle/depth' in e for e in check(self.root)['errors']))
+        self.temp.cleanup()
+        self.root.mkdir()
+        content = ''.join(f'[template_{i}]\n@copyFromSection: template_{i+1}\n' for i in range(11))
+        self.write('unit.ini', '[template_11]\nx: y\n' + content)
+        self.assertTrue(any('@copyFromSection cycle/depth' in e for e in check(self.root)['errors']))
+
+    def test_native_root_slash_and_optional_energy_name(self):
+        self.write('base.template', '[core]\nenergyDisplayName: Energy\nenergyDisplayName_ru: Энергия\n')
+        self.write('unit.ini', '[core]\ncopyFrom: ROOT:/base.template\n')
+        self.assertEqual(check(self.root)['errors'], [])
 
     def test_builtin_translation_references_and_blank_sources(self):
         self.write('unit.ini', '[core]\nname: silo\ndisplayLocaleKey: NukeLaucher\n'
@@ -91,6 +126,7 @@ class LocalizationChecker(unittest.TestCase):
 
     def test_recursive_scan_ignores_references_and_fails_for_future_maps(self):
         self.write('references/test.ini', '[action_test]\ntext: ignored\n')
+        self.write('photos/camera-settings.ini', '[action_test]\ntext: source photo metadata\n')
         self.write('nested/more/template.template', '[action_test]\ntext: Translate me\n')
         self.write('maps/test.tmx', '<map/>')
         report = check(self.root)
@@ -109,16 +145,65 @@ class LocalizationChecker(unittest.TestCase):
 
 
 class LocalizationRegression(unittest.TestCase):
+    def test_entire_mod_has_complete_russian_coverage(self):
+        report = check(ROOT)
+        self.assertEqual(report['errors'], [])
+        self.assertEqual(report['untranslated_strings'], 0)
+        self.assertEqual(report['coverage_percent'], 100)
+        self.assertGreater(report['total_strings'], 4000)
+
     def test_all_original_bytes_preserved_except_explicit_fallback_fields(self):
-        baseline = json.loads((ROOT / 'docs/localization/baseline.json').read_text(encoding='utf-8'))
+        baseline = json.loads((ROOT / 'tests/fixtures/localization-baseline.json').read_text(encoding='utf-8'))
         fallbacks = {(r['file'], r['section'], r['key']): r['value'] for r in baseline['fallbacks']}
         sha = hashlib.sha256()
-        paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt']
+        additions = {
+            'Factions/0_Builds/0b_resource_structures/wind generator/wind_generator.ini',
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_storage.ini',
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_controller.ini',
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_foundation.ini',
+            'config/battery.template',
+            'config/nuclear_energy.template',
+            'Factions/0_Builds/0b_resource_structures/uranium extractor/uranium_extractor.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant_online.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.template',
+        } | set(modernization_manifest()['new_localization_configs'])
+        paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt'
+                 and p.relative_to(ROOT).as_posix() not in additions]
         self.assertEqual(len(paths), baseline['configuration_files'])
         for path in paths:
             rel = path.relative_to(ROOT).as_posix()
             original, section = [], ''
-            for line in path.read_bytes().splitlines(keepends=True):
+            content = modernization_original_bytes(path)
+            if rel == 'config/unit_limits.template':
+                # Exact requested cap additions; retain the immutable historical digest.
+                block = ('# Player construction limits; unfinished buildings count, states share a tag.\n'
+                         '@global FIELD_POWER_PLANT_LIMIT: 25\n'
+                         '@global WIND_GENERATOR_LIMIT: 25\n'
+                         '@global NUCLEAR_POWER_PLANT_LIMIT: 10\n').encode()
+                self.assertEqual(content.count(block), 1)
+                content = content.replace(block, b'', 1)
+            if rel.startswith('Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/'):
+                # New construction-only fields have exact roster/limit regressions.
+                content = re.sub(rb'^builtFrom_[12]_(?:name|pos|isLocked|isLockedMessage(?:_ru)?):[^\r\n]*\r\n',
+                                 b'', content, flags=re.MULTILINE)
+                content = content.replace(
+                    b'# Internal operating state, not a separate construction option.\r\n', b'')
+                content = content.replace(b'tags:power,building,fieldPowerPlant\r\n',
+                                          b'tags:power,building\t\r\n')
+            if rel == 'all-units.template':
+                # Remove exactly the reviewed addition, then hash every original byte.
+                block = ('# Nuclear fuel is stored per player; power remains available capacity.\n'
+                         '[global_resource_uranium]\n'
+                         'displayName: Uranium\ndisplayName_ru: Уран\n'
+                         'displayNameShort: Uranium\ndisplayNameShort_ru: Уран\n'
+                         'priority: 5\ndisplayColor: #789459\n'
+                         'iconImage: ROOT:common/uraniumico.png\n'
+                         'displayNameHideWhenIconShownInText: true\n'
+                         'displayWhenZero: true\ndisplayPos: 3\n\n').replace('\n', '\r\n').encode('utf-8')
+                self.assertEqual(content.count(block), 1)
+                content = content.replace(block, b'', 1)
+            for line in content.splitlines(keepends=True):
                 text = line.decode('utf-8-sig').strip()
                 if re.fullmatch(r'\[[^\]]+\]', text):
                     section = text[1:-1]

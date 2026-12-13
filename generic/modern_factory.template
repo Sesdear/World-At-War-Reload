@@ -1,0 +1,21 @@
+# Keep physical dimensions, exits, transport repair and power refunds inherited.
+[core]
+copyFrom: ROOT:generic/factory.template
+price: ${MODERN_FACTORY_PRICE}, power=16
+displayText: Modern Factory
+displayText_ru: Современный завод
+displayDescription: Price: ${MODERN_FACTORY_PRICE} credits and 16 power. Health: ${core.maxHp} HP; construction: ${core.buildSpeed}.\nProduces national vehicles introduced after 1960 and missile defenses. Older and historically uncertain vehicles remain in Factory.\nRepairs up to ${core.maxTransportingUnits} parked vehicles. Uses the standard Factory dimensions, vehicle exits and production mechanics.
+displayDescription_ru: Цена: ${MODERN_FACTORY_PRICE} кредитов и 16 мощности. Прочность: ${core.maxHp} HP; строительство: ${core.buildSpeed}.\nПроизводит национальную технику, принятую после 1960 года, и комплексы ПРО. Старая техника и машины с неподтверждённой датой остаются на обычном заводе.\nРемонтирует до ${core.maxTransportingUnits} находящихся на территории машин. Использует размеры, выходы техники и производственную механику стандартного завода.
+tags: building,factory,modernFactory
+
+[graphics]
+image: ROOT:Factions/0_Builds/2c_modern_factory/modern_factory.png
+image_back: ROOT:Factions/0_Builds/2c_modern_factory/modern_factory_back.png
+image_wreak: ROOT:Factions/0_Builds/2c_modern_factory/modern_factory_wreck.png
+
+[ai]
+buildPriority: 0.25
+noneInBaseExtraPriority: 0.15
+noneGlobalExtraPriority: 0.3
+maxGlobal: ${AI_MODERN_FACTORY_MAXGLOBAL}
+maxEachBase: ${AI_MODERN_FACTORY_MAXEACHBASE}

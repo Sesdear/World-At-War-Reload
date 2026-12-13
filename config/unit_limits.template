@@ -2,9 +2,13 @@
 # maxGlobal/maxEachBase are AI limits; recommended* are AI targets.
 # Same numeric suffix preserves existing exceptions. See docs/UNIT_LIMITS.md.
 [core]
+# Player construction limits; unfinished buildings count, states share a tag.
+@global FIELD_POWER_PLANT_LIMIT: 25
+@global WIND_GENERATOR_LIMIT: 25
+@global NUCLEAR_POWER_PLANT_LIMIT: 10
 # Omit ignoreInUnitCapCalculation here: engine default equals isBuilding.
 # Host tooling reads this constant. It does NOT set the engine cap through a mod.
-@global MULTIPLAYER_UNIT_CAP: 40000
+@global MULTIPLAYER_UNIT_CAP: 150000
 # Keep temporary countermeasures/parachutes/cleanup objects outside the team cap.
 @global TEMPORARY_HELPERS_IGNORE_CAP: true
 
@@ -86,3 +90,14 @@
 @global AI_SUPPLYPOST_RECOMMENDEDINEACHBASENUM_1: 1
 @global AI_TACTICALELECTRICPOWER_TEP_MAXEACHBASE_2: 2
 @global AI_TACTICALELECTRICPOWER_TEP_RECOMMENDEDINEACHBASENUM_2: 2
+
+# Modern production and strategic missile defense (owner counts include construction).
+@global MODERN_FACTORY_LIMIT: 2
+@global AI_MODERN_FACTORY_MAXGLOBAL: 2
+@global AI_MODERN_FACTORY_MAXEACHBASE: 1
+@global BMD_TOTAL_LIMIT: 6
+@global AI_BMD_MAXGLOBAL: 2
+@global AI_BMD_MAXEACHBASE: 1
+@global BMD_RADAR_LIMIT: 3
+@global AI_BMD_RADAR_MAXGLOBAL: 1
+@global AI_BMD_RADAR_MAXEACHBASE: 1

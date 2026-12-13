@@ -42,7 +42,9 @@ requireConditional:if self.resource(type='localsmoke',lessThan=3)
 
 #----SmokeManual----
 [action_Smokea]
+text_ru: Дымовая завеса
 text:Smoke screen
+description_ru: -Маскирует движение или местоположение \n -Снижает эффективность вражеских ракет, пока завеса действует \n -Срабатывает автоматически при прочности ниже 400 \n -При наличии врагов поблизости запас исчерпывается после 3 применений \n -Автоматически перезаряжается, когда поблизости нет врагов
 description:-Is released to mask the movement or location \n -The effectiveness of incoming missiles is reduced while the screen is active \n -Smoke screen activates automatically when HP runs below 400 \n -Runs out after 3 charges dropped if there are enemies near \n -Are automatically reloaded when there are not enemies around
 price:0
 spawnUnits:smoke*2

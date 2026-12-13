@@ -1,0 +1,6 @@
+[core]
+copyFrom: ROOT:generic/missile_defense_tier1.template
+
+[graphics]
+image: ROOT:Factions/0_Units Land/missile_defense/CHN/bmdHQ9B/body.png
+image_wreak: ROOT:Factions/0_Units Land/missile_defense/CHN/bmdHQ9B/wreck.png

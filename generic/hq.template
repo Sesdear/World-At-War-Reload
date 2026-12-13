@@ -14,7 +14,9 @@ addResources:  oil=10,10
 buildSpeed:0s
 price:500
 addResources:oil=350
+text_ru: Купить 350 баррелей нефти
 text:Buy 350 barrels of oil
+description_ru: -Купить 350 баррелей нефти за 500$ \n -30% теряется на налогах
 description: -Pay 500$ in exchange of 350 oil barrels \n -A 30% it is lost in taxes
 iconImage:ROOT:\common\fuel.png
 pos:0.1
@@ -25,7 +27,9 @@ pos:0.1
 buildSpeed:0s
 price:oil=500
 addResources:350
+text_ru: Продать 500 баррелей нефти
 text:Sell 500 barrels of oil
+description_ru: -Продать 500 баррелей нефти за 350$ \n -30% теряется на налогах
 description: -Sell 500 oil barrels in exchange of 350$ \n -A 30% it is lost in taxes
 iconImage:ROOT:\common\money.png
 pos:0.1
@@ -36,7 +40,9 @@ pos:0.1
 buildSpeed:0s
 price:1000
 addResources:oil=800
+text_ru: Купить 800 баррелей нефти
 text:Buy 800 barrels of oil
+description_ru: -Купить 800 баррелей нефти за 1000$ \n -20% теряется на налогах
 description: -Pay 1000$ in exchange of 800 oil barrels \n -A 20% it is lost in taxes
 iconImage:ROOT:\common\fuel.png
 pos:0.1
@@ -46,7 +52,9 @@ pos:0.1
 buildSpeed:0s
 price:oil=800
 addResources:640
+text_ru: Продать 800 баррелей нефти
 text:Sell 800 barrels of oil
+description_ru: -Продать 800 баррелей нефти за 640$  \n -20% теряется на налогах
 description: -Sell 800 oil barrels in exchange of 640$  \n -A 20% it is lost in taxes
 iconImage:ROOT:\common\money.png
 pos:0.1
@@ -57,7 +65,9 @@ pos:0.1
 buildSpeed:0s
 price:2000
 addResources:oil=1800
+text_ru: Купить 1800 баррелей нефти
 text:Buy 1800 barrels of oil
+description_ru: -Купить 1800 баррелей нефти за 2000$ \n -10% теряется на налогах
 description: -Pay 2000$ in exchange of 1800 oil barrels \n -A 10% it is lost in taxes
 iconImage:ROOT:\common\fuel.png
 pos:0.1
@@ -67,7 +77,9 @@ pos:0.1
 buildSpeed:0s
 price:oil=1600
 addResources:1440
+text_ru: Продать 1600 баррелей нефти
 text:Sell 1600 barrels of oil
+description_ru: -Продать 1600 баррелей нефти за 1440$ \n -10% теряется на налогах
 description: -Sell 1600 oil barrels in exchange of 1440$ \n -A 10% it is lost in taxes
 iconImage:ROOT:\common\money.png
 pos:0.1

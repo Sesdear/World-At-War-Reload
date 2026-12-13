@@ -1,0 +1,3 @@
+# Preserve original configuration bytes, including mixed CRLF/LF line endings.
+*.ini -text
+*.template -text

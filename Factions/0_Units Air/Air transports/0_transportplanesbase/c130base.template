@@ -1,8 +1,10 @@
 [core]
 copyFrom: ROOT:generic/utilityaviation.template
 
+	displayText_ru: C-130
 	displayText: C-130
 
+	displayDescription_ru: -Тяжёлый воздушный транспорт и средство поддержки \n -Перевозит технику \n -Медленный \n -Беззащитен
 	displayDescription: -Heavy air transport and support vehicle \n -Can transport vehicles \n -Slow \n -Defenseless
 
 	class: CustomUnitMetadata

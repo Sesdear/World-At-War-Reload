@@ -1,0 +1,172 @@
+[core]
+copyFrom: ROOT:config/missile_defense.template, ROOT:config/unit_limits.template
+class: CustomUnitMetadata
+displayText: Strategic Missile Defense Radar
+displayText_ru: Стратегическая РЛС ПРО
+displayDescription: Missile defense coverage: ${BMD_RADAR_COVERAGE} world units (${BMD_RADAR_COVERAGE / 20} tiles).\nReserves ${BMD_RADAR_POWER} power while complete. Supports only its owner's missile defenses.\nSeveral radars expand coverage; bonuses do not stack.
+displayDescription_ru: Покрытие ПРО: ${BMD_RADAR_COVERAGE} игровых единиц (${BMD_RADAR_COVERAGE / 20} клеток).\nРезервирует ${BMD_RADAR_POWER} мощности после завершения. Поддерживает только ПРО владельца.\nНесколько РЛС расширяют покрытие; бонусы не суммируются.
+price: ${BMD_RADAR_PRICE}
+maxHp: ${BMD_RADAR_HP}
+mass: 9000
+techLevel: 1
+buildSpeed: ${BMD_RADAR_BUILD_TIME}
+radius: 30
+isBuilding: true
+isBio: false
+numBitsOnDeath: 5
+footprint: -1,-1,1,1
+constructionFootprint: -1,-1,1,1
+buildingToFootprintOffsetX: 10
+buildingToFootprintOffsetY: 10
+buildingSelectionOffset: -2
+tags: building,bmdRadar
+fogOfWarSightRange: ${BMD_RADAR_COVERAGE / 20}
+borrowResourcesWhileBuilt: power=${BMD_RADAR_POWER}
+defineUnitMemory: bool radarEnabled
+# Native cooldown limits the action group; the every8Frames check is a constant
+# completed predicate, not a search. No conversion, marker or global loop.
+autoTriggerCheckRate: every8Frames
+autoTriggerCooldownTime: 1s
+builtFrom_1_pos: 3.35
+builtFrom_1_isLocked: if self.resource(type='power') < ${BMD_RADAR_POWER} or numberOfUnitsInTeam(withTag='bmdRadar', incompleteBuildings=true, greaterThan=${BMD_RADAR_LIMIT - 1}) or numberOfUnitsInTeam(withTag='modernFactory', lessThan=1)
+builtFrom_1_isLockedMessage: Needs a Modern Factory, ${BMD_RADAR_POWER} available power and fewer than ${BMD_RADAR_LIMIT} strategic radars.
+builtFrom_1_isLockedMessage_ru: Нужны современный завод, ${BMD_RADAR_POWER} свободной мощности и менее ${BMD_RADAR_LIMIT} стратегических РЛС.
+
+[graphics]
+total_frames: 1
+image_turret: NONE
+image_shadow: NONE
+scaleImagesTo: 60
+imageScale: 1
+imageSmoothing: false
+teamColorsOnTurret: false
+
+[attack]
+canAttack: false
+canAttackFlyingUnits: false
+canAttackLandUnits: false
+canAttackUnderwaterUnits: false
+
+[movement]
+movementType: NONE
+moveSpeed: 0
+maxTurnSpeed: 0
+
+[ai]
+buildPriority: 0.03
+noneInBaseExtraPriority: 0.01
+noneGlobalExtraPriority: 0.01
+maxGlobal: ${AI_BMD_RADAR_MAXGLOBAL}
+maxEachBase: ${AI_BMD_RADAR_MAXEACHBASE}
+
+[hiddenAction_bmdRadarInitialize]
+autoTriggerOnEvent: created
+setUnitMemory: radarEnabled=true
+alsoTriggerAction: bmdRadarRefresh
+
+[hiddenAction_bmdRadarComplete]
+autoTriggerOnEvent: completeAndActive
+alsoTriggerAction: bmdRadarRefresh
+
+# The old network tag cannot leak to the recipient of a capture.
+[hiddenAction_bmdRadarCaptured]
+autoTriggerOnEvent: teamChanged
+temporarilyRemoveTags: bmdRadarOnline
+alsoTriggerAction: bmdRadarRefresh
+
+[hiddenAction_bmdRadarTick]
+autoTrigger: if self.completed
+alsoTriggerAction: bmdRadarRefresh, bmdRadarClearSpotted, bmdRadarMarkSpotted
+
+[hiddenAction_bmdRadarRefresh]
+alsoTriggerAction: bmdRadarGoOffline, bmdRadarGoOnline
+
+[hiddenAction_bmdRadarGoOffline]
+requireConditional: if not self.completed or not memory.radarEnabled or self.resource(type='power') < 0
+temporarilyRemoveTags: bmdRadarOnline
+
+# power already includes this radar's native reservation: compare with zero,
+# never with BMD_RADAR_POWER a second time.
+[hiddenAction_bmdRadarGoOnline]
+requireConditional: if self.completed and memory.radarEnabled and self.resource(type='power') >= 0
+temporarilyAddTags: bmdRadarOnline
+
+# Retain buildings' artillery spotting without resetting the network tag.
+[hiddenAction_bmdRadarClearSpotted]
+temporarilyRemoveTags: spotted
+
+[hiddenAction_bmdRadarMarkSpotted]
+requireConditional: if numberOfUnitsInEnemyTeam(greaterThan=0, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane', greaterThan=0, withinRange=550) or numberOfUnitsInEnemyTeam(withTag='sniper', greaterThan=0, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship', greaterThan=0, withinRange=500)
+temporarilyAddTags: spotted
+
+[decal_spotted]
+layer: onTop
+onlyWhileActive: true
+onlyWhileAlive: true
+imageScale: 1
+alpha: 1
+alwaysStartDirAtZero: true
+xOffsetAbsolute: 20
+yOffsetAbsolute: 10
+isVisible: if self.tags(includes='spotted')
+image: ROOT:common/spotted.png
+
+[action_bmdRadarDisable]
+isVisible: if memory.radarEnabled
+isActive: true
+ai_isDisabled: true
+text: Disable radar
+text_ru: Отключить РЛС
+description: Stops missile defense support. The station still reserves its installed power capacity.
+description_ru: Прекращает поддержку ПРО. Установленная станция продолжает резервировать мощность.
+setUnitMemory: radarEnabled=false
+alsoTriggerAction: bmdRadarRefresh
+
+[action_bmdRadarEnable]
+isVisible: if not memory.radarEnabled
+isActive: true
+ai_isDisabled: true
+text: Enable radar
+text_ru: Включить РЛС
+description: Automatically resumes support when the grid power balance is nonnegative.
+description_ru: Поддержка автоматически возобновляется при неотрицательном балансе мощности.
+setUnitMemory: radarEnabled=true
+alsoTriggerAction: bmdRadarRefresh
+
+[action_bmdRadarInfo]
+displayType: infoOnly
+isActive: false
+text: Coverage: ${BMD_RADAR_COVERAGE / 20} tiles
+text_ru: Покрытие: ${BMD_RADAR_COVERAGE / 20} клеток
+description: Radius: ${BMD_RADAR_COVERAGE}. Reserved power: ${BMD_RADAR_POWER}.\nCurrent grid balance: %{self.resource(type='power')}. Own missile defenses only.
+description_ru: Радиус: ${BMD_RADAR_COVERAGE}. Резерв мощности: ${BMD_RADAR_POWER}.\nТекущий баланс сети: %{self.resource(type='power')}. Только ПРО владельца.
+
+[action_bmdRadarOperational]
+displayType: infoOnly
+isActive: false
+isVisible: if self.completed and memory.radarEnabled and self.resource(type='power') >= 0
+text: Operational / Power available
+text_ru: Работает / Есть электроснабжение
+
+description: This station is complete, enabled and supplied with power. It supports owner missile defenses within ${BMD_RADAR_COVERAGE} world units (${BMD_RADAR_COVERAGE / 20} tiles).\nThe target must also be covered by an active owner radar. ${BMD_RADAR_POWER} power is already reserved; several stations do not stack bonuses.
+description_ru: Станция завершена, включена и обеспечена энергией. Поддерживает ПРО владельца в пределах ${BMD_RADAR_COVERAGE} игровых единиц (${BMD_RADAR_COVERAGE / 20} клеток).\nЦель также должна покрываться активной РЛС владельца. ${BMD_RADAR_POWER} мощности уже зарезервировано; бонусы нескольких станций не суммируются.
+
+[action_bmdRadarPowerFailure]
+displayType: infoOnly
+isActive: false
+isVisible: if self.completed and memory.radarEnabled and self.resource(type='power') < 0
+text: Insufficient power
+text_ru: Недостаточно энергии
+
+description: Grid power balance is negative: %{self.resource(type='power')}. This radar provides no missile defense support.\nIts ${BMD_RADAR_POWER} power reservation is already included in that balance. Support resumes automatically when the grid balance is at least zero.
+description_ru: Баланс мощности сети отрицательный: %{self.resource(type='power')}. Эта РЛС не поддерживает ПРО.\nРезерв ${BMD_RADAR_POWER} мощности уже включён в баланс. Поддержка автоматически возобновится при балансе не ниже нуля.
+
+[action_bmdRadarDisabled]
+displayType: infoOnly
+isActive: false
+isVisible: if not memory.radarEnabled
+text: Radar disabled
+text_ru: РЛС отключена
+
+description: Missile defense support is manually disabled. Use Enable radar to rejoin the owner network.\nThe station continues to reserve ${BMD_RADAR_POWER} power while complete. Owner missile defenses automatically use autonomous mode when no other operational radar covers them.
+description_ru: Поддержка ПРО отключена вручную. Действие «Включить РЛС» возвращает станцию в сеть владельца.\nЗавершённая станция продолжает резервировать ${BMD_RADAR_POWER} мощности. ПРО владельца автоматически переходит в автономный режим без покрытия другой работающей РЛС.

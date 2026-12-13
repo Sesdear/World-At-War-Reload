@@ -47,7 +47,9 @@ addResources:unsetFlag=1
 requireConditional:if not self.hasFlag(id=2)
 
 [action_rtbaction]
+text_ru: Вернуться на базу
 text: Return To Base
+description_ru: -Приказать вернуться на базу. \n -По возможности попытается сесть на ближайшем аэродроме.
 description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
 
 buildSpeed: 0s

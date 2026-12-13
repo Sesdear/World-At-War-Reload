@@ -1,0 +1,2194 @@
+{
+  "schema": 1,
+  "changes": [
+    {
+      "file": "Factions/0_Builds/2b_factory/factory FR/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,VBCI,caesar,amxAuF1,mlrsFR,ADATSEUAA,amx56",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory CH/CH_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,VME102,zbd04,zbl09,plz07,ptz09,HQ_6,9k37buk,phl03,pgz95,pgz09,type88,type96,ztztype99",
+      "after": "setRally,VME102,ptz09"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory RU VDV/RU_vdv_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,brem1_vdv,k4386_RU_vdv,bmd4vdv,t72RU_VDV,t72b3vdv,bm30vdv",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory US Marines/US_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m88_ENG_USMC,lav_25US,lav_atUS,lav_mUS,US_LAV_AD,AAVPUSmarines,m1a1marines,",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory RU/RU_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,brem1,btr80Green,btr80a,btr90,bmp1RU,bmp2RU,bmot,bmp3RU,bmd4,bmpt,khrizantema,2s1RU,2s19RU,bm21RU,bm30,TOS_1_RU,9K720,shilkagr,Tunguska,PantsirRU,9k37buk,t62RU,t72RUsubmod,t64,t80submod,t90main,t90,t14,",
+      "after": "setRally,btr90,bmpt,khrizantema,t14"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory SY/SY_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,btr80kaki,bmp2IRN,2s1RU,bm21SY,zsu57,shilkakaki,TunguskaKaki,9k37buk,t72SY",
+      "after": "setRally,zsu57"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory TK/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m113IS,m163ISAA,avengerGreen,Firtina,mlrsSP,M60TSabra2TK,M60TSabra3TK,leopard2a4,altay",
+      "after": "setRally,m113IS,M60TSabra3TK,altay"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory AUS/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m109UK,mlrsSP,ADATSEUAA,m1a2AUS",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory CN/CN_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,lav_iiiCN,m109UK,mlrsSP,ADATSEUAA,leopard2,leopard2a6m_can",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory PH/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m113PH,AAVPEU,GKN_simba_PH,m113AIFVPH,guarani_green,lav_300ph,atmos2000,scorpionPH,ascodph",
+      "after": "setRally,m113PH,atmos2000,ascodph"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory DPRK/DPRK_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,btr80Green,bmpdprk,2s1RU,bm21RU,zsu57dprk,shilkagr,9k37buk,t62dprk,t72RU",
+      "after": "setRally,zsu57dprk"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory GR/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,puma,Pz2000,mlrsGR,gepard1a2gr,ADATSEUAA,leopard1GR,leopard2a4,leopard2,leopard2a7",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory UK/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,warrior,ajaxUk,ares,AlvisStormerUK,m109UK,gmlrs,ADATSEUAA,challenger2",
+      "after": "setRally,ares"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory US/US_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m88_ENG_US,M1283,bradleyUS,stryker,M1134,AAVPUS,m163USAA,avengerkaki,ADATSUSAA,m1128,m1129,m1287,m109,m109a7,mlrs,himars,m10booker,m1a2,PatriotUS",
+      "after": "setRally,M1134,m10booker"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ARG/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m113IS,AAVPEU,m106ARG,cp30,tam",
+      "after": "setRally,m113IS"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory UKR/UKR_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,btr80Green,guarani_green,bmp2RU,bradleygreen,2s1RU,caesar,2s19RU,bm21RU,bm30,himars_green,shilkagr,gepard1a2green,9k37buk,leopard1,t72UKR,leopard2a4,m1a1green,leopard2,t80ud,t84,t84Oplot",
+      "after": "setRally,t84"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory VN/VN_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,btr80Green,2s1RU,bm21RU,9k37buk,AMX30VN",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory PN/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m88_ENG_PN,bwppl,shilkagr,ADATSEUAA,2s1RU,k9thunder,mlrsSP,k239pl,himars_green,m1a1fep,pt91pn,k2pl,m1a2sepv2green,",
+      "after": "setRally,k2pl"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory JPN/JPN_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,type89JPN,type96jpn,type73,AAVPEU,mlrsSP,ADATSEUAA,type16,type90,type10",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ITA/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,freccia,AAVPEU,Pz2000ITA,mlrsSP,ADATSEUAA,centauroB1_green,centauroII_green,c1ariete",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IND/IND_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,wzt3,btr80kaki,bmp2IND,tata,NamicaIND,K9VajraTIND,bm21IND,bm30IND,shilkakaki,TunguskaKaki,9k37buk,t72IND,t90sIND",
+      "after": "setRally,wzt3,tata,NamicaIND,t72IND"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IRN/IRN_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,bmp2IRN,m163IRNAA,avengerkaki,m109IRN,bm21IRN,zsu57,shilkakaki,TunguskaKaki,9k37buk,Zulfiqar",
+      "after": "setRally,zsu57,Zulfiqar"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory BR/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m88_ENG_BR,m113BR,guarani_BR,ee9_cascavel,centauroII_BR,m109UK,astros_BR,gepard1a2BR,leopard1BR,M60BR,",
+      "after": "setRally,m113BR,M60BR"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ROK/ROK_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,k1arv,k200,AAVPROK,k808,k9thunder,k136,k239,mlrsrok,m113ROK,k2jupiter,M48A3K,k1a2,k2",
+      "after": "setRally,k2jupiter,M48A3K"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,puma,Pz2000,mlrsGR,gepard1a2gr,ADATSEUAA,leopard1GR,leopard2a4,leopard2,leopard2a7",
+      "after": "setRally"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory SP/Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m113toa,ASCOD,AAVPEU,m109UK,mlrsSP,ADATSEUAA,centauroB1_green,leopard2a4,leopard2",
+      "after": "setRally,m113toa"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "buildSpeed",
+      "before": null,
+      "after": "45s"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "convertTo",
+      "before": null,
+      "after": "EUAF_ModernFactory"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "description",
+      "before": null,
+      "after": "Converts this truck into one Modern Factory; consumes the truck. Price: ${MODERN_FACTORY_PRICE} credits and 16 power; construction: 45s.\\nProduces the faction's vehicles introduced after 1960 and missile defenses. Repairs up to six parked vehicles. The factory uses the standard Factory dimensions and exits."
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "description_ru",
+      "before": null,
+      "after": "Превращает этот грузовик в один современный завод; грузовик расходуется. Цена: ${MODERN_FACTORY_PRICE} кредитов и 16 мощности; строительство: 45 сек.\\nПроизводит национальную технику, принятую после 1960 года, и комплексы ПРО. Ремонтирует до шести находящихся на территории машин. Использует размеры и выходы стандартного завода."
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "displayType",
+      "before": null,
+      "after": "upgrade"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "forceUnloadTransportNow",
+      "before": null,
+      "after": "true"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='modernFactory',greaterThan=${MODERN_FACTORY_LIMIT-1},incompleteBuildings=true)"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "isLockedMessage",
+      "before": null,
+      "after": "Modern Factory limit reached"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "isLockedMessage_ru",
+      "before": null,
+      "after": "Достигнут лимит современных заводов"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "price",
+      "before": null,
+      "after": "${MODERN_FACTORY_PRICE}, power=16"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "text",
+      "before": null,
+      "after": "Deploy Modern Factory"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "text_ru",
+      "before": null,
+      "after": "Развернуть современный завод"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "section": "action_modernFactory",
+      "key": "whenBuilding_cannotMove",
+      "before": null,
+      "after": "true"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IS/IS_Factory.ini",
+      "section": "core",
+      "key": "canBuild_1_name",
+      "before": "setRally,m113IS,m163ISAA,avengerGreen,m109IS,atmos2000,mlrsIS,ADATSEUAA,merkavaiii,merkavaiv",
+      "after": "setRally,m113IS,atmos2000,merkavaiii"
+    }
+  ],
+  "file_texts": [
+    {
+      "file": "Factions/0_Builds/2b_factory/factory FR/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: FR_Factory\r\n\r\n\tcanBuild_1_name: setRally,VBCI,caesar,amxAuF1,mlrsFR,ADATSEUAA,amx56\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: FR_Factory\r\n\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory CH/CH_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: CH_Factory\r\n\tcanBuild_1_name: setRally,VME102,zbd04,zbl09,plz07,ptz09,HQ_6,9k37buk,phl03,pgz95,pgz09,type88,type96,ztztype99\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: CH_Factory.png\r\n\timage_back: CH_FactoryBack.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: CH_Factory\r\n\tcanBuild_1_name: setRally,VME102,ptz09\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: CH_Factory.png\r\n\timage_back: CH_FactoryBack.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory RU VDV/RU_vdv_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: RU_vdv_Factory\r\n\tcanBuild_1_name: setRally,brem1_vdv,k4386_RU_vdv,bmd4vdv,t72RU_VDV,t72b3vdv,bm30vdv\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: RU_vdv_Factory\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory US Marines/US_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: MarinesUS_Factory\r\n\r\n\r\n\tcanBuild_1_name: setRally,m88_ENG_USMC,lav_25US,lav_atUS,lav_mUS,US_LAV_AD,AAVPUSmarines,m1a1marines,\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: US_Factory.png\r\n\timage_back: US_Factory_Back.png\r\n\timage_wreak: US_FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: MarinesUS_Factory\r\n\r\n\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: US_Factory.png\r\n\timage_back: US_Factory_Back.png\r\n\timage_wreak: US_FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory RU/RU_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: RU_Factory\r\n\tcanBuild_1_name: setRally,brem1,btr80Green,btr80a,btr90,bmp1RU,bmp2RU,bmot,bmp3RU,bmd4,bmpt,khrizantema,2s1RU,2s19RU,bm21RU,bm30,TOS_1_RU,9K720,shilkagr,Tunguska,PantsirRU,9k37buk,t62RU,t72RUsubmod,t64,t80submod,t90main,t90,t14,\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: RU_Factory\r\n\tcanBuild_1_name: setRally,btr90,bmpt,khrizantema,t14\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory SY/SY_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: SY_Factory\r\n\tcanBuild_1_name: setRally,btr80kaki,bmp2IRN,2s1RU,bm21SY,zsu57,shilkakaki,TunguskaKaki,9k37buk,t72SY\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: SY_Factory\r\n\tcanBuild_1_name: setRally,zsu57\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory TK/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: TK_Factory\r\n\r\n\r\n\tcanBuild_1_name: setRally,m113IS,m163ISAA,avengerGreen,Firtina,mlrsSP,M60TSabra2TK,M60TSabra3TK,leopard2a4,altay\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: TK_Factory\r\n\r\n\r\n\tcanBuild_1_name: setRally,m113IS,M60TSabra3TK,altay\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory AUS/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: AUS_Factory\r\n\tcanBuild_1_name: setRally,m109UK,mlrsSP,ADATSEUAA,m1a2AUS\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: AUS_Factory\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory CN/CN_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: CN_Factory\r\n\tcanBuild_1_name: setRally,lav_iiiCN,m109UK,mlrsSP,ADATSEUAA,leopard2,leopard2a6m_can\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: CN_Factory\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IS/IS_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: IS_Factory\r\n\tcanBuild_1_name: setRally,m113IS,m163ISAA,avengerGreen,m109IS,atmos2000,mlrsIS,ADATSEUAA,merkavaiii,merkavaiv\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: IS_Factory\r\n\tcanBuild_1_name: setRally,m113IS,atmos2000,merkavaiii\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory PH/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: PH_Factory\r\n\r\n\tcanBuild_1_name: setRally,m113PH,AAVPEU,GKN_simba_PH,m113AIFVPH,guarani_green,lav_300ph,atmos2000,scorpionPH,ascodph\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: PH_Factory\r\n\r\n\tcanBuild_1_name: setRally,m113PH,atmos2000,ascodph\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory DPRK/DPRK_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: DPRK_Factory\r\n\tcanBuild_1_name: setRally,btr80Green,bmpdprk,2s1RU,bm21RU,zsu57dprk,shilkagr,9k37buk,t62dprk,t72RU\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: DPRK_Factory\r\n\tcanBuild_1_name: setRally,zsu57dprk\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory GR/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: GR_Factory\r\n\tcanBuild_1_name: setRally,puma,Pz2000,mlrsGR,gepard1a2gr,ADATSEUAA,leopard1GR,leopard2a4,leopard2,leopard2a7\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: GR_Factory\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory UK/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: UK_Factory\r\n\r\n\tcanBuild_1_name: setRally,warrior,ajaxUk,ares,AlvisStormerUK,m109UK,gmlrs,ADATSEUAA,challenger2\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: UK_Factory\r\n\r\n\tcanBuild_1_name: setRally,ares\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory US/US_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: US_Factory\r\n\r\n\r\n\tcanBuild_1_name: setRally,m88_ENG_US,M1283,bradleyUS,stryker,M1134,AAVPUS,m163USAA,avengerkaki,ADATSUSAA,m1128,m1129,m1287,m109,m109a7,mlrs,himars,m10booker,m1a2,PatriotUS\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: US_Factory.png\r\n\timage_back: US_Factory_Back.png\r\n\timage_wreak: US_FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: US_Factory\r\n\r\n\r\n\tcanBuild_1_name: setRally,M1134,m10booker\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: US_Factory.png\r\n\timage_back: US_Factory_Back.png\r\n\timage_wreak: US_FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ARG/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: ARG_Factory\r\n\r\n\tcanBuild_1_name: setRally,m113IS,AAVPEU,m106ARG,cp30,tam\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: ARG_Factory\r\n\r\n\tcanBuild_1_name: setRally,m113IS\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory UKR/UKR_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: UKR_Factory\r\n\tcanBuild_1_name: setRally,btr80Green,guarani_green,bmp2RU,bradleygreen,2s1RU,caesar,2s19RU,bm21RU,bm30,himars_green,shilkagr,gepard1a2green,9k37buk,leopard1,t72UKR,leopard2a4,m1a1green,leopard2,t80ud,t84,t84Oplot\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png\r\n",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: UKR_Factory\r\n\tcanBuild_1_name: setRally,t84\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png\r\n"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory VN/VN_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: VN_Factory\r\n\r\n\tcanBuild_1_name: setRally,btr80Green,2s1RU,bm21RU,9k37buk,AMX30VN\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: VN_Factory\r\n\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: RU_Factory.png\r\n\timage_back: RU_Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory PN/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: PN_Factory\r\n\tcanBuild_1_name: setRally,m88_ENG_PN,bwppl,shilkagr,ADATSEUAA,2s1RU,k9thunder,mlrsSP,k239pl,himars_green,m1a1fep,pt91pn,k2pl,m1a2sepv2green,\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: PN_Factory\r\n\tcanBuild_1_name: setRally,k2pl\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory JPN/JPN_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: JPN_Factory\r\n\r\n\tcanBuild_1_name: setRally,type89JPN,type96jpn,type73,AAVPEU,mlrsSP,ADATSEUAA,type16,type90,type10\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: JPN_Factory\r\n\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ITA/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: ITA_Factory\r\n\tcanBuild_1_name: setRally,freccia,AAVPEU,Pz2000ITA,mlrsSP,ADATSEUAA,centauroB1_green,centauroII_green,c1ariete\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: ITA_Factory\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IND/IND_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: IND_Factory\r\n\tcanBuild_1_name: setRally,wzt3,btr80kaki,bmp2IND,tata,NamicaIND,K9VajraTIND,bm21IND,bm30IND,shilkakaki,TunguskaKaki,9k37buk,t72IND,t90sIND\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: IND_Factory\r\n\tcanBuild_1_name: setRally,wzt3,tata,NamicaIND,t72IND\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IRN/IRN_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: IRN_Factory\r\n\r\n\tcanBuild_1_name: setRally,bmp2IRN,m163IRNAA,avengerkaki,m109IRN,bm21IRN,zsu57,shilkakaki,TunguskaKaki,9k37buk,Zulfiqar\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: IRN_Factory\r\n\r\n\tcanBuild_1_name: setRally,zsu57,Zulfiqar\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory BR/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: BR_Factory\r\n\r\n\tcanBuild_1_name: setRally,m88_ENG_BR,m113BR,guarani_BR,ee9_cascavel,centauroII_BR,m109UK,astros_BR,gepard1a2BR,leopard1BR,M60BR,\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: BR_Factory\r\n\r\n\tcanBuild_1_name: setRally,m113BR,M60BR\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ROK/ROK_Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: ROK_Factory\r\n\tcanBuild_1_name: setRally,k1arv,k200,AAVPROK,k808,k9thunder,k136,k239,mlrsrok,m113ROK,k2jupiter,M48A3K,k1a2,k2\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: ROK_Factory\r\n\tcanBuild_1_name: setRally,k2jupiter,M48A3K\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: EUAF_Factory\r\n\tcanBuild_1_name: setRally,puma,Pz2000,mlrsGR,gepard1a2gr,ADATSEUAA,leopard1GR,leopard2a4,leopard2,leopard2a7\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timageScale: 1\r\n\timage: Command_truck_container_EUAF_back.png\r\n\timage_back: factory_Back.png\r\n\timage_wreak: Command_truck_container_EUAF_back.png\r\n\r\n[action_1]\r\nwhenBuilding_rotateTo:90\r\nwhenBuilding_cannotMove:true\r\nwhenBuilding_playAnimation:deploy\r\ntext_ru: Свернуть казармы\r\ntext:Pack Barracks\r\nconvertTo:barracks_truck_EUAF\r\nbuildSpeed:5s\t\r\nprice:0\r\ndisplayType:upgrade\r\nforceUnloadTransportNow:true\r\n\r\n[animation_deploy]\t\r\n arm1_5s: {x:0,y:0}\t\r\n arm2_5s: {x:0,y:0}\t\r\n arm3_5s: {x:0,y:0}\t\r\n arm4_5s: {x:0,y:0}\t\r\n arm5_5s: {x:0,y:0}\t\r\n arm6_5s: {x:0,y:0}\t\r\n arm7_5s: {x:0,y:0}\t \r\n\t\r\n[arm_1]\r\nx:-30\r\ny:0\r\n\timage_end: Command_truck_GR.png\r\n\tdrawOverBody:true\r\n[arm_2]\r\nx:-9\r\ny:16\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_2.png\r\n[arm_3]\r\nx:9\r\ny:16\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_3.png\t\r\n[arm_4]\r\nx:9\r\ny:6\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_4.png\t\t\r\n[arm_5]\r\nx:-9\r\ny:6\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_5.png\t\r\n[arm_6]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_6.png\t\r\n[arm_7]\r\nx:0\r\ny:20\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_1.png\t\t\r\n\t",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\tname: EUAF_Factory\r\n\tcanBuild_1_name: setRally\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\timageScale: 1\r\n\timage: Command_truck_container_EUAF_back.png\r\n\timage_back: factory_Back.png\r\n\timage_wreak: Command_truck_container_EUAF_back.png\r\n\r\n[action_1]\r\nwhenBuilding_rotateTo:90\r\nwhenBuilding_cannotMove:true\r\nwhenBuilding_playAnimation:deploy\r\ntext_ru: Свернуть казармы\r\ntext:Pack Barracks\r\nconvertTo:barracks_truck_EUAF\r\nbuildSpeed:5s\t\r\nprice:0\r\ndisplayType:upgrade\r\nforceUnloadTransportNow:true\r\n\r\n[animation_deploy]\t\r\n arm1_5s: {x:0,y:0}\t\r\n arm2_5s: {x:0,y:0}\t\r\n arm3_5s: {x:0,y:0}\t\r\n arm4_5s: {x:0,y:0}\t\r\n arm5_5s: {x:0,y:0}\t\r\n arm6_5s: {x:0,y:0}\t\r\n arm7_5s: {x:0,y:0}\t \r\n\t\r\n[arm_1]\r\nx:-30\r\ny:0\r\n\timage_end: Command_truck_GR.png\r\n\tdrawOverBody:true\r\n[arm_2]\r\nx:-9\r\ny:16\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_2.png\r\n[arm_3]\r\nx:9\r\ny:16\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_3.png\t\r\n[arm_4]\r\nx:9\r\ny:6\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_4.png\t\t\r\n[arm_5]\r\nx:-9\r\ny:6\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_5.png\t\r\n[arm_6]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_6.png\t\r\n[arm_7]\r\nx:0\r\ny:20\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_1.png\t\t\r\n\t"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory SP/Factory.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: SP_Factory\r\n\tcanBuild_1_name: setRally,m113toa,ASCOD,AAVPEU,m109UK,mlrsSP,ADATSEUAA,centauroB1_green,leopard2a4,leopard2\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/factory.template\r\n\r\n\tname: SP_Factory\r\n\tcanBuild_1_name: setRally,m113toa\r\n\tcanBuild_1_pos:  1\r\n\r\n\t[graphics]\r\n\r\n\timage: Factory.png\r\n\timage_back: Factory_Back.png\r\n\timage_wreak: FactoryWreck.png"
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini",
+      "before_text": "[core]\r\n\r\n\tname: barracks_truck_EUAF\r\n\tdisplayText_ru: Мобильный завод\r\n\tdisplayText: Factory Truck\r\n\tdisplayDescription: \r\n\r\n\tclass: CustomUnitMetadata\r\n\tprice: 100\r\n\tmaxHp: 100\r\n\tmass: 50\r\n\tarmour: 2\r\n\t#ammoMax:30\r\n\tenergyMax: 30\r\n\tenergyRegen: 0.1\r\n\tenergyNeedsToRechargeToFull: true\r\n\ttechLevel: 1\r\n\texperimental: false\r\n\tbuildSpeed: 8s\r\n\tradius: 17\r\n\tisBio: true\r\n\tisBug: false\r\n\tnumBitsOnDeath: 5\r\n\thideScorchMark: false\r\n\tselfRegenRate:0\r\n\ttags: infantry\r\n\ttransportSlotsNeeded: 1\r\n\tfogOfWarSightRange:10\r\n\r\n[action_1]\r\nwhenBuilding_rotateTo:270\r\nwhenBuilding_cannotMove:true\r\nwhenBuilding_playAnimation:deploy\r\ntext_ru: Свернуть казармы\r\ntext:Pack Barracks\r\nconvertTo:EUAF_Factory\r\nbuildSpeed:5s\t\r\nprice:0\r\ndisplayType:upgrade\r\nforceUnloadTransportNow:true\r\n\r\n[animation_deploy]\t\r\n arm1_5s: {x:0,y:0}\t\r\n arm2_5s: {x:0,y:0}\t\r\n arm3_5s: {x:0,y:0}\t\r\n arm4_5s: {x:0,y:0}\t\r\n arm5_5s: {x:0,y:0}\t\r\n arm6_5s: {x:0,y:0}\t\r\n arm7_5s: {x:0,y:0}\t  \r\n\t\r\n[arm_1]\r\nx:0\r\ny:0\r\n\timage_end: Command_truck_GR.png\r\n\tdrawOverBody:true\r\n[arm_2]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_2.png\r\n[arm_3]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_3.png\t\r\n[arm_4]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_4.png\t\t\r\n[arm_5]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_5.png\t\r\n[arm_6]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_6.png\t\r\n[arm_7]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_1.png\t\t\r\n\t\r\n\t\r\n\r\n\t\r\n[graphics]\r\n\timageScale: 1\r\n\ttotal_frames: 1\r\n\timage:  Command_truck_container_EUAF_back.png\r\n\timage_wreak:  NONE\r\n\timage_turret: ROOT:common/point.png\r\n\tscaleTurretImagesTo: 5\r\n\timage_shadow: auto\r\n\tdustEffect: true\r\n\tlock_body_rotation_with_main_turret: true\r\n[attack]\r\n\tcanAttack: false\r\n\tcanAttackFlyingUnits: false\r\n\tcanAttackLandUnits:   false\r\n\tcanAttackUnderwaterUnits: false\r\n\tcanOnlyAttackUnitsWithoutTags:ship,space\r\n\tisFixedFiring: true\r\n\tturretMultiTargeting: false\r\n\tturretSize: -10\r\n\tturretTurnSpeed: 1\r\n\tmaxAttackRange: 220\r\n\tshootDelay: 0.8s\r\n\r\n[turret_base]\r\n\tx: 0\r\n\ty: 0\r\n\tinvisible:true\r\n\tcanShoot:false\t\r\n\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0.8\r\n\tmoveAccelerationSpeed: 0.05\r\n\tmoveDecelerationSpeed: 0.03\r\n\tjoinsGroupFormations: true\r\n\r\n\tmaxTurnSpeed: 2\r\n\tturnAcceleration: 0.1\r\n\r\n\tmoveSlidingMode :false\r\n\tmoveIgnoringBody:false",
+      "after_text": "[core]\r\n\r\n\tname: barracks_truck_EUAF\r\n\tdisplayText_ru: Мобильный завод\r\n\tdisplayText: Factory Truck\r\n\tdisplayDescription: \r\n\r\n\tclass: CustomUnitMetadata\r\n\tprice: 100\r\n\tmaxHp: 100\r\n\tmass: 50\r\n\tarmour: 2\r\n\t#ammoMax:30\r\n\tenergyMax: 30\r\n\tenergyRegen: 0.1\r\n\tenergyNeedsToRechargeToFull: true\r\n\ttechLevel: 1\r\n\texperimental: false\r\n\tbuildSpeed: 8s\r\n\tradius: 17\r\n\tisBio: true\r\n\tisBug: false\r\n\tnumBitsOnDeath: 5\r\n\thideScorchMark: false\r\n\tselfRegenRate:0\r\n\ttags: infantry\r\n\ttransportSlotsNeeded: 1\r\n\tfogOfWarSightRange:10\r\n\r\n[action_1]\r\nwhenBuilding_rotateTo:270\r\nwhenBuilding_cannotMove:true\r\nwhenBuilding_playAnimation:deploy\r\ntext_ru: Свернуть казармы\r\ntext:Pack Barracks\r\nconvertTo:EUAF_Factory\r\nbuildSpeed:5s\t\r\nprice:0\r\ndisplayType:upgrade\r\nforceUnloadTransportNow:true\r\n\r\n[animation_deploy]\t\r\n arm1_5s: {x:0,y:0}\t\r\n arm2_5s: {x:0,y:0}\t\r\n arm3_5s: {x:0,y:0}\t\r\n arm4_5s: {x:0,y:0}\t\r\n arm5_5s: {x:0,y:0}\t\r\n arm6_5s: {x:0,y:0}\t\r\n arm7_5s: {x:0,y:0}\t  \r\n\t\r\n[arm_1]\r\nx:0\r\ny:0\r\n\timage_end: Command_truck_GR.png\r\n\tdrawOverBody:true\r\n[arm_2]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_2.png\r\n[arm_3]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_3.png\t\r\n[arm_4]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_4.png\t\t\r\n[arm_5]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_5.png\t\r\n[arm_6]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_6.png\t\r\n[arm_7]\r\nx:0\r\ny:0\r\ncopyFrom:1\r\n\timage_end: Command_truck_container_EUAF_Factory_1.png\t\t\r\n\t\r\n\t\r\n\r\n\t\r\n[graphics]\r\n\timageScale: 1\r\n\ttotal_frames: 1\r\n\timage:  Command_truck_container_EUAF_back.png\r\n\timage_wreak:  NONE\r\n\timage_turret: ROOT:common/point.png\r\n\tscaleTurretImagesTo: 5\r\n\timage_shadow: auto\r\n\tdustEffect: true\r\n\tlock_body_rotation_with_main_turret: true\r\n[attack]\r\n\tcanAttack: false\r\n\tcanAttackFlyingUnits: false\r\n\tcanAttackLandUnits:   false\r\n\tcanAttackUnderwaterUnits: false\r\n\tcanOnlyAttackUnitsWithoutTags:ship,space\r\n\tisFixedFiring: true\r\n\tturretMultiTargeting: false\r\n\tturretSize: -10\r\n\tturretTurnSpeed: 1\r\n\tmaxAttackRange: 220\r\n\tshootDelay: 0.8s\r\n\r\n[turret_base]\r\n\tx: 0\r\n\ty: 0\r\n\tinvisible:true\r\n\tcanShoot:false\t\r\n\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0.8\r\n\tmoveAccelerationSpeed: 0.05\r\n\tmoveDecelerationSpeed: 0.03\r\n\tjoinsGroupFormations: true\r\n\r\n\tmaxTurnSpeed: 2\r\n\tturnAcceleration: 0.1\r\n\r\n\tmoveSlidingMode :false\r\n\tmoveIgnoringBody:false\r\n[action_modernFactory]\r\ntext: Deploy Modern Factory\r\ntext_ru: Развернуть современный завод\r\ndescription: Converts this truck into one Modern Factory; consumes the truck. Price: ${MODERN_FACTORY_PRICE} credits and 16 power; construction: 45s.\\nProduces the faction's vehicles introduced after 1960 and missile defenses. Repairs up to six parked vehicles. The factory uses the standard Factory dimensions and exits.\r\ndescription_ru: Превращает этот грузовик в один современный завод; грузовик расходуется. Цена: ${MODERN_FACTORY_PRICE} кредитов и 16 мощности; строительство: 45 сек.\\nПроизводит национальную технику, принятую после 1960 года, и комплексы ПРО. Ремонтирует до шести находящихся на территории машин. Использует размеры и выходы стандартного завода.\r\nconvertTo: EUAF_ModernFactory\r\nprice: ${MODERN_FACTORY_PRICE}, power=16\r\nbuildSpeed: 45s\r\ndisplayType: upgrade\r\nwhenBuilding_cannotMove: true\r\nforceUnloadTransportNow: true\r\nisLocked: if numberOfUnitsInTeam(withTag='modernFactory',greaterThan=${MODERN_FACTORY_LIMIT-1},incompleteBuildings=true)\r\nisLockedMessage: Modern Factory limit reached\r\nisLockedMessage_ru: Достигнут лимит современных заводов\r\n"
+    }
+  ],
+  "new_configs": [
+    "generic/modern_factory.template",
+    "Factions/0_Builds/2c_modern_factory/FR_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/CH_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/RU_vdv_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/MarinesUS_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/RU_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/SY_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/TK_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/AUS_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/CN_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/IS_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/PH_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/DPRK_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/GR_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/UK_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/US_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/ARG_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/UKR_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/VN_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/PN_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/JPN_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/ITA_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/IND_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/IRN_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/BR_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/ROK_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/EUAF_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/SP_ModernFactory.ini"
+  ],
+  "new_assets": [
+    "Factions/0_Builds/2c_modern_factory/modern_factory.png",
+    "Factions/0_Builds/2c_modern_factory/modern_factory_back.png",
+    "Factions/0_Builds/2c_modern_factory/modern_factory_wreck.png"
+  ],
+  "factories": [
+    {
+      "file": "Factions/0_Builds/2b_factory/factory FR/Factory.ini",
+      "id": "FR_Factory",
+      "roster": [
+        "setRally",
+        "VBCI",
+        "caesar",
+        "amxAuF1",
+        "mlrsFR",
+        "ADATSEUAA",
+        "amx56"
+      ],
+      "builders": [
+        "vblENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory CH/CH_Factory.ini",
+      "id": "CH_Factory",
+      "roster": [
+        "setRally",
+        "VME102",
+        "zbd04",
+        "zbl09",
+        "plz07",
+        "ptz09",
+        "HQ_6",
+        "9k37buk",
+        "phl03",
+        "pgz95",
+        "pgz09",
+        "type88",
+        "type96",
+        "ztztype99"
+      ],
+      "builders": [
+        "VME102",
+        "bj2022ENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory RU VDV/RU_vdv_Factory.ini",
+      "id": "RU_vdv_Factory",
+      "roster": [
+        "setRally",
+        "brem1_vdv",
+        "k4386_RU_vdv",
+        "bmd4vdv",
+        "t72RU_VDV",
+        "t72b3vdv",
+        "bm30vdv"
+      ],
+      "builders": [
+        "brem1_vdv"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory US Marines/US_Factory.ini",
+      "id": "MarinesUS_Factory",
+      "roster": [
+        "setRally",
+        "m88_ENG_USMC",
+        "lav_25US",
+        "lav_atUS",
+        "lav_mUS",
+        "US_LAV_AD",
+        "AAVPUSmarines",
+        "m1a1marines",
+        ""
+      ],
+      "builders": [
+        "m88_ENG_USMC"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory RU/RU_Factory.ini",
+      "id": "RU_Factory",
+      "roster": [
+        "setRally",
+        "brem1",
+        "btr80Green",
+        "btr80a",
+        "btr90",
+        "bmp1RU",
+        "bmp2RU",
+        "bmot",
+        "bmp3RU",
+        "bmd4",
+        "bmpt",
+        "khrizantema",
+        "2s1RU",
+        "2s19RU",
+        "bm21RU",
+        "bm30",
+        "TOS_1_RU",
+        "9K720",
+        "shilkagr",
+        "Tunguska",
+        "PantsirRU",
+        "9k37buk",
+        "t62RU",
+        "t72RUsubmod",
+        "t64",
+        "t80submod",
+        "t90main",
+        "t90",
+        "t14",
+        ""
+      ],
+      "builders": [
+        "brem1",
+        "GAZTigrENGRU",
+        "vodnikENGRU"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory SY/SY_Factory.ini",
+      "id": "SY_Factory",
+      "roster": [
+        "setRally",
+        "btr80kaki",
+        "bmp2IRN",
+        "2s1RU",
+        "bm21SY",
+        "zsu57",
+        "shilkakaki",
+        "TunguskaKaki",
+        "9k37buk",
+        "t72SY"
+      ],
+      "builders": [
+        "jeepENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory TK/Factory.ini",
+      "id": "TK_Factory",
+      "roster": [
+        "setRally",
+        "m113IS",
+        "m163ISAA",
+        "avengerGreen",
+        "Firtina",
+        "mlrsSP",
+        "M60TSabra2TK",
+        "M60TSabra3TK",
+        "leopard2a4",
+        "altay"
+      ],
+      "builders": [
+        "vblENGTK"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory AUS/Factory.ini",
+      "id": "AUS_Factory",
+      "roster": [
+        "setRally",
+        "m109UK",
+        "mlrsSP",
+        "ADATSEUAA",
+        "m1a2AUS"
+      ],
+      "builders": [
+        "RoverENGAUS"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory CN/CN_Factory.ini",
+      "id": "CN_Factory",
+      "roster": [
+        "setRally",
+        "lav_iiiCN",
+        "m109UK",
+        "mlrsSP",
+        "ADATSEUAA",
+        "leopard2",
+        "leopard2a6m_can"
+      ],
+      "builders": [
+        "HumveeENGCN"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IS/IS_Factory.ini",
+      "id": "IS_Factory",
+      "roster": [
+        "setRally",
+        "m113IS",
+        "m163ISAA",
+        "avengerGreen",
+        "m109IS",
+        "atmos2000",
+        "mlrsIS",
+        "ADATSEUAA",
+        "merkavaiii",
+        "merkavaiv"
+      ],
+      "builders": [
+        "HumveeENGIS"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory PH/Factory.ini",
+      "id": "PH_Factory",
+      "roster": [
+        "setRally",
+        "m113PH",
+        "AAVPEU",
+        "GKN_simba_PH",
+        "m113AIFVPH",
+        "guarani_green",
+        "lav_300ph",
+        "atmos2000",
+        "scorpionPH",
+        "ascodph"
+      ],
+      "builders": [
+        "KIAENGPH"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory DPRK/DPRK_Factory.ini",
+      "id": "DPRK_Factory",
+      "roster": [
+        "setRally",
+        "btr80Green",
+        "bmpdprk",
+        "2s1RU",
+        "bm21RU",
+        "zsu57dprk",
+        "shilkagr",
+        "9k37buk",
+        "t62dprk",
+        "t72RU"
+      ],
+      "builders": [
+        "uazENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory GR/Factory.ini",
+      "id": "GR_Factory",
+      "roster": [
+        "setRally",
+        "puma",
+        "Pz2000",
+        "mlrsGR",
+        "gepard1a2gr",
+        "ADATSEUAA",
+        "leopard1GR",
+        "leopard2a4",
+        "leopard2",
+        "leopard2a7"
+      ],
+      "builders": [
+        "mowageagleivENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory UK/Factory.ini",
+      "id": "UK_Factory",
+      "roster": [
+        "setRally",
+        "warrior",
+        "ajaxUk",
+        "ares",
+        "AlvisStormerUK",
+        "m109UK",
+        "gmlrs",
+        "ADATSEUAA",
+        "challenger2"
+      ],
+      "builders": [
+        "RoverENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory US/US_Factory.ini",
+      "id": "US_Factory",
+      "roster": [
+        "setRally",
+        "m88_ENG_US",
+        "M1283",
+        "bradleyUS",
+        "stryker",
+        "M1134",
+        "AAVPUS",
+        "m163USAA",
+        "avengerkaki",
+        "ADATSUSAA",
+        "m1128",
+        "m1129",
+        "m1287",
+        "m109",
+        "m109a7",
+        "mlrs",
+        "himars",
+        "m10booker",
+        "m1a2",
+        "PatriotUS"
+      ],
+      "builders": [
+        "m88_ENG_US",
+        "HumveeENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ARG/Factory.ini",
+      "id": "ARG_Factory",
+      "roster": [
+        "setRally",
+        "m113IS",
+        "AAVPEU",
+        "m106ARG",
+        "cp30",
+        "tam"
+      ],
+      "builders": [
+        "HumveeENGARG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory UKR/UKR_Factory.ini",
+      "id": "UKR_Factory",
+      "roster": [
+        "setRally",
+        "btr80Green",
+        "guarani_green",
+        "bmp2RU",
+        "bradleygreen",
+        "2s1RU",
+        "caesar",
+        "2s19RU",
+        "bm21RU",
+        "bm30",
+        "himars_green",
+        "shilkagr",
+        "gepard1a2green",
+        "9k37buk",
+        "leopard1",
+        "t72UKR",
+        "leopard2a4",
+        "m1a1green",
+        "leopard2",
+        "t80ud",
+        "t84",
+        "t84Oplot"
+      ],
+      "builders": [
+        "HumveeENGUKR"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory VN/VN_Factory.ini",
+      "id": "VN_Factory",
+      "roster": [
+        "setRally",
+        "btr80Green",
+        "2s1RU",
+        "bm21RU",
+        "9k37buk",
+        "AMX30VN"
+      ],
+      "builders": [
+        "TiunaENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory PN/Factory.ini",
+      "id": "PN_Factory",
+      "roster": [
+        "setRally",
+        "m88_ENG_PN",
+        "bwppl",
+        "shilkagr",
+        "ADATSEUAA",
+        "2s1RU",
+        "k9thunder",
+        "mlrsSP",
+        "k239pl",
+        "himars_green",
+        "m1a1fep",
+        "pt91pn",
+        "k2pl",
+        "m1a2sepv2green",
+        ""
+      ],
+      "builders": [
+        "m88_ENG_PN",
+        "HumveeENGPN"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory JPN/JPN_Factory.ini",
+      "id": "JPN_Factory",
+      "roster": [
+        "setRally",
+        "type89JPN",
+        "type96jpn",
+        "type73",
+        "AAVPEU",
+        "mlrsSP",
+        "ADATSEUAA",
+        "type16",
+        "type90",
+        "type10"
+      ],
+      "builders": [
+        "komatsuENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ITA/Factory.ini",
+      "id": "ITA_Factory",
+      "roster": [
+        "setRally",
+        "freccia",
+        "AAVPEU",
+        "Pz2000ITA",
+        "mlrsSP",
+        "ADATSEUAA",
+        "centauroB1_green",
+        "centauroII_green",
+        "c1ariete"
+      ],
+      "builders": [
+        "RoverENGITA"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IND/IND_Factory.ini",
+      "id": "IND_Factory",
+      "roster": [
+        "setRally",
+        "wzt3",
+        "btr80kaki",
+        "bmp2IND",
+        "tata",
+        "NamicaIND",
+        "K9VajraTIND",
+        "bm21IND",
+        "bm30IND",
+        "shilkakaki",
+        "TunguskaKaki",
+        "9k37buk",
+        "t72IND",
+        "t90sIND"
+      ],
+      "builders": [
+        "wzt3",
+        "RoverIND"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory IRN/IRN_Factory.ini",
+      "id": "IRN_Factory",
+      "roster": [
+        "setRally",
+        "bmp2IRN",
+        "m163IRNAA",
+        "avengerkaki",
+        "m109IRN",
+        "bm21IRN",
+        "zsu57",
+        "shilkakaki",
+        "TunguskaKaki",
+        "9k37buk",
+        "Zulfiqar"
+      ],
+      "builders": [
+        "SafirENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory BR/Factory.ini",
+      "id": "BR_Factory",
+      "roster": [
+        "setRally",
+        "m88_ENG_BR",
+        "m113BR",
+        "guarani_BR",
+        "ee9_cascavel",
+        "centauroII_BR",
+        "m109UK",
+        "astros_BR",
+        "gepard1a2BR",
+        "leopard1BR",
+        "M60BR",
+        ""
+      ],
+      "builders": [
+        "m88_ENG_BR",
+        "Iveco_LMV_ENG_BR"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory ROK/ROK_Factory.ini",
+      "id": "ROK_Factory",
+      "roster": [
+        "setRally",
+        "k1arv",
+        "k200",
+        "AAVPROK",
+        "k808",
+        "k9thunder",
+        "k136",
+        "k239",
+        "mlrsrok",
+        "m113ROK",
+        "k2jupiter",
+        "M48A3K",
+        "k1a2",
+        "k2"
+      ],
+      "builders": [
+        "k1arv",
+        "k151ENG"
+      ]
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory_EUAF/Factory.ini",
+      "id": "EUAF_Factory",
+      "roster": [
+        "setRally",
+        "puma",
+        "Pz2000",
+        "mlrsGR",
+        "gepard1a2gr",
+        "ADATSEUAA",
+        "leopard1GR",
+        "leopard2a4",
+        "leopard2",
+        "leopard2a7"
+      ],
+      "builders": []
+    },
+    {
+      "file": "Factions/0_Builds/2b_factory/factory SP/Factory.ini",
+      "id": "SP_Factory",
+      "roster": [
+        "setRally",
+        "m113toa",
+        "ASCOD",
+        "AAVPEU",
+        "m109UK",
+        "mlrsSP",
+        "ADATSEUAA",
+        "centauroB1_green",
+        "leopard2a4",
+        "leopard2"
+      ],
+      "builders": [
+        "UROVAMTACENG"
+      ]
+    }
+  ],
+  "classification": [
+    {
+      "name": "BREM-1M",
+      "ids": [
+        "brem1",
+        "brem1_vdv"
+      ],
+      "year": "2013",
+      "source": "https://www.rostec.ru/media/news/uralvagonzavod-otgruzil-zakazchiku-partiyu-brem-1m/",
+      "note": "Поставка серийной модернизации BREM-1M; не год исходной BREM-1."
+    },
+    {
+      "name": "M88A2",
+      "ids": [
+        "m88_ENG_BR",
+        "m88_ENG_PN",
+        "m88_ENG_US",
+        "m88_ENG_USMC"
+      ],
+      "year": "1997",
+      "source": "https://en.wikipedia.org/wiki/M88_recovery_vehicle",
+      "note": "Начало эксплуатации A2, а не M88 образца 1961 года."
+    },
+    {
+      "name": "BTR-80",
+      "ids": [
+        "btr80Green",
+        "btr80kaki"
+      ],
+      "year": "1986",
+      "source": "https://en.wikipedia.org/wiki/BTR-80",
+      "note": "Начало эксплуатации; камуфляжные варианты."
+    },
+    {
+      "name": "BTR-80A",
+      "ids": [
+        "btr80a"
+      ],
+      "year": "1994",
+      "source": "https://en.wikipedia.org/wiki/BTR-80",
+      "note": "Начало эксплуатации варианта A."
+    },
+    {
+      "name": "BMP-1 / BWP-1",
+      "ids": [
+        "bmp1RU",
+        "bmpdprk",
+        "bwppl"
+      ],
+      "year": "1966",
+      "source": "https://en.wikipedia.org/wiki/BMP-1",
+      "note": "Начало эксплуатации; BWP-1 — польское обозначение."
+    },
+    {
+      "name": "BMP-2",
+      "ids": [
+        "bmp2RU",
+        "bmp2IRN",
+        "bmp2IND"
+      ],
+      "year": "1980",
+      "source": "https://en.wikipedia.org/wiki/BMP-2",
+      "note": "Первый серийный вариант."
+    },
+    {
+      "name": "BMP-3",
+      "ids": [
+        "bmp3RU"
+      ],
+      "year": "1987",
+      "source": "https://en.wikipedia.org/wiki/BMP-3",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "BMD-4",
+      "ids": [
+        "bmd4",
+        "bmd4vdv"
+      ],
+      "year": "2004",
+      "source": "https://en.wikipedia.org/wiki/BMD-4",
+      "note": "Начало эксплуатации; VDV — принадлежность в моде."
+    },
+    {
+      "name": "T-72",
+      "ids": [
+        "t72RUsubmod",
+        "t72RU_VDV",
+        "t72RU",
+        "t72SY",
+        "t72UKR"
+      ],
+      "year": "1973",
+      "source": "https://en.wikipedia.org/wiki/T-72",
+      "note": "Базовое обозначение в конфигурациях; национальность сохранена."
+    },
+    {
+      "name": "T-72B3",
+      "ids": [
+        "t72b3vdv"
+      ],
+      "year": "2012",
+      "source": "https://en.wikipedia.org/wiki/T-72_operators_and_variants",
+      "note": "Принятие именно B3 19 октября 2012 года."
+    },
+    {
+      "name": "T-62M",
+      "ids": [
+        "t62RU",
+        "t62dprk"
+      ],
+      "year": "1983",
+      "source": "https://en.wikipedia.org/wiki/T-62",
+      "note": "Модернизация M, а не базовый T-62."
+    },
+    {
+      "name": "T-64B",
+      "ids": [
+        "t64"
+      ],
+      "year": "1976",
+      "source": "https://en.wikipedia.org/wiki/T-64",
+      "note": "Принятие варианта B."
+    },
+    {
+      "name": "T-80U",
+      "ids": [
+        "t80submod"
+      ],
+      "year": "1985",
+      "source": "https://en.wikipedia.org/wiki/T-80",
+      "note": "Начало эксплуатации U."
+    },
+    {
+      "name": "T-80UD",
+      "ids": [
+        "t80ud"
+      ],
+      "year": "1987",
+      "source": "https://en.wikipedia.org/wiki/T-80",
+      "note": "Начало эксплуатации UD."
+    },
+    {
+      "name": "T-90",
+      "ids": [
+        "t90main"
+      ],
+      "year": "1992",
+      "source": "https://en.wikipedia.org/wiki/T-90",
+      "note": "Начало эксплуатации базового варианта."
+    },
+    {
+      "name": "T-90A",
+      "ids": [
+        "t90"
+      ],
+      "year": "2004",
+      "source": "https://en.wikipedia.org/wiki/T-90",
+      "note": "Начало эксплуатации A; не год базового T-90."
+    },
+    {
+      "name": "T-90S",
+      "ids": [
+        "t90sIND"
+      ],
+      "year": "2001",
+      "source": "https://en.wikipedia.org/wiki/T-90",
+      "note": "Первые поставки в Индию."
+    },
+    {
+      "name": "2S1 Gvozdika",
+      "ids": [
+        "2s1RU"
+      ],
+      "year": "1972",
+      "source": "https://en.wikipedia.org/wiki/2S1_Gvozdika",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "2S19 Msta-S",
+      "ids": [
+        "2s19RU"
+      ],
+      "year": "1989",
+      "source": "https://en.wikipedia.org/wiki/2S19_Msta",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "BM-21 Grad",
+      "ids": [
+        "bm21RU",
+        "bm21IND",
+        "bm21IRN",
+        "bm21SY"
+      ],
+      "year": "1963",
+      "source": "https://en.wikipedia.org/wiki/BM-21_Grad",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "BM-30 Smerch",
+      "ids": [
+        "bm30",
+        "bm30IND",
+        "bm30vdv"
+      ],
+      "year": "1989",
+      "source": "https://en.wikipedia.org/wiki/BM-30_Smerch",
+      "note": "Год эксплуатации из Service history источника."
+    },
+    {
+      "name": "TOS-1 Buratino",
+      "ids": [
+        "TOS_1_RU"
+      ],
+      "year": "1988",
+      "source": "https://en.wikipedia.org/wiki/TOS-1",
+      "note": "Начало эксплуатации базового TOS-1."
+    },
+    {
+      "name": "9K720 Iskander",
+      "ids": [
+        "9K720"
+      ],
+      "year": "2006",
+      "source": "https://en.wikipedia.org/wiki/9K720_Iskander",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "ZSU-23-4 Shilka",
+      "ids": [
+        "shilkagr",
+        "shilkakaki"
+      ],
+      "year": "1965",
+      "source": "https://en.wikipedia.org/wiki/ZSU-23-4",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "2K22 Tunguska",
+      "ids": [
+        "Tunguska",
+        "TunguskaKaki"
+      ],
+      "year": "1982",
+      "source": "https://en.wikipedia.org/wiki/2K22_Tunguska",
+      "note": "Принятие 8 сентября 1982 года; в моде подписана 9K22."
+    },
+    {
+      "name": "9K37 Buk",
+      "ids": [
+        "9k37buk"
+      ],
+      "year": "1980",
+      "source": "https://en.wikipedia.org/wiki/9K37_Buk",
+      "note": "Принятие полного комплекса Buk."
+    },
+    {
+      "name": "Pantsir-S1",
+      "ids": [
+        "PantsirRU"
+      ],
+      "year": "2012",
+      "source": "https://en.wikipedia.org/wiki/Pantsir_missile_system",
+      "note": "Начало эксплуатации из Service history источника."
+    },
+    {
+      "name": "BMO-T",
+      "ids": [
+        "bmot"
+      ],
+      "year": "2001",
+      "source": "https://weaponsystems.net/system/84-BMO-T",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Typhoon-VDV K-4386",
+      "ids": [
+        "k4386_RU_vdv"
+      ],
+      "year": "2021",
+      "source": "https://armstrade.org/includes/periodics/news/2021/0804/102063872/detail.shtml",
+      "note": "Принятие на снабжение ВДВ; сообщение 4 августа 2021 года."
+    },
+    {
+      "name": "VBCI",
+      "ids": [
+        "VBCI"
+      ],
+      "year": "2008",
+      "source": "https://en.wikipedia.org/wiki/VBCI",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "CAESAR",
+      "ids": [
+        "caesar"
+      ],
+      "year": "2008",
+      "source": "https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer",
+      "note": "Первые поставки французской армии; точный год иностранного начала эксплуатации не используется."
+    },
+    {
+      "name": "AMX AuF1",
+      "ids": [
+        "amxAuF1"
+      ],
+      "year": "1977",
+      "source": "https://en.wikipedia.org/wiki/AMX-30_AuF1",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Leclerc",
+      "ids": [
+        "amx56"
+      ],
+      "year": "1992",
+      "source": "https://en.wikipedia.org/wiki/Leclerc_tank",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "ADATS",
+      "ids": [
+        "ADATSEUAA",
+        "ADATSUSAA"
+      ],
+      "year": "1989",
+      "source": "https://en.wikipedia.org/wiki/Air_Defense_Anti-Tank_System",
+      "note": "Начало эксплуатации; существующая игровая доступность сохранена."
+    },
+    {
+      "name": "M270 MLRS",
+      "ids": [
+        "mlrsFR",
+        "mlrsSP",
+        "mlrsrok",
+        "mlrsIS"
+      ],
+      "year": "1983",
+      "source": "https://en.wikipedia.org/wiki/M270_Multiple_Launch_Rocket_System",
+      "note": "Начало эксплуатации исходного M270; Menatetz — национальное обозначение, не утверждение о специальной модернизации."
+    },
+    {
+      "name": "M270A2",
+      "ids": [
+        "mlrs"
+      ],
+      "year": "2024",
+      "source": "https://www.army.mil/article/282077/41st_fab_becomes_first_u_s_army_unit_to_receive_new_m270a2_mlrs",
+      "note": "Получение первой строевой частью; не первая поставка промышленностью 2022 года."
+    },
+    {
+      "name": "MARS II",
+      "ids": [
+        "mlrsGR"
+      ],
+      "year": "2011",
+      "source": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2011/krauss-maffei-wegmann-06-april-2011-news-uk",
+      "note": "Первая модернизированная машина передана артиллерийской школе 6 апреля 2011 года; не год исходного M270."
+    },
+    {
+      "name": "M142 HIMARS",
+      "ids": [
+        "himars",
+        "himars_green"
+      ],
+      "year": "2005",
+      "source": "https://en.wikipedia.org/wiki/M142_HIMARS",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "M109A6 Paladin",
+      "ids": [
+        "m109"
+      ],
+      "year": "1994",
+      "source": "https://en.wikipedia.org/wiki/M109_howitzer",
+      "note": "Начало эксплуатации A6."
+    },
+    {
+      "name": "M109 Paladin",
+      "ids": [
+        "m109UK",
+        "m109IRN"
+      ],
+      "year": "1994",
+      "source": "https://en.wikipedia.org/wiki/M109_howitzer",
+      "note": "Paladin соответствует модернизации A6; национальные игровые названия не исправляются."
+    },
+    {
+      "name": "M109A7",
+      "ids": [
+        "m109a7"
+      ],
+      "year": "2015",
+      "source": "https://en.wikipedia.org/wiki/M109_howitzer",
+      "note": "Начало эксплуатации A7."
+    },
+    {
+      "name": "M109 Doher",
+      "ids": [
+        "m109IS"
+      ],
+      "year": "1993",
+      "source": "https://www.army-guide.com/eng/product3305.html",
+      "note": "Введение израильской модернизации Doher."
+    },
+    {
+      "name": "M106",
+      "ids": [
+        "m106ARG"
+      ],
+      "year": "1964",
+      "source": "https://en.wikipedia.org/wiki/M106_mortar_carrier",
+      "note": "Введение носителя миномёта, а не дата M113."
+    },
+    {
+      "name": "M163 Vulcan",
+      "ids": [
+        "m163USAA",
+        "m163IRNAA",
+        "m113ROK"
+      ],
+      "year": "1968",
+      "source": "https://en.wikipedia.org/wiki/M163_VADS",
+      "note": "Начало поставок; m113ROK фактически подписан M163, не M113."
+    },
+    {
+      "name": "Machbet",
+      "ids": [
+        "m163ISAA"
+      ],
+      "year": "1998",
+      "source": "https://en.wikipedia.org/wiki/Machbet",
+      "note": "Начало эксплуатации модернизированного комплекса."
+    },
+    {
+      "name": "AN/TWQ-1 Avenger",
+      "ids": [
+        "avengerGreen",
+        "avengerkaki"
+      ],
+      "year": "1989",
+      "source": "https://en.wikipedia.org/wiki/AN/TWQ-1_Avenger",
+      "note": "Начало эксплуатации; авengerkaki наследует тот же юнит."
+    },
+    {
+      "name": "M1A1 Abrams",
+      "ids": [
+        "m1a1marines",
+        "m1a1green"
+      ],
+      "year": "1986",
+      "source": "https://odin.t2com.army.mil/WEG/Asset/M1A1_Abrams_American_Main_Battle_Tank",
+      "note": "Начало службы в армии США; производство началось в 1985 году."
+    },
+    {
+      "name": "M1A1 FEP Abrams",
+      "ids": [
+        "m1a1fep"
+      ],
+      "year": "2023",
+      "source": "https://en.wikipedia.org/wiki/M1_Abrams",
+      "note": "Подтверждённая поставка данной модификации Польше; не заявление о первой эксплуатации FEP в США."
+    },
+    {
+      "name": "M1A2 Abrams",
+      "ids": [
+        "m1a2",
+        "m1a2AUS"
+      ],
+      "year": "1993",
+      "source": "https://en.wikipedia.org/wiki/M1_Abrams",
+      "note": "Начальная оперативная готовность A2."
+    },
+    {
+      "name": "M1A2 SEPv2",
+      "ids": [
+        "m1a2sepv2green"
+      ],
+      "year": "2009",
+      "source": "https://www.army.mil/article/26954/peo_ground_combat_systems_praises_abrams_work",
+      "note": "Подтверждённый выпуск модернизированных SEPv2; не год базового Abrams."
+    },
+    {
+      "name": "M2 Bradley",
+      "ids": [
+        "bradleyUS",
+        "bradleygreen"
+      ],
+      "year": "1981",
+      "source": "https://en.wikipedia.org/wiki/M2_Bradley",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "M1126 Stryker",
+      "ids": [
+        "stryker"
+      ],
+      "year": "2002",
+      "source": "https://en.wikipedia.org/wiki/Stryker",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "M1128 MGS",
+      "ids": [
+        "m1128"
+      ],
+      "year": "2007",
+      "source": "https://en.wikipedia.org/wiki/M1128_mobile_gun_system",
+      "note": "Начало эксплуатации MGS."
+    },
+    {
+      "name": "M1129",
+      "ids": [
+        "m1129"
+      ],
+      "year": "2005",
+      "source": "https://en.wikipedia.org/wiki/M1129_mortar_carrier",
+      "note": "Первые поставки весной 2005 года."
+    },
+    {
+      "name": "AMPV M1283 / M1287",
+      "ids": [
+        "M1283",
+        "m1287"
+      ],
+      "year": "2023",
+      "source": "https://en.wikipedia.org/wiki/Armored_Multi-Purpose_Vehicle",
+      "note": "Первое оснащение подразделения серийным семейством AMPV."
+    },
+    {
+      "name": "MIM-104 Patriot",
+      "ids": [
+        "PatriotUS"
+      ],
+      "year": "1984",
+      "source": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+      "note": "Начальная оперативная готовность; существующая обычная ПВО сохранена."
+    },
+    {
+      "name": "AAVP-7A1",
+      "ids": [
+        "AAVPEU",
+        "AAVPROK",
+        "AAVPUS",
+        "AAVPUSmarines"
+      ],
+      "year": "1984",
+      "source": "https://www.baesystems.com/en/product/assault-amphibious-vehicle",
+      "note": "Ввод модернизации A1, не исходного LVTP-7."
+    },
+    {
+      "name": "LAV-25 / LAV-AT / LAV-M",
+      "ids": [
+        "lav_25US",
+        "lav_atUS",
+        "lav_mUS"
+      ],
+      "year": "1983",
+      "source": "https://en.wikipedia.org/wiki/LAV-25",
+      "note": "Начало поставок семейства; исходные противотанковый и миномётный варианты, не поздняя модернизация."
+    },
+    {
+      "name": "LAV-AD",
+      "ids": [
+        "US_LAV_AD"
+      ],
+      "year": "1998",
+      "source": "https://publications.gc.ca/collections/Collection/D12-9-5-3E.pdf#page=86",
+      "note": "IOC 1 октября 1998 года; первая производственная поставка в 1997 году."
+    },
+    {
+      "name": "LAV III",
+      "ids": [
+        "lav_iiiCN"
+      ],
+      "year": "1999",
+      "source": "https://en.wikipedia.org/wiki/LAV_III",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Leopard 1",
+      "ids": [
+        "leopard1",
+        "leopard1BR",
+        "leopard1GR"
+      ],
+      "year": "1965",
+      "source": "https://en.wikipedia.org/wiki/Leopard_1",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Leopard 2A4",
+      "ids": [
+        "leopard2a4"
+      ],
+      "year": "1985",
+      "source": "https://en.wikipedia.org/wiki/Leopard_2",
+      "note": "Начало производства именно A4; точный IOC не утверждается."
+    },
+    {
+      "name": "Leopard 2A5",
+      "ids": [
+        "leopard2"
+      ],
+      "year": "1995",
+      "source": "https://en.wikipedia.org/wiki/Leopard_2",
+      "note": "Принятие A5; ID leopard2 сохранён."
+    },
+    {
+      "name": "Leopard 2A6M CAN",
+      "ids": [
+        "leopard2a6m_can"
+      ],
+      "year": "2007",
+      "source": "https://en.wikipedia.org/wiki/Leopard_2",
+      "note": "Первые поставки Канаде в августе 2007 года."
+    },
+    {
+      "name": "Leopard 2A7",
+      "ids": [
+        "leopard2a7"
+      ],
+      "year": "2014",
+      "source": "https://en.wikipedia.org/wiki/Leopard_2",
+      "note": "Первый A7 передан в декабре 2014 года."
+    },
+    {
+      "name": "Gepard 1A2",
+      "ids": [
+        "gepard1a2gr",
+        "gepard1a2green",
+        "gepard1a2BR"
+      ],
+      "year": "1998",
+      "source": "https://www.army-guide.com/eng/product229.html",
+      "note": "Первые завершённые модернизации 1A2."
+    },
+    {
+      "name": "Puma IFV",
+      "ids": [
+        "puma"
+      ],
+      "year": "2015",
+      "source": "https://en.wikipedia.org/wiki/Puma_(German_infantry_fighting_vehicle)",
+      "note": "Принятие 24 июня 2015 года."
+    },
+    {
+      "name": "Panzerhaubitze 2000",
+      "ids": [
+        "Pz2000",
+        "Pz2000ITA"
+      ],
+      "year": "1998",
+      "source": "https://en.wikipedia.org/wiki/Panzerhaubitze_2000",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Warrior",
+      "ids": [
+        "warrior"
+      ],
+      "year": "1987",
+      "source": "https://en.wikipedia.org/wiki/Warrior_tracked_armoured_vehicle",
+      "note": "Начало поставок."
+    },
+    {
+      "name": "Ajax",
+      "ids": [
+        "ajaxUk"
+      ],
+      "year": "2025",
+      "source": "https://en.wikipedia.org/wiki/General_Dynamics_Ajax",
+      "note": "Объявленная IOC в ноябре 2025 года; последующие ограничения эксплуатации не меняют период."
+    },
+    {
+      "name": "Stormer HVM",
+      "ids": [
+        "AlvisStormerUK"
+      ],
+      "year": "1997",
+      "source": "https://www.nao.org.uk/wp-content/uploads/2001/11/0102330.pdf#page=90",
+      "note": "Официальный MOD in-service date самоходной системы, сентябрь 1997 года."
+    },
+    {
+      "name": "GMLRS",
+      "ids": [
+        "gmlrs"
+      ],
+      "year": "2005",
+      "source": "https://en.wikipedia.org/wiki/M270_Multiple_Launch_Rocket_System",
+      "note": "Начало применения GMLRS; мод подписывает пусковую названием боеприпаса. Сам M270 также после 1960 года."
+    },
+    {
+      "name": "Challenger 2",
+      "ids": [
+        "challenger2"
+      ],
+      "year": "1998",
+      "source": "https://en.wikipedia.org/wiki/Challenger_2",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "AMX-30",
+      "ids": [
+        "AMX30VN"
+      ],
+      "year": "1966",
+      "source": "https://en.wikipedia.org/wiki/AMX-30",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "TAM",
+      "ids": [
+        "tam"
+      ],
+      "year": "1983",
+      "source": "https://en.wikipedia.org/wiki/TAM_(tank)",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "CP-30",
+      "ids": [
+        "cp30"
+      ],
+      "year": "2012",
+      "source": "https://es.wikipedia.org/wiki/CP-30",
+      "note": "Начало эксплуатации в аргентинской армии."
+    },
+    {
+      "name": "PT-91 Twardy",
+      "ids": [
+        "pt91pn"
+      ],
+      "year": "1995",
+      "source": "https://en.wikipedia.org/wiki/PT-91_Twardy",
+      "note": "Начало поставок серийных PT-91."
+    },
+    {
+      "name": "K9 Thunder",
+      "ids": [
+        "k9thunder"
+      ],
+      "year": "1999",
+      "source": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "K9 Vajra-T",
+      "ids": [
+        "K9VajraTIND"
+      ],
+      "year": "2018",
+      "source": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "note": "Первые поставки индийского варианта."
+    },
+    {
+      "name": "K239 Chunmoo",
+      "ids": [
+        "k239",
+        "k239pl"
+      ],
+      "year": "2015",
+      "source": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2021/south-korean-chunmoo-k239-mlrs-rockets-missile-launcher-to-enter-in-service-with-uae",
+      "note": "Начало эксплуатации в Республике Корея; национальный игровой вариант не переименован."
+    },
+    {
+      "name": "K1 ARV",
+      "ids": [
+        "k1arv"
+      ],
+      "year": "1993",
+      "source": "https://odin.t2com.army.mil/WEG/Asset/30195cd6cc6a886c78c752e35db3c285",
+      "note": "Первое развёртывание конкретной инженерной машины."
+    },
+    {
+      "name": "K1A2",
+      "ids": [
+        "k1a2"
+      ],
+      "year": "2013",
+      "source": "https://www.kadis.or.kr/module/file-download/217#page=8",
+      "note": "Период K1A2 с 2013 года; подтверждён первый выпуск в декабре 2013 года."
+    },
+    {
+      "name": "K200A1",
+      "ids": [
+        "k200"
+      ],
+      "year": "1994",
+      "source": "https://en.wikipedia.org/wiki/K200_KIFV",
+      "note": "Начало производства модернизации A1."
+    },
+    {
+      "name": "K136",
+      "ids": [
+        "k136"
+      ],
+      "year": "1981",
+      "source": "https://en.wikipedia.org/wiki/K136_Kooryong",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "K808 White Tiger",
+      "ids": [
+        "k808"
+      ],
+      "year": "2018",
+      "source": "https://en.wikipedia.org/wiki/K808_White_Tiger",
+      "note": "Начало серийного производства после испытаний 2017 года."
+    },
+    {
+      "name": "K2",
+      "ids": [
+        "k2"
+      ],
+      "year": "2014",
+      "source": "https://en.wikipedia.org/wiki/K2_Black_Panther",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Type 89 IFV",
+      "ids": [
+        "type89JPN"
+      ],
+      "year": "1989",
+      "source": "https://www.mod.go.jp/gsdf/equipment/ve/index.html",
+      "note": "Год принятия Type 89; не китайская Type 89."
+    },
+    {
+      "name": "Type 96 APC",
+      "ids": [
+        "type96jpn"
+      ],
+      "year": "1996",
+      "source": "https://en.wikipedia.org/wiki/Type_96_armored_personnel_carrier",
+      "note": "Начало эксплуатации японского БТР."
+    },
+    {
+      "name": "Type 73 APC",
+      "ids": [
+        "type73"
+      ],
+      "year": "1973",
+      "source": "https://en.wikipedia.org/wiki/Type_73_armored_personnel_carrier",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Type 16",
+      "ids": [
+        "type16"
+      ],
+      "year": "2016",
+      "source": "https://en.wikipedia.org/wiki/Type_16_maneuver_combat_vehicle",
+      "note": "Начало развёртывания."
+    },
+    {
+      "name": "Type 90",
+      "ids": [
+        "type90"
+      ],
+      "year": "1990",
+      "source": "https://www.mod.go.jp/gsdf/equipment/ve/index.html",
+      "note": "Принятие 6 августа 1990 года."
+    },
+    {
+      "name": "Type 10",
+      "ids": [
+        "type10"
+      ],
+      "year": "2012",
+      "source": "https://en.wikipedia.org/wiki/Type_10",
+      "note": "Начало эксплуатации в январе 2012 года."
+    },
+    {
+      "name": "Freccia",
+      "ids": [
+        "freccia"
+      ],
+      "year": "2008",
+      "source": "https://en.wikipedia.org/wiki/Freccia_IFV",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Centauro B1",
+      "ids": [
+        "centauroB1_green"
+      ],
+      "year": "1991",
+      "source": "https://en.wikipedia.org/wiki/B1_Centauro",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Centauro II",
+      "ids": [
+        "centauroII_green",
+        "centauroII_BR"
+      ],
+      "year": "2021",
+      "source": "https://www.esercito.difesa.it/en/Army-Report/Documents/2021/RE21_ENG_A4_SITO.pdf#page=85",
+      "note": "Первые поставки итальянской армии из официального отчёта за 2021 год; не дата бразильского ввода."
+    },
+    {
+      "name": "C1 Ariete",
+      "ids": [
+        "c1ariete"
+      ],
+      "year": "1995",
+      "source": "https://en.wikipedia.org/wiki/Ariete",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "ASCOD Pizarro",
+      "ids": [
+        "ASCOD"
+      ],
+      "year": "1996",
+      "source": "https://en.wikipedia.org/wiki/ASCOD",
+      "note": "Начало производства серийного Pizarro; точный IOC не утверждается."
+    },
+    {
+      "name": "VBTP-MR Guarani",
+      "ids": [
+        "guarani_BR",
+        "guarani_green"
+      ],
+      "year": "2014",
+      "source": "https://en.wikipedia.org/wiki/VBTP-MR_Guarani",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "EE-9 Cascavel",
+      "ids": [
+        "ee9_cascavel"
+      ],
+      "year": "1974",
+      "source": "https://en.wikipedia.org/wiki/EE-9_Cascavel",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "ASTROS",
+      "ids": [
+        "astros_BR"
+      ],
+      "year": "1983",
+      "source": "https://en.wikipedia.org/wiki/ASTROS_II",
+      "note": "Начало эксплуатации ASTROS II; игровой ID без номера сохранён."
+    },
+    {
+      "name": "GKN Simba",
+      "ids": [
+        "GKN_simba_PH"
+      ],
+      "year": "1993",
+      "source": "https://development.weaponsystems.net/system/1490-Simba",
+      "note": "Начало периода поставок 1993–1997 годов."
+    },
+    {
+      "name": "ACV-15",
+      "ids": [
+        "m113AIFVPH"
+      ],
+      "year": "1992",
+      "source": "https://en.wikipedia.org/wiki/ACV-15",
+      "note": "Начало эксплуатации; не M113 образца 1960 года."
+    },
+    {
+      "name": "LAV-300 FSV",
+      "ids": [
+        "lav_300ph"
+      ],
+      "year": "1995",
+      "source": "https://en.wikipedia.org/wiki/LAV-300",
+      "note": "Поставки филиппинского FSV завершены к 1995 году; не утверждение о первом IOC."
+    },
+    {
+      "name": "FV101 Scorpion",
+      "ids": [
+        "scorpionPH"
+      ],
+      "year": "1973",
+      "source": "https://en.wikipedia.org/wiki/FV101_Scorpion",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "T-155 Firtina",
+      "ids": [
+        "Firtina"
+      ],
+      "year": "2004",
+      "source": "https://en.wikipedia.org/wiki/T-155_F%C4%B1rt%C4%B1na",
+      "note": "Начало производства."
+    },
+    {
+      "name": "M60T Sabra Mk II",
+      "ids": [
+        "M60TSabra2TK"
+      ],
+      "year": "2007",
+      "source": "https://en.wikipedia.org/wiki/Sabra_(tank)",
+      "note": "Начало службы Mk II; не M60 образца 1960 года."
+    },
+    {
+      "name": "ZBD-04",
+      "ids": [
+        "zbd04"
+      ],
+      "year": "1999",
+      "source": "https://en.wikipedia.org/wiki/ZBD-04",
+      "note": "Начало эксплуатации по Service history источника."
+    },
+    {
+      "name": "ZBL-09 / Type 08",
+      "ids": [
+        "zbl09"
+      ],
+      "year": "2008",
+      "source": "https://en.wikipedia.org/wiki/Type_08",
+      "note": "Начало эксплуатации семейства; распространённое обозначение ZBL-09 сохранено."
+    },
+    {
+      "name": "PLZ-07",
+      "ids": [
+        "plz07"
+      ],
+      "year": "2007",
+      "source": "https://www.militaryfactory.com/armor/detail.php?armor_id=1087",
+      "note": "Год введения из справочника; публично продемонстрирован в 2009 году."
+    },
+    {
+      "name": "HQ-6",
+      "ids": [
+        "HQ_6"
+      ],
+      "year": "конец 1980-х",
+      "source": "https://en.wikipedia.org/wiki/HQ-6",
+      "note": "Источник даёт период начала эксплуатации, а не точный год."
+    },
+    {
+      "name": "PHL-03",
+      "ids": [
+        "phl03"
+      ],
+      "year": "2004",
+      "source": "https://en.wikipedia.org/wiki/PHL-03",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "PGZ-95",
+      "ids": [
+        "pgz95"
+      ],
+      "year": "1999",
+      "source": "https://en.wikipedia.org/wiki/PGZ-95",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "PGZ-09",
+      "ids": [
+        "pgz09"
+      ],
+      "year": "2009",
+      "source": "https://en.wikipedia.org/wiki/PGZ-09",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "Type 88",
+      "ids": [
+        "type88"
+      ],
+      "year": "1988",
+      "source": "https://odin.t2com.army.mil/WEG/Asset/744e738f93beac190e50690d44e43dad",
+      "note": "Начало эксплуатации Type 88, а не прототипа Type 80."
+    },
+    {
+      "name": "Type 96 MBT",
+      "ids": [
+        "type96"
+      ],
+      "year": "1997",
+      "source": "https://en.wikipedia.org/wiki/Type_96_tank",
+      "note": "Начало эксплуатации китайского танка."
+    },
+    {
+      "name": "ZTZ-99",
+      "ids": [
+        "ztztype99"
+      ],
+      "year": "2001",
+      "source": "https://en.wikipedia.org/wiki/Type_99_tank",
+      "note": "Начало эксплуатации."
+    },
+    {
+      "name": "T-84 Oplot-M",
+      "ids": [
+        "t84Oplot"
+      ],
+      "year": "2009",
+      "source": "https://en.wikipedia.org/wiki/T-84",
+      "note": "Начало эксплуатации Oplot-M; не ранний T-84."
+    },
+    {
+      "name": "Merkava IV",
+      "ids": [
+        "merkavaiv"
+      ],
+      "year": "2004",
+      "source": "https://www.idf.il/en/mini-sites/training-and-preparation/the-merkava-celebrates-35-years-of-service-in-the-idf/",
+      "note": "Начало эксплуатации по официальной истории IDF. Упоминаемый другими хронологиями 2003 год не влияет на отнесение после 1960 года."
+    }
+  ],
+  "retained_pre_1961": {
+    "m113BR": [
+      "1960",
+      "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier",
+      "M113 без указанной поздней модификации."
+    ],
+    "m113IS": [
+      "1960",
+      "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier",
+      "M113 без указанной поздней модификации."
+    ],
+    "m113PH": [
+      "1960",
+      "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier",
+      "M113 без указанной поздней модификации."
+    ],
+    "m113toa": [
+      "1960",
+      "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier",
+      "TOA M113 без указанной поздней модификации."
+    ],
+    "M60BR": [
+      "1960",
+      "https://en.wikipedia.org/wiki/M60_tank",
+      "M60 без указанной поздней модификации."
+    ],
+    "zsu57": [
+      "1955",
+      "https://en.wikipedia.org/wiki/ZSU-57-2",
+      "Серийный ZSU-57-2."
+    ],
+    "zsu57dprk": [
+      "1955",
+      "https://en.wikipedia.org/wiki/ZSU-57-2",
+      "Камуфляжный вариант ZSU-57-2."
+    ]
+  },
+  "retained_uncertain": {
+    "VME102": "VME-102-40: достоверная идентификация и дата эксплуатации конкретного крана не установлены.",
+    "ptz09": "PTZ-09: неоднозначное обозначение; нельзя без доказательств подменять на ZTL-11 или PTZ-89.",
+    "btr90": "BTR-90: принятие сообщалось в 2008 году, но серийная эксплуатация и точная игровая модификация не подтверждены.",
+    "t14": "T-14: испытательные/предсерийные машины; надёжная дата регулярной эксплуатации не подтверждена.",
+    "bmpt": "BMPT: название не различает экспортный ранний вариант и принятую в России модернизацию.",
+    "khrizantema": "Khrizantema-S: начало эксплуатации у источников расходится; требуется надёжный первичный источник конкретной версии.",
+    "M60TSabra3TK": "Sabra Mk III: предлагаемая модернизация; серийное принятие этой модификации не подтверждено.",
+    "altay": "MITUP ALTAY: MITUP не отождествлён с конкретной принятой серийной версией Altay.",
+    "atmos2000": "ATMOS 2000: подтверждены контракт 2003 года и испытания 2004 года, но начало эксплуатации конкретной игровой версии не установлено.",
+    "merkavaiii": "Merkava IIID: базовая Mk III 1989 года недостаточна для датировки Dor-Dalet; надёжная дата конкретной модификации не установлена.",
+    "ascodph": "ASCOD MBT: название не подтверждает, что это серийный Sabrah, а не демонстратор ASCOD.",
+    "ares": "Ares: поставки опытных и серийных машин не позволяют надёжно определить эксплуатационную версию игрового юнита.",
+    "M1134": "M1134: подтверждена принадлежность семейству Stryker, но год эксплуатации конкретного варианта нуждается в проверке.",
+    "m10booker": "M10 Booker: испытательные машины; программа прекращена до обычного серийного оснащения частей.",
+    "t84": "T-84: игровое название не различает исходный прототип, серийный T-84 и T-84U.",
+    "k2pl": "K2PL: серийный вариант отличается от экспортного K2/K2GF; нельзя датировать по базовому K2.",
+    "wzt3": "WZT-3: отсутствует уточнение исходного WZT-3 или WZT-3M индийских поставок.",
+    "tata": "TATA Kestrel: название не различает прототип и серийную модификацию WhAP.",
+    "NamicaIND": "NamicaIND подписан BMP-2 Sarath, но вооружён ПТУР: неоднозначная конкретная модификация.",
+    "t72IND": "Ajeya Mk1: базовый T-72 не подтверждает год этой индийской модификации.",
+    "Zulfiqar": "Zulfiqar MBT 3: датировка демонстрации не подтверждает эксплуатационное принятие.",
+    "k2jupiter": "KW2 Jupiter: точная серийная модель и начало эксплуатации не установлены.",
+    "M48A3K": "M48A3K: южнокорейская модернизация; не используется дата базового M48 или американского M48A3."
+  }
+}

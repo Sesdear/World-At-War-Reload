@@ -1,8 +1,10 @@
 [core]
 copyFrom: ROOT:generic/0_common_builds.template
 
+	displayText_ru: Стена
 	displayText: Wall
 
+	displayDescription_ru: -Оборонительная стена \n -Препятствует передвижению
 	displayDescription: -Defensive wall \n -Work as an obstacle
 	#dont_load: true	
 	class: CustomUnitMetadata

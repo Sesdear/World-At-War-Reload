@@ -21,11 +21,13 @@ copyFrom: ROOT:generic/0_common_ground.template
 	canBuild_12_name: hqUN	
 	canBuild_12_pos:  11	
 	canBuild_12_isLocked:if self.resource(type='prestige',lessThan=99)	
+	canBuild_12_isLockedMessage_ru: -Международный престиж должен быть равен 100
 	canBuild_12_isLockedMessage: -International prestige must be 100
 	
 	canBuild_13_name: hqMerc	
 	canBuild_13_pos:  11	
 	canBuild_13_isLocked: if self.resource(type='prestige',greaterThan=-99)	
+	canBuild_13_isLockedMessage_ru: -Международный престиж должен быть равен -100
 	canBuild_13_isLockedMessage: -International prestige must be -100
 
 	autoRepair: true
