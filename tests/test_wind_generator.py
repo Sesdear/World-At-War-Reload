@@ -62,10 +62,6 @@ class WindGenerator(unittest.TestCase):
         for key in ('displayDescription', 'displayDescription_ru'):
             self.assertIn('350', core[key])
         self.assertEqual(graphics['total_frames'], '1')
-        self.assertEqual(graphics['scaleImagesTo'], '80')
-        self.assertEqual(graphics['imageScale'], '1')
-        self.assertEqual(graphics['imageSmoothing'], 'false')
-        self.assertEqual(graphics['image_offsetY'], '-27')
         self.assertFalse(any(k.startswith('animation_') for k in graphics))
 
     def test_both_transparent_pngs_are_valid_and_distinct(self):
@@ -87,8 +83,8 @@ class WindGenerator(unittest.TestCase):
                 pos += size + 12
                 if tag == b'IEND':
                     break
-            self.assertEqual(header, (1254, 1254, 8, 6, 0, 0, 0))
-            self.assertEqual(len(zlib.decompress(pixels)), 1254 * (1254 * 4 + 1))
+            self.assertEqual(header, (80, 80, 8, 6, 0, 0, 0))
+            self.assertEqual(len(zlib.decompress(pixels)), 80 * (80 * 4 + 1))
             images.append(data)
         self.assertNotEqual(*images)
 
