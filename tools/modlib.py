@@ -89,6 +89,8 @@ def expand(value, variables):
 def permitted(path, section, key):
     """Narrow exceptions. Exact before/after values are also recorded in changes.json."""
     if path == 'all-units.template':
+        if section == 'global_resource_uranium':
+            return True  # New resource; exact definition is protected by nuclear regressions.
         if (section, key) in {('core', 'copyFrom'), ('core', 'ignoreInUnitCapCalculation'),
                              ('effect_trail', 'life'), ('effect_flak', 'life'), ('effect_flak', 'fadeOut')}:
             return True

@@ -1,0 +1,19 @@
+# Native 1.15p9 macros. Power is capacity; uranium is a stored resource.
+[core]
+@global URANIUM_EXTRACTOR_PRICE: 3000
+@global URANIUM_EXTRACTOR_HP: 800
+@global URANIUM_EXTRACTOR_BUILD_TIME: 30s
+@global URANIUM_EXTRACTOR_POWER_CONSUMPTION: 100
+@global URANIUM_EXTRACTOR_PRODUCTION: 25
+@global NUCLEAR_PLANT_PRICE: 30000
+@global NUCLEAR_PLANT_HP: 6000
+@global NUCLEAR_PLANT_BUILD_TIME: 120s
+@global NUCLEAR_PLANT_POWER_OUTPUT: 12000
+@global NUCLEAR_PLANT_URANIUM_CONSUMPTION: 50
+@global NUCLEAR_PLANT_EXPLOSION_DAMAGE: 4000
+@global NUCLEAR_PLANT_EXPLOSION_RADIUS: 200
+# generation_delay uses simulation ticks (60 per game second), not seconds.
+@global NUCLEAR_TICKS_PER_SECOND: 60
+@global NUCLEAR_FUEL_INTERVAL: 1
+# Cheap deadline polling; resource decisions and spotting run once per second.
+@global NUCLEAR_POLL_COOLDOWN: 0.1s

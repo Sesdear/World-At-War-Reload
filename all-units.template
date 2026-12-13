@@ -3138,6 +3138,19 @@ displayNameHideWhenIconShownInText: true
 displayWhenZero:true
 displayPos: 3
 
+# Nuclear fuel is stored per player; power remains available capacity.
+[global_resource_uranium]
+displayName: Uranium
+displayName_ru: Уран
+displayNameShort: Uranium
+displayNameShort_ru: Уран
+priority: 5
+displayColor: #789459
+iconImage: ROOT:common/uraniumico.png
+displayNameHideWhenIconShownInText: true
+displayWhenZero: true
+displayPos: 3
+
 [global_resource_fuel]
 displayName_ru: Топливо
 displayName: Fuel

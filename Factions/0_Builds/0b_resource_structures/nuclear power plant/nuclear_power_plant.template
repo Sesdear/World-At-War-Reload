@@ -1,0 +1,158 @@
+[core]
+copyFrom: ROOT:config/nuclear_energy.template
+class: CustomUnitMetadata
+displayText: Nuclear Power Plant
+displayText_ru: Атомная электростанция
+displayDescription: Produces ${NUCLEAR_PLANT_POWER_OUTPUT} power; consumes ${NUCLEAR_PLANT_URANIUM_CONSUMPTION} uranium per second.\nAutomatically stops without fuel and restarts when supplied.\nDestruction causes a nuclear explosion: ${NUCLEAR_PLANT_EXPLOSION_DAMAGE} area damage, radius ${NUCLEAR_PLANT_EXPLOSION_RADIUS}.\nCan destroy your base, allied units and trigger a chain reaction in damaged nearby plants.
+displayDescription_ru: Вырабатывает ${NUCLEAR_PLANT_POWER_OUTPUT} ед. мощности; расходует ${NUCLEAR_PLANT_URANIUM_CONSUMPTION} ед. урана в секунду.\nАвтоматически останавливается без топлива и запускается при его поступлении.\nПри уничтожении — ядерный взрыв: ${NUCLEAR_PLANT_EXPLOSION_DAMAGE} урона по площади, радиус ${NUCLEAR_PLANT_EXPLOSION_RADIUS}.\nОпасна для собственной базы и союзников; возможна цепная реакция повреждённых соседних АЭС.
+price: ${NUCLEAR_PLANT_PRICE}
+maxHp: ${NUCLEAR_PLANT_HP}
+mass: 9000
+techLevel: 1
+buildSpeed: ${NUCLEAR_PLANT_BUILD_TIME}
+radius: 48
+isBuilding: true
+isBio: false
+nukeOnDeath: false
+footprint: -2,-2,2,2
+constructionFootprint: -2,-2,2,2
+buildingToFootprintOffsetX: 10
+buildingToFootprintOffsetY: 10
+fogOfWarSightRange: 10
+defineUnitMemory: float fuelSecond, bool fuelAvailable
+autoTriggerCooldownTime: ${NUCLEAR_POLL_COOLDOWN}
+autoTriggerCheckRate: everyFrame
+
+[graphics]
+total_frames: 1
+image: nuclear_power_plant.png
+image_wreak: nuclear_power_plant_wreck.png
+image_turret: NONE
+image_shadow: NONE
+imageScale: 1
+image_offsetY: -12
+teamColorsOnTurret: false
+
+[attack]
+canAttack: false
+canAttackFlyingUnits: false
+canAttackLandUnits: false
+canAttackUnderwaterUnits: false
+
+[movement]
+movementType: NONE
+moveSpeed: 0
+maxTurnSpeed: 0
+
+[ai]
+@copyFrom_skipThisSection: true
+disableUse: true
+
+# Never run a fuel or spotting action on an incomplete structure.
+[hiddenAction_nuclearInitialize]
+autoTriggerOnEvent: created
+setUnitMemory: fuelSecond=-1
+
+# Native action dispatch is sequential: snapshot affordability, then spend,
+# then convert only if the state changes. No two plants can spend the same fuel.
+# Integer game-second boundaries avoid accumulating polling drift.
+[hiddenAction_nuclearFuelTick]
+autoTrigger: if self.completed and int(self.timeAlive() / ${NUCLEAR_FUEL_INTERVAL}) > memory.fuelSecond
+setUnitMemory: fuelSecond=int(self.timeAlive() / ${NUCLEAR_FUEL_INTERVAL}), fuelAvailable=self.resource(type='uranium') >= ${NUCLEAR_PLANT_URANIUM_CONSUMPTION * NUCLEAR_FUEL_INTERVAL}
+alsoTriggerAction: nuclearPayFuel, nuclearStop, nuclearClearSpotted, nuclearMarkSpotted
+
+[hiddenAction_nuclearPayFuel]
+requireConditional: if memory.fuelAvailable
+addResources: uranium=-${NUCLEAR_PLANT_URANIUM_CONSUMPTION * NUCLEAR_FUEL_INTERVAL}
+alsoTriggerAction: nuclearStart
+
+[hiddenAction_nuclearStart]
+requireConditional: if not self.tags(includes='nuclearOnline')
+convertTo: nuclearPowerPlantOnline
+convertTo_keepCurrentTags: false
+
+[hiddenAction_nuclearStop]
+requireConditional: if not memory.fuelAvailable and self.tags(includes='nuclearOnline')
+convertTo: nuclearPowerPlant
+convertTo_keepCurrentTags: false
+
+# The old owner's paid fraction is discarded on capture; the new owner must
+# pay independently. No fuel is created or transferred by a state conversion.
+[hiddenAction_nuclearCaptured]
+autoTriggerOnEvent: teamChanged
+requireConditional: if self.hp > 0
+setUnitMemory: fuelAvailable=false, fuelSecond=int(self.timeAlive() / ${NUCLEAR_FUEL_INTERVAL})
+alsoTriggerAction: nuclearStop
+
+# Preserve common buildings' artillery spotting, but only once per fuel tick.
+[hiddenAction_nuclearClearSpotted]
+resetToDefaultTags: true
+
+[hiddenAction_nuclearMarkSpotted]
+requireConditional: if numberOfUnitsInEnemyTeam(greaterThan=0, withinRange=200) or numberOfUnitsInEnemyTeam(withTag='spyplane', greaterThan=0, withinRange=550) or numberOfUnitsInEnemyTeam(withTag='sniper', greaterThan=0, withinRange=300) or numberOfUnitsInEnemyTeam(withTag='ship', greaterThan=0, withinRange=500)
+temporarilyAddTags: spotted
+
+[decal_spotted]
+layer: onTop
+onlyWhileActive: true
+onlyWhileAlive: true
+imageScale: 1
+alpha: 1
+alwaysStartDirAtZero: true
+xOffsetAbsolute: 20
+yOffsetAbsolute: 10
+isVisible: if self.tags(includes='spotted')
+image: ROOT:common/spotted.png
+
+# Reclaim/cancellation bypass destroyed in 1.15p9. Combat death queues this
+# action after releasing borrowed power. Neutralize ONLY the dead source:
+# otherwise native projectiles exclude other allied players from area damage.
+[hiddenAction_nuclearMeltdown]
+autoTriggerOnEvent: destroyed
+requireConditional: if self.completed
+switchToNeutralTeam: true
+alsoTriggerAction: nuclearMeltdownFire
+
+[hiddenAction_nuclearMeltdownFire]
+fireTurretXAtGround: meltdown
+fireTurretXAtGround_withOffset: 0,0
+
+[turret_meltdown]
+x: 0
+y: 0
+invisible: true
+canShoot: false
+projectile: reactorMeltdown
+
+[projectile_reactorMeltdown]
+directDamage: 0
+life: 1
+instant: true
+targetGround: true
+areaDamage: ${NUCLEAR_PLANT_EXPLOSION_DAMAGE}
+areaRadius: ${NUCLEAR_PLANT_EXPLOSION_RADIUS}
+friendlyFire: true
+areaHitAirAndLandAtSameTime: true
+largeHitEffect: true
+areaExpandTime: 0
+nukeWeapon: true
+deflectionPower: -1
+shouldRevealFog: false
+
+[action_nuclearOnlineInfo]
+displayType: infoOnly
+isActive: false
+isVisible: if self.tags(includes='nuclearOnline')
+text: ONLINE
+text_ru: РАБОТАЕТ
+description: Output: ${NUCLEAR_PLANT_POWER_OUTPUT}\nFuel use: ${NUCLEAR_PLANT_URANIUM_CONSUMPTION} uranium/second. Fuel is paid before each interval.
+description_ru: Мощность: ${NUCLEAR_PLANT_POWER_OUTPUT}\nРасход: ${NUCLEAR_PLANT_URANIUM_CONSUMPTION} ед. урана/сек. Топливо списывается перед каждым интервалом.
+
+[action_nuclearOfflineInfo]
+displayType: infoOnly
+isActive: false
+isVisible: if not self.tags(includes='nuclearOnline')
+text: OFFLINE
+text_ru: ОСТАНОВЛЕНА
+description: Output: 0. Waiting for ${NUCLEAR_PLANT_URANIUM_CONSUMPTION * NUCLEAR_FUEL_INTERVAL} uranium; restarts automatically.\nFuel stock: %{self.resource(type='uranium')}
+description_ru: Мощность: 0. Ожидает ${NUCLEAR_PLANT_URANIUM_CONSUMPTION * NUCLEAR_FUEL_INTERVAL} ед. урана; запуск автоматический.\nЗапас урана: %{self.resource(type='uranium')}

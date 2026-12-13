@@ -160,6 +160,11 @@ class LocalizationRegression(unittest.TestCase):
             'Factions/0_Builds/0b_resource_structures/battery storage/battery_controller.ini',
             'Factions/0_Builds/0b_resource_structures/battery storage/battery_foundation.ini',
             'config/battery.template',
+            'config/nuclear_energy.template',
+            'Factions/0_Builds/0b_resource_structures/uranium extractor/uranium_extractor.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant_online.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.template',
         }
         paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt'
                  and p.relative_to(ROOT).as_posix() not in additions]
@@ -168,6 +173,18 @@ class LocalizationRegression(unittest.TestCase):
             rel = path.relative_to(ROOT).as_posix()
             original, section = [], ''
             content = path.read_bytes()
+            if rel == 'all-units.template':
+                # Remove exactly the reviewed addition, then hash every original byte.
+                block = ('# Nuclear fuel is stored per player; power remains available capacity.\n'
+                         '[global_resource_uranium]\n'
+                         'displayName: Uranium\ndisplayName_ru: Уран\n'
+                         'displayNameShort: Uranium\ndisplayNameShort_ru: Уран\n'
+                         'priority: 5\ndisplayColor: #789459\n'
+                         'iconImage: ROOT:common/uraniumico.png\n'
+                         'displayNameHideWhenIconShownInText: true\n'
+                         'displayWhenZero: true\ndisplayPos: 3\n\n').replace('\n', '\r\n').encode('utf-8')
+                self.assertEqual(content.count(block), 1)
+                content = content.replace(block, b'', 1)
             for line in content.splitlines(keepends=True):
                 text = line.decode('utf-8-sig').strip()
                 if re.fullmatch(r'\[[^\]]+\]', text):
