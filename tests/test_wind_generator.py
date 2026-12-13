@@ -46,11 +46,11 @@ class WindGenerator(unittest.TestCase):
         self.assertTrue(set(builders) <= ids)
         self.assertEqual(len(expected), 34)
 
-    def test_manual_building_without_type_limits(self):
+    def test_manual_building_with_player_limit(self):
         self.assertEqual(self.data['ai']['disableUse'], 'true')
         self.assertEqual(self.data['ai']['@copyFrom_skipThisSection'], 'true')
-        self.assertNotIn('builtFrom_1_isLocked', self.data['core'])
-        self.assertEqual(self.data['core']['copyFrom'], 'ROOT:generic/0_common_builds.template')
+        self.assertIn('builtFrom_1_isLocked', self.data['core'])
+        self.assertEqual(self.data['core']['copyFrom'], 'ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template')
         for key in ('maxGlobal', 'maxEachBase', 'recommendedInEachBaseNum'):
             self.assertNotIn(key, self.data['ai'])
         self.assertFalse(any(k.startswith('AI_WIND_GENERATOR_') for k in globals_for(ROOT)))

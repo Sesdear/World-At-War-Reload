@@ -88,6 +88,11 @@ def expand(value, variables):
 
 def permitted(path, section, key):
     """Narrow exceptions. Exact before/after values are also recorded in changes.json."""
+    if path.startswith('Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/') and section == 'core' and key in {
+            'builtFrom_1_name', 'builtFrom_1_pos', 'builtFrom_1_isLocked',
+            'builtFrom_1_isLockedMessage', 'builtFrom_2_name', 'builtFrom_2_pos',
+            'builtFrom_2_isLocked', 'builtFrom_2_isLockedMessage'}:
+        return True  # Requested player caps; exact roster/locks tested in test_energy_limits.
     if path == 'all-units.template':
         if section == 'global_resource_uranium':
             return True  # New resource; exact definition is protected by nuclear regressions.
@@ -139,6 +144,10 @@ def protected_hash(path, root):
         if permitted(rel, sec, key):
             continue
         value = expand(value, variables)
+        if (rel, sec, key, value) == (
+                'Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/TEP.ini',
+                'core', 'tags', 'power,building,fieldPowerPlant'):
+            value = 'power,building'  # Only the new counting tag; exact value tested separately.
         # Reviewed gameplay bug: only this exact 1013 -> 13 correction is allowed.
         # Keep the original baseline and continue protecting every other sight value.
         if (rel, sec, key, value) == ('Factions/0_Units Land/2b_ordnance/AT_kaki/deployed.ini',

@@ -2,6 +2,10 @@
 # maxGlobal/maxEachBase are AI limits; recommended* are AI targets.
 # Same numeric suffix preserves existing exceptions. See docs/UNIT_LIMITS.md.
 [core]
+# Player construction limits; unfinished buildings count, states share a tag.
+@global FIELD_POWER_PLANT_LIMIT: 25
+@global WIND_GENERATOR_LIMIT: 25
+@global NUCLEAR_POWER_PLANT_LIMIT: 10
 # Omit ignoreInUnitCapCalculation here: engine default equals isBuilding.
 # Host tooling reads this constant. It does NOT set the engine cap through a mod.
 @global MULTIPLAYER_UNIT_CAP: 40000

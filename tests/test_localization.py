@@ -173,6 +173,22 @@ class LocalizationRegression(unittest.TestCase):
             rel = path.relative_to(ROOT).as_posix()
             original, section = [], ''
             content = path.read_bytes()
+            if rel == 'config/unit_limits.template':
+                # Exact requested cap additions; retain the immutable historical digest.
+                block = ('# Player construction limits; unfinished buildings count, states share a tag.\n'
+                         '@global FIELD_POWER_PLANT_LIMIT: 25\n'
+                         '@global WIND_GENERATOR_LIMIT: 25\n'
+                         '@global NUCLEAR_POWER_PLANT_LIMIT: 10\n').encode()
+                self.assertEqual(content.count(block), 1)
+                content = content.replace(block, b'', 1)
+            if rel.startswith('Factions/0_Builds/0b_resource_structures/tacticalelectricpower TEP/'):
+                # New construction-only fields have exact roster/limit regressions.
+                content = re.sub(rb'^builtFrom_[12]_(?:name|pos|isLocked|isLockedMessage(?:_ru)?):[^\r\n]*\r\n',
+                                 b'', content, flags=re.MULTILINE)
+                content = content.replace(
+                    b'# Internal operating state, not a separate construction option.\r\n', b'')
+                content = content.replace(b'tags:power,building,fieldPowerPlant\r\n',
+                                          b'tags:power,building\t\r\n')
             if rel == 'all-units.template':
                 # Remove exactly the reviewed addition, then hash every original byte.
                 block = ('# Nuclear fuel is stored per player; power remains available capacity.\n'
