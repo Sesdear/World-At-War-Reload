@@ -163,7 +163,7 @@ class NuclearEnergy(unittest.TestCase):
             self.assertTrue(name.startswith('@global '))
             self.assertRegex(macros, r'\b' + re.escape(name[8:]) + r'\b')
 
-    def test_manual_builders_no_ai_or_quantity_caps(self):
+    def test_manual_builders_no_ai_and_explicit_plant_cap(self):
         wind = fields(STRUCTURES / 'wind generator/wind_generator.ini')['core']
         builders = wind['builtFrom_1_name']
         self.assertEqual(len(builders.split(',')), 34)
@@ -175,7 +175,7 @@ class NuclearEnergy(unittest.TestCase):
             self.assertEqual(config['ai']['disableUse'], 'true')
             self.assertFalse(AI_COUNTS.intersection(config['ai']))
             self.assertNotIn('unit_limits.template', config['core']['copyFrom'])
-        self.assertNotIn('builtFrom_1_isLocked', self.offline['core'])
+        self.assertIn('builtFrom_1_isLocked', self.offline['core'])
         self.assertNotIn('builtFrom_1_isLocked', self.plant['core'])
 
     def test_fuel_prepaid_once_per_game_second_and_only_state_changes_convert(self):
