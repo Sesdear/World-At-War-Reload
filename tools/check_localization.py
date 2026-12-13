@@ -11,7 +11,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-SKIP = {'references', 'dist', '.git', '.git-local', '.omx', '.codex', '.agents',
+SKIP = {'references', 'photos', 'dist', '.git', '.git-local', '.omx', '.codex', '.agents',
         '__pycache__', 'docs', 'tests', 'tools'}
 FALLBACK_CORE = {'displayText', 'displayDescription'}
 CORE = FALLBACK_CORE | {'energyDisplayName'}

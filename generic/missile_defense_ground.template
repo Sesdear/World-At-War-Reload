@@ -1,0 +1,55 @@
+[core]
+copyFrom: ROOT:generic/missile_defense.template
+class: CustomUnitMetadata
+# The engine normally exempts buildings from the unit cap. Both states count.
+ignoreInUnitCapCalculation: false
+mass: 8000
+radius: 16
+displayRadius: 18
+buildSpeed: 40s
+fogOfWarSightRange: 10
+techLevel: 2
+tags: vehicle, missileDefense
+isBio: false
+softCollisionOnAll: 0
+[graphics]
+total_frames: 1
+image: ROOT:Factions/0_Units Land/missile_defense/RU/bmdS400/body.png
+image_wreak: ROOT:Factions/0_Units Land/missile_defense/RU/bmdS400/wreck.png
+image_turret: NONE
+image_shadow: AUTO
+imageScale: 1
+[attack]
+canAttack: false
+canAttackFlyingUnits: false
+canAttackLandUnits: false
+canAttackUnderwaterUnits: false
+maxAttackRange: ${BMD_STANDALONE_RANGE}
+showRangeUIGuide: true
+
+# Native projectile search uses each interceptor turret's range; this statistic
+# independently drives the selected-unit UI circle. Ships keep their own range.
+# Native convertTo retains the entity, local resources and its timeAlive() origin.
+# Clear transient mode and fire gates, but never reset ammunition or deadlines.
+[hiddenAction_bmdPrepareConversion]
+setUnitMemory: bmdSecond=-1, bmdAssisted=false, bmdRadar=null, bmdTargetRadar=null
+setResourcesWithLogic: bmdSoloGate=0, bmdRadarGate=0
+
+[hiddenAction_bmdSetMode]
+alsoTriggerAction: bmdUpdateRange
+[hiddenAction_bmdUpdateRange]
+setUnitStats: maxAttackRange=select(memory.bmdEnabled,select(memory.bmdAssisted,${BMD_RADAR_RANGE},${BMD_STANDALONE_RANGE}),0)
+[movement]
+movementType: LAND
+moveSpeed: 0.65
+moveAccelerationSpeed: 0.04
+moveDecelerationSpeed: 0.06
+maxTurnSpeed: 1.8
+turnAcceleration: 0.15
+targetHeight: 0
+[ai]
+buildPriority: 0.02
+maxGlobal: ${AI_BMD_MAXGLOBAL}
+maxEachBase: ${AI_BMD_MAXEACHBASE}
+useAsAttacker: false
+useAsTransport: false

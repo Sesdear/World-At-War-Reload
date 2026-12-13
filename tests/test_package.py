@@ -11,4 +11,4 @@ class PackageBoundary(unittest.TestCase):
         paths = members()
         self.assertTrue(any(p.name == 'mod-info.txt' for p in paths))
         self.assertTrue(any(p.name == 'test_mod.py' for p in paths))
-        self.assertFalse(any(set(p.parts) & {'references', '.git', '.git-local', '__pycache__'} for p in paths))
+        self.assertFalse(any(set(p.parts) & {'references', 'photos', '.git', '.git-local', '__pycache__'} for p in paths))

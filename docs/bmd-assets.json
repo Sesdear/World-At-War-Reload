@@ -1,0 +1,848 @@
+[
+  {
+    "family": "RU",
+    "id": "bmdS300V4",
+    "source": "exec-ae3030ce-db91-4eae-a7f5-c074f73b18b5.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/RU/bmdS300V4/body.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS300V4/deployed.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS300V4/wreck.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS300V4/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "RU",
+    "id": "bmdS400",
+    "source": "exec-9d0c6782-a22f-451b-b64a-71eb5a0ae634.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/RU/bmdS400/body.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS400/deployed.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS400/wreck.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS400/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "RU",
+    "id": "bmdS500",
+    "source": "exec-c6513484-9ec4-457a-968d-0aab261a6165.png",
+    "static": false,
+    "generatedSize": [
+      1247,
+      1261
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/RU/bmdS500/body.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS500/deployed.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS500/wreck.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdS500/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "RU",
+    "id": "bmdA135",
+    "source": "exec-ce3194a3-875b-4a39-8cd9-e9d3d2581760.png",
+    "static": true,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/RU/bmdA135/body.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdA135/deployed.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdA135/wreck.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdA135/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      60,
+      60
+    ],
+    "deployedPivot": [
+      30,
+      30
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "RU",
+    "id": "bmdA235",
+    "source": "exec-78564a62-c118-4fbe-b519-8b86b0b64df9.png",
+    "static": true,
+    "generatedSize": [
+      1261,
+      1247
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/RU/bmdA235/body.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdA235/deployed.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdA235/wreck.png",
+      "Factions/0_Units Land/missile_defense/RU/bmdA235/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      60,
+      60
+    ],
+    "deployedPivot": [
+      30,
+      30
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "NATO",
+    "id": "bmdPatriotPAC3",
+    "source": "exec-618e1c81-5ad7-4c07-b3d3-524951bef9f0.png",
+    "static": false,
+    "generatedSize": [
+      1234,
+      1275
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/NATO/bmdPatriotPAC3/body.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdPatriotPAC3/deployed.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdPatriotPAC3/wreck.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdPatriotPAC3/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "NATO",
+    "id": "bmdTHAAD",
+    "source": "exec-166f34a4-c02d-4419-ab75-9b1aae2bdfc3.png",
+    "static": false,
+    "generatedSize": [
+      1263,
+      1246
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/NATO/bmdTHAAD/body.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdTHAAD/deployed.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdTHAAD/wreck.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdTHAAD/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "NATO",
+    "id": "bmdAegisAshore",
+    "source": "exec-89648201-b709-42bc-ba05-5438ed4ef709.png",
+    "static": true,
+    "generatedSize": [
+      1278,
+      1230
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/NATO/bmdAegisAshore/body.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdAegisAshore/deployed.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdAegisAshore/wreck.png",
+      "Factions/0_Units Land/missile_defense/NATO/bmdAegisAshore/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      60,
+      60
+    ],
+    "deployedPivot": [
+      30,
+      30
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "CHN",
+    "id": "bmdHQ9B",
+    "source": "exec-d1b745ee-be4d-4012-b01b-09f5b866b6f3.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ9B/body.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ9B/deployed.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ9B/wreck.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ9B/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "CHN",
+    "id": "bmdHQ19",
+    "source": "exec-af94a9ba-64f0-4d31-8db1-1d296363ecc4.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ19/body.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ19/deployed.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ19/wreck.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ19/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "CHN",
+    "id": "bmdHQ29",
+    "source": "exec-61cc90c5-ac0b-47b3-a2dd-c51ddf498c2e.png",
+    "static": false,
+    "generatedSize": [
+      1086,
+      1448
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ29/body.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ29/deployed.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ29/wreck.png",
+      "Factions/0_Units Land/missile_defense/CHN/bmdHQ29/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "ISR",
+    "id": "bmdDavidsSling",
+    "source": "exec-b4e7f5db-128b-44dc-88bc-010dcc9c35f6.png",
+    "static": false,
+    "generatedSize": [
+      1247,
+      1261
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/ISR/bmdDavidsSling/body.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdDavidsSling/deployed.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdDavidsSling/wreck.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdDavidsSling/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "ISR",
+    "id": "bmdArrow2",
+    "source": "exec-c2017ae0-4b8f-437d-a9cc-e86e36cb55ee.png",
+    "static": false,
+    "generatedSize": [
+      1086,
+      1448
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow2/body.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow2/deployed.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow2/wreck.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow2/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "ISR",
+    "id": "bmdArrow3",
+    "source": "exec-a0b90af7-4fb4-4815-ad55-7d008faf9083.png",
+    "static": false,
+    "generatedSize": [
+      1087,
+      1447
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow3/body.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow3/deployed.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow3/wreck.png",
+      "Factions/0_Units Land/missile_defense/ISR/bmdArrow3/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "IRN",
+    "id": "bmdKhordad15",
+    "source": "exec-6247eea5-1383-4f9a-b506-c8760a32e7e2.png",
+    "static": false,
+    "generatedSize": [
+      1247,
+      1261
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/IRN/bmdKhordad15/body.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdKhordad15/deployed.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdKhordad15/wreck.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdKhordad15/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "IRN",
+    "id": "bmdArman",
+    "source": "exec-c2cf78ae-b063-4a23-9eb5-570226194d5d.png",
+    "static": false,
+    "generatedSize": [
+      1247,
+      1261
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/IRN/bmdArman/body.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdArman/deployed.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdArman/wreck.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdArman/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "IRN",
+    "id": "bmdBavar373",
+    "source": "exec-1c3609b2-7f4c-4ad8-8cb7-c9d265ec2c67.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/IRN/bmdBavar373/body.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdBavar373/deployed.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdBavar373/wreck.png",
+      "Factions/0_Units Land/missile_defense/IRN/bmdBavar373/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "DPRK",
+    "id": "bmdS200",
+    "source": "exec-9741744f-e242-47d8-a014-9fac559adc06.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/DPRK/bmdS200/body.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdS200/deployed.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdS200/wreck.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdS200/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "DPRK",
+    "id": "bmdPyongae5",
+    "source": "exec-84e064b0-96c9-4349-a291-f506c22b7138.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae5/body.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae5/deployed.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae5/wreck.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae5/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "family": "DPRK",
+    "id": "bmdPyongae6",
+    "source": "exec-5ae6033b-d77f-46da-9aca-5e74e3703684.png",
+    "static": false,
+    "generatedSize": [
+      1254,
+      1254
+    ],
+    "files": [
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae6/body.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae6/deployed.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae6/wreck.png",
+      "Factions/0_Units Land/missile_defense/DPRK/bmdPyongae6/deployed_wreck.png"
+    ],
+    "travelCanvas": [
+      48,
+      80
+    ],
+    "travelPivot": [
+      24,
+      40
+    ],
+    "deployedCanvas": [
+      48,
+      80
+    ],
+    "deployedPivot": [
+      24,
+      40
+    ],
+    "frames": 1,
+    "facing": "north/up",
+    "turret": null,
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "kind": "radar",
+    "family": "ru",
+    "sources": [
+      "exec-6e2f2374-0575-4db9-935c-e3ffa56e2eb5.png",
+      "exec-4d162758-38eb-49b9-9da0-ff320b83ef91.png"
+    ],
+    "files": [
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/ru.png",
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/ru_wreck.png"
+    ],
+    "canvas": [
+      60,
+      60
+    ],
+    "pivot": [
+      30,
+      30
+    ],
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "kind": "radar",
+    "family": "nato",
+    "sources": [
+      "exec-40f77104-716f-4011-b2bf-708e9e403407.png",
+      "exec-46ab77da-11e7-47a5-af7c-545a013be145.png"
+    ],
+    "files": [
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/nato.png",
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/nato_wreck.png"
+    ],
+    "canvas": [
+      60,
+      60
+    ],
+    "pivot": [
+      30,
+      30
+    ],
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "kind": "radar",
+    "family": "chn",
+    "sources": [
+      "exec-a67c9f26-020d-4ee8-bdbb-8a70e51aada8.png",
+      "exec-4ad4e546-92c4-4b10-a278-f33c4999dfa8.png"
+    ],
+    "files": [
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/chn.png",
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/chn_wreck.png"
+    ],
+    "canvas": [
+      60,
+      60
+    ],
+    "pivot": [
+      30,
+      30
+    ],
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "kind": "radar",
+    "family": "isr",
+    "sources": [
+      "exec-07834ee3-edd2-444d-aea8-aedc93165e0f.png",
+      "exec-3f18d728-2166-4b8a-9403-299f0eea7214.png"
+    ],
+    "files": [
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/isr.png",
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/isr_wreck.png"
+    ],
+    "canvas": [
+      60,
+      60
+    ],
+    "pivot": [
+      30,
+      30
+    ],
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "kind": "radar",
+    "family": "irn",
+    "sources": [
+      "exec-65d221e6-dc25-4639-92a8-23ccbe96b5e9.png",
+      "exec-87f37c9b-e16c-427a-a0a8-27f24a75710b.png"
+    ],
+    "files": [
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/irn.png",
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/irn_wreck.png"
+    ],
+    "canvas": [
+      60,
+      60
+    ],
+    "pivot": [
+      30,
+      30
+    ],
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  },
+  {
+    "kind": "radar",
+    "family": "dprk",
+    "sources": [
+      "exec-f4f97aca-a358-4620-890e-c7c0e73c44d6.png",
+      "exec-d70605b8-cbc3-4fbb-8e68-d83f461a5eff.png"
+    ],
+    "files": [
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/dprk.png",
+      "Factions/0_Builds/0d_base_defenses/missile_defense_radars/dprk_wreck.png"
+    ],
+    "canvas": [
+      60,
+      60
+    ],
+    "pivot": [
+      30,
+      30
+    ],
+    "teamColor": "Native green accents normalized to RGB(0,255,0); alpha retained. Mechanical extraction thresholds alpha at 10% before trimming to remove faint peripheral noise."
+  }
+]

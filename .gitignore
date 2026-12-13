@@ -17,3 +17,4 @@ __pycache__/
 /docs/localization/*-check.json
 *.log
 *.tmp
+/photos/

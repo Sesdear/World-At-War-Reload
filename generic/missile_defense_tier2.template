@@ -1,0 +1,5 @@
+[core]
+copyFrom: ROOT:generic/missile_defense_tier1.template
+@global BMD_TIER: 2
+price: ${BMD_TIER2_PRICE}
+maxHp: ${BMD_TIER2_HP}

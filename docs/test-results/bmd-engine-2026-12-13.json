@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-13",
+  "branch": "hlnikniky/abm",
+  "engine": "Steam Rusted Warfare 1.15 build 28",
+  "game_jar_sha256": "8a550a37e2d8a5430866090d4e7d5892f9010b47f52a5a09350fc66c620deec9",
+  "harness": "tests/manual/BmdAcceptance.java",
+  "method": "Real unmodified engine; normal custom-unit update, native projectile selection, deterministic RNG and projectile update. Separate stationary targets; engine time advanced between trials; magazine reset to isolate chance. Not a complete match, replay or multiplayer test.",
+  "runs": [
+    {
+      "log": "/tmp/rw-bmd-engine.wIluvr/probe.log",
+      "completed": true,
+      "seed": "49878239",
+      "frequencies": [
+        {
+          "tier": 1,
+          "radar": false,
+          "attempts": 2000,
+          "hits": 598,
+          "observed": 0.299,
+          "wilson95": [
+            0.27933639462131776,
+            0.3194342583857458
+          ],
+          "target": 0.3
+        },
+        {
+          "tier": 2,
+          "radar": false,
+          "attempts": 2000,
+          "hits": 904,
+          "observed": 0.452,
+          "wilson95": [
+            0.43030088679958445,
+            0.4738831497394158
+          ],
+          "target": 0.45
+        },
+        {
+          "tier": 3,
+          "radar": false,
+          "attempts": 2000,
+          "hits": 1210,
+          "observed": 0.605,
+          "wilson95": [
+            0.5833938766633713,
+            0.6262035434075655
+          ],
+          "target": 0.6
+        },
+        {
+          "tier": 1,
+          "radar": true,
+          "attempts": 2000,
+          "hits": 1606,
+          "observed": 0.803,
+          "wilson95": [
+            0.7849950986603911,
+            0.8198431706871696
+          ],
+          "target": 0.8
+        },
+        {
+          "tier": 2,
+          "radar": true,
+          "attempts": 2000,
+          "hits": 1772,
+          "observed": 0.886,
+          "wilson95": [
+            0.8713252784756669,
+            0.8991947610232058
+          ],
+          "target": 0.9
+        },
+        {
+          "tier": 3,
+          "radar": true,
+          "attempts": 2000,
+          "hits": 1890,
+          "observed": 0.945,
+          "wilson95": [
+            0.9341286162883299,
+            0.9541652116313549
+          ],
+          "target": 0.95
+        }
+      ],
+      "checks": [
+        "automatic_mode_0_tier_1=true",
+        "automatic_mode_0_tier_2=true",
+        "automatic_mode_0_tier_3=true",
+        "automatic_mode_1_tier_1=true",
+        "automatic_mode_1_tier_2=true",
+        "automatic_mode_1_tier_3=true",
+        "automatic_range_0_tier_1=true",
+        "automatic_range_0_tier_2=true",
+        "automatic_range_0_tier_3=true",
+        "automatic_range_1_tier_1=true",
+        "automatic_range_1_tier_2=true",
+        "automatic_range_1_tier_3=true",
+        "automatic_support_before_destruction=true",
+        "automatic_support_lost_after_destruction=true",
+        "both_turrets_have_attempt_callback=true",
+        "empty_magazine_no_shot=true",
+        "excluded_bmdCategoryArtillery_distance_100.0=true",
+        "excluded_bmdTarget_distance_100.0=true",
+        "excluded_bmdTarget_distance_250.0=true",
+        "excluded_bmdTarget_distance_350.0=true",
+        "excluded_bmdTarget_distance_650.0=true"
+      ]
+    },
+    {
+      "log": "/tmp/rw-bmd-engine.n2Nb72/probe.log",
+      "completed": true,
+      "seed": "282566844",
+      "frequencies": [
+        {
+          "tier": 1,
+          "radar": false,
+          "attempts": 2000,
+          "hits": 601,
+          "observed": 0.3005,
+          "wilson95": [
+            0.280804873190925,
+            0.3209600286742948
+          ],
+          "target": 0.3
+        },
+        {
+          "tier": 2,
+          "radar": false,
+          "attempts": 2000,
+          "hits": 887,
+          "observed": 0.4435,
+          "wilson95": [
+            0.421856213091795,
+            0.46536041325098654
+          ],
+          "target": 0.45
+        },
+        {
+          "tier": 3,
+          "radar": false,
+          "attempts": 2000,
+          "hits": 1197,
+          "observed": 0.5985,
+          "wilson95": [
+            0.5768472987601712,
+            0.6197750429254221
+          ],
+          "target": 0.6
+        },
+        {
+          "tier": 1,
+          "radar": true,
+          "attempts": 2000,
+          "hits": 1597,
+          "observed": 0.7985,
+          "wilson95": [
+            0.7803557367101479,
+            0.815499786062944
+          ],
+          "target": 0.8
+        },
+        {
+          "tier": 2,
+          "radar": true,
+          "attempts": 2000,
+          "hits": 1808,
+          "observed": 0.904,
+          "wilson95": [
+            0.8903038697549172,
+            0.9161471560418305
+          ],
+          "target": 0.9
+        },
+        {
+          "tier": 3,
+          "radar": true,
+          "attempts": 2000,
+          "hits": 1893,
+          "observed": 0.9465,
+          "wilson95": [
+            0.935754264314357,
+            0.955533812463484
+          ],
+          "target": 0.95
+        }
+      ],
+      "checks": [
+        "actual_mod_weapon_intercepted_9K720=true",
+        "actual_mod_weapon_intercepted_ATACMS=true",
+        "actual_mod_weapon_intercepted_Hyper=true",
+        "actual_mod_weapon_intercepted_harpoonOLD=true",
+        "actual_mod_weapon_intercepted_harpoonpatrol=true",
+        "actual_mod_weapon_intercepted_lrasm=true",
+        "actual_mod_weapon_intercepted_penguin=true",
+        "actual_mod_weapon_intercepted_tomahawk=true",
+        "actual_nuclear_weapon_intercepted_nukeLauncherEast=true",
+        "actual_nuclear_weapon_intercepted_nukeLauncherWest=true",
+        "automatic_mode_0_tier_1=true",
+        "automatic_mode_0_tier_2=true",
+        "automatic_mode_0_tier_3=true",
+        "automatic_mode_1_tier_1=true",
+        "automatic_mode_1_tier_2=true",
+        "automatic_mode_1_tier_3=true",
+        "automatic_range_0_tier_1=true",
+        "automatic_range_0_tier_2=true",
+        "automatic_range_0_tier_3=true",
+        "automatic_range_1_tier_1=true",
+        "automatic_range_1_tier_2=true",
+        "automatic_range_1_tier_3=true",
+        "automatic_reload_capacity=true",
+        "automatic_reload_one_round=true",
+        "automatic_support_before_destruction=true",
+        "automatic_support_lost_after_destruction=true",
+        "both_turrets_have_attempt_callback=true",
+        "empty_magazine_no_shot=true",
+        "enemy_radar_excluded=true",
+        "excluded_projectile=true",
+        "launch_interval_not_per_frame=true",
+        "negative_net_power_no_support=true",
+        "nuclear_interception_no_ground_damage=true",
+        "own_missile_excluded=true",
+        "radar_disabled_no_support=true",
+        "radar_enabled_support=true",
+        "radar_support_restored=true",
+        "reload_not_early=true",
+        "weapon_definition_9K720=true",
+        "weapon_definition_ATACMS=true",
+        "weapon_definition_Hyper=true",
+        "weapon_definition_harpoonOLD=true",
+        "weapon_definition_harpoonpatrol=true",
+        "weapon_definition_lrasm=true",
+        "weapon_definition_penguin=true",
+        "weapon_definition_tomahawk=true",
+        "weapon_has_tags_9K720=true",
+        "weapon_has_tags_ATACMS=true",
+        "weapon_has_tags_Hyper=true",
+        "weapon_has_tags_harpoonOLD=true",
+        "weapon_has_tags_harpoonpatrol=true",
+        "weapon_has_tags_lrasm=true",
+        "weapon_has_tags_penguin=true",
+        "weapon_has_tags_tomahawk=true",
+        "zero_net_power_sufficient_after_reservation=true"
+      ]
+    }
+  ],
+  "final_smoke": {
+    "log": "/tmp/rw-bmd-engine.mB2HjO/probe.log",
+    "checks": [
+      "starts_mobile_inactive=true",
+      "mobile_radius_zero=true",
+      "free_ground=true",
+      "reject_outside_map=true",
+      "mobile_counts_and_is_aged=true",
+      "deploy_is_building=true",
+      "deployed_counts_and_retains_age=true",
+      "deploy_preserves_state=true",
+      "deploy_preserves_reload=true",
+      "autonomous_range_200=true",
+      "reject_occupied_building_tile=true",
+      "dispose_mobile=true",
+      "undeploy_is_mobile=true",
+      "undeploy_preserves_state=true",
+      "undeploy_preserves_reload=true",
+      "deploy_again=true",
+      "radar_range_600=true",
+      "radar_allows_attempt_beyond_200=true",
+      "radar_removal_returns_200=true",
+      "autonomous_excludes_distant_target=true",
+      "reload_restores_one_round=true",
+      "reload_not_repeatable_immediately=true",
+      "dispose_deployed=true"
+    ],
+    "summary": "PROBE SUMMARY nativeShots=100 acceptedRolls=33 destroyed=33"
+  }
+}

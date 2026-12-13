@@ -26,7 +26,11 @@ else:
         print(error)
     baseline = ROOT / 'tests/fixtures/optimization-baseline.json'
     if baseline.exists():
-        old, new = json.loads(baseline.read_text()), snapshot(root)
+        try:
+            old, new = json.loads(baseline.read_text()), snapshot(root)
+        except ValueError as exc:
+            print('Exact modernization review failed:', exc)
+            raise SystemExit(1)
         failures = [p for p, signature in old['configs'].items() if new['configs'].get(p) != signature]
         assets = [p for p, signature in old['assets_and_history'].items() if new['assets_and_history'].get(p) != signature]
         print(f'Protected configuration changes: {len(failures)}; changed/missing assets/history: {len(assets)}')

@@ -1,6 +1,6 @@
 [core]
 # Native unit-cap participation and existing AI limits are configured centrally.
-copyFrom: ROOT:config/unit_limits.template
+copyFrom: ROOT:config/unit_limits.template, ROOT:config/missile_defense.template
 
 #BY GANDALF... FLY YOU FOOLS!!!
 
@@ -168,7 +168,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 7
 	areaRadius: 20
-	tags: smaw
+	tags: smaw,bmdATGM
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -196,7 +196,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 10
 	areaRadius: 20
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	retargetingInFlightSearchDelay:0.1	
@@ -219,7 +219,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 15
 	areaRadius: 20
-	tags: javelin
+	tags: javelin,bmdATGM
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:5	
 	mutator1_areaDamageMultiplier:5	
@@ -279,7 +279,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 30
 	areaRadius: 20
-	tags: missile
+	tags: missile,bmdATGM
 	mutator1_ifUnitWithTags:tank
 	mutator1_directDamageMultiplier:6	
 	mutator1_areaDamageMultiplier:6
@@ -312,7 +312,7 @@ copyFrom: ROOT:config/unit_limits.template
 	targetGroundSpread: 12
 	largeHitEffect: false
 	deflectionPower: -1
-	tags: mortar
+	tags: mortar,bmdArtillery
 	areaDamage: 80
 	areaRadius: 15
 	#directDamage:60
@@ -503,7 +503,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 10
 	areaRadius: 20
-	tags: missile
+	tags: missile,bmdATGM
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -853,7 +853,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 15
 	areaRadius: 40
-	tags: rocketart
+	tags: rocketart,bmdArtillery
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -891,7 +891,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 15
 	areaRadius: 60
-	tags: rocketart
+	tags: rocketart,bmdArtillery
 	mutator1_ifUnitWithTags:building
 	mutator1_directDamageMultiplier:6	
 	mutator1_areaDamageMultiplier:6	
@@ -932,7 +932,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 50
 	areaRadius: 60
-	tags: missileAtacms
+	tags: missileAtacms,bmdBallistic,bmdTarget
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -968,7 +968,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 200
 	areaRadius: 90
-	tags: missileAtacms
+	tags: missileAtacms,bmdBallistic,bmdTarget
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -1037,7 +1037,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 50
 	areaRadius: 30
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -1059,7 +1059,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 60
 	areaRadius: 45
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -1114,7 +1114,7 @@ copyFrom: ROOT:config/unit_limits.template
 	targetGround:true
 	targetGroundSpread: 20
 	largeHitEffect: true
-	tags: arty
+	tags: arty,bmdArtillery
 	areaDamage: 80
 	areaRadius: 40
 	disableLeadTargeting:true
@@ -1165,7 +1165,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 20
 	areaRadius: 20
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -1236,7 +1236,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 70
 	areaRadius: 50
-	tags: cruise
+	tags: cruise,bmdCruise,bmdTarget
 	explodeOnEndOfLife:true	
 	image:ROOT:\common\harpoon.png
 
@@ -1274,7 +1274,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 90
 	areaRadius: 20
-	tags: cruise
+	tags: cruise,bmdAirMissile
 	explodeOnEndOfLife:true	
 	image:ROOT:\common\shrike.png
 
@@ -1302,7 +1302,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 20
 	areaRadius: 20
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -1356,7 +1356,7 @@ copyFrom: ROOT:config/unit_limits.template
 	targetGroundSpread: 0
 	largeHitEffect: false
 	deflectionPower: -1
-	tags: gun
+	tags: gun,bmdArtillery
 	areaDamage: 40
 	areaRadius: 20
 	directDamage:40
@@ -1401,7 +1401,7 @@ copyFrom: ROOT:config/unit_limits.template
 	frame: 4
 	areaDamage: 25
 	areaRadius: 20
-	tags: cruise
+	tags: cruise,bmdCruise,bmdTarget
 	explodeOnEndOfLife:true	
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:5	
@@ -1506,7 +1506,7 @@ drawUnderUnits:true
 	targetGroundSpread: 0
 	largeHitEffect: false
 	deflectionPower: -1
-	tags: gun
+	tags: gun,bmdArtillery
 	areaDamage: 60
 	areaRadius: 20
 	directDamage:50
@@ -1550,7 +1550,7 @@ drawUnderUnits:true
 	areaDamage: 30
 	areaRadius: 20
 	image: ROOT:\common\aim120.png		
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -1572,7 +1572,7 @@ drawUnderUnits:true
 	frame: 4
 	areaDamage:70
 	areaRadius: 40
-	tags: stealthcruise
+	tags: stealthcruise,bmdBallistic,bmdTarget
     image:ROOT:\common\kinzhal.png	
 	explodeOnEndOfLife:true	
 	mutator1_ifUnitWithTags:tank
@@ -1609,7 +1609,7 @@ drawUnderUnits:true
 	frame: 4
 	areaDamage:50
 	areaRadius: 30
-	tags: cruise,tomahawk
+	tags: cruise,tomahawk,bmdStrategic,bmdCruise,bmdTarget
 	explodeOnEndOfLife:true	
 	mutator1_ifUnitWithTags:tank
 	mutator1_directDamageMultiplier:5	
@@ -1927,7 +1927,7 @@ drawUnderUnits:true
 	frame: 4
 	areaDamage: 25
 	areaRadius: 20
-	tags: cruise
+	tags: cruise,bmdCruise,bmdTarget
 	explodeOnEndOfLife:true	
 	image:ROOT:\common\penguin.png
 
@@ -2028,7 +2028,7 @@ drawUnderUnits:true
 	areaDamage: 15
 	areaRadius: 20
 	image: ROOT:\common\Hellfire.png		
-	tags: missile
+	tags: missile,bmdATGM
 	
 	mutator1_ifUnitWithTags:tank
 	mutator1_directDamageMultiplier:6	
@@ -2066,7 +2066,7 @@ drawUnderUnits:true
 	frame: 4
 	areaDamage: 20
 	areaRadius: 40
-	tags: rocket
+	tags: rocket,bmdAirMissile
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -2204,7 +2204,7 @@ drawUnderUnits:true
 	areaDamage: 15
 	areaRadius: 20
 	image: ROOT:\common\aim9sidewinder.png	
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -2231,7 +2231,7 @@ drawUnderUnits:true
 	areaDamage: 15
 	areaRadius: 20
 	image: ROOT:\common\aim9sidewinder.png	
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -2257,7 +2257,7 @@ drawUnderUnits:true
 	areaDamage: 30
 	areaRadius: 25
 	image: ROOT:\common\aim7.png	
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -2282,7 +2282,7 @@ drawUnderUnits:true
 	areaDamage: 30
 	areaRadius: 25
 	image: ROOT:\common\aim7.png	
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air
@@ -2307,7 +2307,7 @@ drawUnderUnits:true
 	frame: 4
 	areaDamage:70
 	areaRadius: 40
-	tags: cruise,tomahawk
+	tags: cruise,tomahawk,bmdCruise,bmdTarget
 	explodeOnEndOfLife:true	
 	mutator1_ifUnitWithTags:tank
 	mutator1_directDamageMultiplier:5	
@@ -2349,7 +2349,7 @@ drawUnderUnits:true
 	frame: 4
 	areaDamage: 15
 	areaRadius: 20
-	tags: missile
+	tags: missile,bmdAirMissile
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -2382,7 +2382,7 @@ drawUnderUnits:true
 	areaDamage: 15
 	areaRadius: 20
 	image: ROOT:\common\maverick.png	
-	tags: missile
+	tags: missile,bmdAirMissile
 	mutator1_ifUnitWithTags:tank
 	mutator1_directDamageMultiplier:6	
 	mutator1_areaDamageMultiplier:6
@@ -2835,7 +2835,7 @@ leadTargetingSpeedCalculation:10
 	frame: 4
 	areaDamage: 7
 	areaRadius: 20
-	tags: rocket
+	tags: rocket,bmdATGM
 	mutator1_ifUnitWithTags:tank,building
 	mutator1_directDamageMultiplier:3	
 	mutator1_areaDamageMultiplier:3	
@@ -2861,7 +2861,7 @@ leadTargetingSpeedCalculation:10
 	frame: 4
 	areaDamage: 30
 	areaRadius: 25
-	tags: missileAA
+	tags: missileAA,bmdAirMissile
 	retargetingInFlight:true
 	retargetingInFlightSearchOnlyTags:flare
 	mutator1_ifUnitWithTags:air

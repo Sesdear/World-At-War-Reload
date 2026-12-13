@@ -20,11 +20,12 @@ def configs(root=ROOT):
                    *root.glob('choser/**/*.ini')])
 
 
-def entries(path):
+def entries(path, content=None):
     """Keep occurrences and duplicate sections: silently collapsing them hides defects."""
     section = ''
     result, malformed = [], []
-    for number, line in enumerate(path.read_text(encoding='utf-8-sig').splitlines(), 1):
+    text = path.read_text(encoding='utf-8-sig') if content is None else content.decode('utf-8-sig')
+    for number, line in enumerate(text.splitlines(), 1):
         line = line.strip()
         if not line or line.startswith(('#', ';')):
             continue
@@ -39,9 +40,9 @@ def entries(path):
     return result, malformed
 
 
-def fields(path):
+def fields(path, content=None):
     result = {}
-    for sec, key, val, _ in entries(path)[0]:
+    for sec, key, val, _ in entries(path, content)[0]:
         result.setdefault(sec, {})[key] = val
     return result
 
@@ -129,6 +130,93 @@ def spotted_equivalence():
     return json.loads((ROOT / 'tests/fixtures/spotted-equivalence.json').read_text())
 
 
+@lru_cache(maxsize=None)
+def modernization_manifest(root=ROOT):
+    """Exact feature changes; the historical optimization baseline stays immutable.
+
+    The manifest registers files individually, never by directory/prefix. Full
+    before/after texts preserve ordering, BOM, whitespace and removed fields.
+    Semantic rows separately prove that these texts contain only reviewed edits.
+    """
+    fixture = root / 'tests/fixtures/modernization-changes.json'
+    if not fixture.is_file():
+        return {'changes': [], 'file_texts': [], 'new_configs': [], 'new_assets': [],
+                'new_localization_configs': [], 'original_sha256': {}}
+    data = json.loads(fixture.read_text(encoding='utf-8'))
+    if data.get('schema') != 1:
+        raise ValueError(f'Unsupported modernization fixture: {fixture}')
+    result = {key: list(data.get(key, [])) for key in
+              ('changes', 'file_texts', 'new_configs', 'new_assets', 'new_localization_configs')}
+    result['original_sha256'] = dict(data.get('original_sha256', {}))
+    for name in ('missile-projectile-tags.json', 'modern-factory-changes.json', 'bmd-existing-changes.json'):
+        source = fixture.parent / name
+        addition = json.loads(source.read_text(encoding='utf-8'))
+        if addition.get('schema') != 1:
+            raise ValueError(f'Unsupported modernization fixture: {source}')
+        result['changes'].extend(addition.get('changes', []))
+        result['file_texts'].extend(addition.get('file_texts', []))
+    for key in ('new_configs', 'new_assets', 'new_localization_configs'):
+        if len(result[key]) != len(set(result[key])):
+            raise ValueError(f'Duplicate modernization {key}')
+    seen = set()
+    for row in result['changes']:
+        identity = (row['file'], row['section'], row['key'])
+        if identity in seen:
+            raise ValueError(f'Duplicate modernization change: {identity}')
+        seen.add(identity)
+    paths = [row['file'] for row in result['file_texts']]
+    if len(paths) != len(set(paths)):
+        raise ValueError('Duplicate modernization file text')
+    if set(paths) != set(result['original_sha256']):
+        raise ValueError('Modernization original hashes must cover exactly the reviewed file texts')
+    actual_changes = {}
+    for row in result['file_texts']:
+        original = row['before_text'].encode('utf-8')
+        if hashlib.sha256(original).hexdigest() != result['original_sha256'][row['file']]:
+            raise ValueError(f"{row['file']}: modernization before_text SHA256 mismatch")
+        versions = []
+        for content in (original, row['after_text'].encode('utf-8')):
+            values = {}
+            for section, key, value, _ in entries(root / row['file'], content)[0]:
+                values.setdefault((section, key), []).append(value)
+            versions.append(values)
+        before, after = versions
+        for section, key in before.keys() | after.keys():
+            old, new = before.get((section, key), []), after.get((section, key), [])
+            if old != new:
+                if len(old) > 1 or len(new) > 1:
+                    raise ValueError(f"{row['file']}: changed duplicate field {section}.{key}")
+                actual_changes[row['file'], section, key] = (
+                    old[0] if old else None, new[0] if new else None)
+    declared = {(row['file'], row['section'], row['key']): (row['before'], row['after'])
+                for row in result['changes']}
+    if declared != actual_changes:
+        differences = sorted(key for key in declared.keys() | actual_changes.keys()
+                             if declared.get(key) != actual_changes.get(key))
+        raise ValueError(f'Modernization texts differ from exact field changes: {differences[:12]}')
+    return result
+
+
+def modernization_original_bytes(path, root=ROOT, content=None):
+    """Reverse only an exact reviewed file, verifying its pre-feature SHA256.
+
+    A changed damage/range value, missing field, reordered line or unrelated
+    addition fails here instead of being hidden by a broad baseline exemption.
+    """
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    manifest = modernization_manifest(root)
+    row = next((row for row in manifest['file_texts'] if row['file'] == rel), None)
+    if row is None:
+        return content
+    if content != row['after_text'].encode('utf-8'):
+        raise ValueError(f'{rel}: differs from exact reviewed modernization after_text')
+    original = row['before_text'].encode('utf-8')
+    if hashlib.sha256(original).hexdigest() != manifest['original_sha256'][rel]:
+        raise ValueError(f'{rel}: modernization before_text does not match the pre-feature SHA256')
+    return original
+
+
 def protected_hash(path, root):
     values = []
     variables = globals_for(root)
@@ -136,7 +224,7 @@ def protected_hash(path, root):
     fallback_path = ROOT / 'tests/fixtures/localization-baseline.json'
     fallbacks = {(r['file'], r['section'], r['key'], r['value'])
                  for r in localization_baseline()['fallbacks']} if fallback_path.exists() else set()
-    for sec, key, value, _ in entries(path)[0]:
+    for sec, key, value, _ in entries(path, modernization_original_bytes(path, root))[0]:
         if key.endswith('_ru') and localizable(sec, key[:-3]):
             continue
         if (rel, sec, key, value) in fallbacks:
@@ -186,6 +274,10 @@ def asset_hashes(root):
 
 
 def snapshot(root=ROOT):
+    # Config/*.template is outside the historical snapshot list but its exact
+    # reviewed bytes (notably construction limits) remain mandatory as well.
+    for row in modernization_manifest(root)['file_texts']:
+        modernization_original_bytes(root / row['file'], root)
     return {'source': '3a5ca5e / baseline-before-optimization',
             'configs': {p.relative_to(root).as_posix(): protected_hash(p, root) for p in configs(root)},
             'assets_and_history': asset_hashes(root),
@@ -276,12 +368,23 @@ def audit(root=ROOT):
         combined = merged(p)
         # all-units.template applies to every unit; include its sections for reference checks.
         available = set(combined) | set(parsed[root / 'all-units.template'])
-        variables = {k[8:]: v for vals in combined.values() for k, v in vals.items() if k.startswith('@global ')}
+        # C0348af loads all-units.template and section inheritance before the
+        # C0442a macro pass. Its globals are available even without a direct include.
+        variables = {k[8:]: v for vals in effective(p).values() for k, v in vals.items()
+                     if k.startswith('@global ')}
+        # Templates may require parameters supplied by their concrete child.
+        # Validate all inherited values of loadable .ini units, rather than
+        # pretending each abstract .template is independently loaded by RW.
+        if p.suffix == '.ini':
+            for sec, vals in effective(p).items():
+                for key, val in vals.items():
+                    if '${' not in val:
+                        continue
+                    for token in re.findall(r'\$\{([A-Z][A-Z_0-9]*)\}', val):
+                        if token not in variables:
+                            errors.append(f'{p.relative_to(root)}: [{sec}] {key}: unresolved variable {token}')
         for sec, key, val, n in entries(p)[0]:
             loc = f'{p.relative_to(root).as_posix()}:{n}'
-            for token in re.findall(r'\$\{([A-Z][A-Z_0-9]*)\}', val):
-                if token not in variables:
-                    errors.append(f'{loc}: unresolved variable {token}')
             if key == '@copyFromSection':
                 for name in val.split(','):
                     if name.strip() not in available:

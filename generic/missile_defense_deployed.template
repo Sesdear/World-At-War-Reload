@@ -1,0 +1,25 @@
+[core]
+isBuilding: true
+showInEditor: false
+footprint: 0,0,0,0
+constructionFootprint: 0,0,0,0
+
+[movement]
+movementType: NONE
+moveSpeed: 0
+moveAccelerationSpeed: 0
+moveDecelerationSpeed: 0
+maxTurnSpeed: 0
+turnAcceleration: 0
+
+[action_bmdUndeploy]
+text: Undeploy
+text_ru: Свернуть
+description: Returns the installation to its transport configuration in ${BMD_UNDEPLOY_TIME} game seconds, free of charge. Interception stops; health, ammunition and reload progress are preserved.
+description_ru: Возвращает установку в транспортное состояние за ${BMD_UNDEPLOY_TIME} игровых секунд без оплаты. Перехват прекращается; здоровье, боекомплект и прогресс перезарядки сохраняются.
+price: 0
+buildSpeed: ${BMD_UNDEPLOY_TIME}s
+allowMultipleInQueue: false
+alsoTriggerAction: bmdPrepareConversion
+setUnitMemory: bmdEnabled=false
+ai_isDisabled: true

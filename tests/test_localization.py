@@ -9,6 +9,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from check_localization import ROOT, check, config_paths, supported, tokens
+from modlib import modernization_manifest, modernization_original_bytes
 
 
 class LocalizationChecker(unittest.TestCase):
@@ -125,6 +126,7 @@ class LocalizationChecker(unittest.TestCase):
 
     def test_recursive_scan_ignores_references_and_fails_for_future_maps(self):
         self.write('references/test.ini', '[action_test]\ntext: ignored\n')
+        self.write('photos/camera-settings.ini', '[action_test]\ntext: source photo metadata\n')
         self.write('nested/more/template.template', '[action_test]\ntext: Translate me\n')
         self.write('maps/test.tmx', '<map/>')
         report = check(self.root)
@@ -165,14 +167,14 @@ class LocalizationRegression(unittest.TestCase):
             'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.ini',
             'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant_online.ini',
             'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.template',
-        }
+        } | set(modernization_manifest()['new_localization_configs'])
         paths = [p for p in config_paths(ROOT) if p.name != 'mod-info.txt'
                  and p.relative_to(ROOT).as_posix() not in additions]
         self.assertEqual(len(paths), baseline['configuration_files'])
         for path in paths:
             rel = path.relative_to(ROOT).as_posix()
             original, section = [], ''
-            content = path.read_bytes()
+            content = modernization_original_bytes(path)
             if rel == 'config/unit_limits.template':
                 # Exact requested cap additions; retain the immutable historical digest.
                 block = ('# Player construction limits; unfinished buildings count, states share a tag.\n'
