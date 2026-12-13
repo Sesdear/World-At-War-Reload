@@ -340,8 +340,22 @@ class NuclearEnergy(unittest.TestCase):
                         tokens = lambda text: sorted(re.findall(r'\$\{[^}]+\}|%\{[^}]+\}|\\n', text))
                         self.assertEqual(tokens(values[key]), tokens(translated))
 
+    def test_extractor_visual_canvas_is_one_and_half_tiles_and_centered(self):
+        graphics = self.extractor['graphics']
+        width, height = struct.unpack('>II', (EXTRACTOR.parent / graphics['image']).read_bytes()[16:24])
+        world_width = float(graphics['scaleImagesTo']) * float(graphics['imageScale'])
+        self.assertEqual(world_width, 1.5 * 20)
+        self.assertEqual(world_width * height / width, 1.5 * 20)
+        self.assertEqual((graphics['image_offsetX'], graphics['image_offsetY']), ('0', '0'))
+        self.assertEqual(graphics['imageSmoothing'], 'false')
+        # Rendering size must not change placement or occupancy of the resource pool.
+        core = self.extractor['core']
+        self.assertEqual(core['footprint'], '0,0,0,0')
+        self.assertEqual(core['constructionFootprint'], '0,0,0,0')
+        self.assertEqual((core['buildingToFootprintOffsetX'], core['buildingToFootprintOffsetY']), ('10', '10'))
+
     def test_png_assets_crc_dimensions_rgba_and_wrecks_differ(self):
-        art = [(EXTRACTOR.parent / name, {(40, 48)}) for name in
+        art = [(EXTRACTOR.parent / name, {(944, 944)}) for name in
                ('uranium_extractor.png', 'uranium_extractor_wreck.png')]
         art += [(PLANT / name, {(128, 144)}) for name in
                 ('nuclear_power_plant.png', 'nuclear_power_plant_wreck.png')]
