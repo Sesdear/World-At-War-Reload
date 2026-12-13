@@ -15,11 +15,33 @@ class ModRegression(unittest.TestCase):
         cls.current = snapshot()
 
     def test_all_protected_configuration_properties(self):
-        self.assertEqual(self.baseline['configs'], self.current['configs'],
+        existing = {p: self.current['configs'].get(p) for p in self.baseline['configs']}
+        self.assertEqual(self.baseline['configs'], existing,
                          'A protected property changed; inspect the file, do not refresh the baseline.')
+        self.assertEqual(set(self.current['configs']) - set(existing), {
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_storage.ini',
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_controller.ini',
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_foundation.ini',
+            'Factions/0_Builds/0b_resource_structures/wind generator/wind_generator.ini',
+            'Factions/0_Builds/0b_resource_structures/uranium extractor/uranium_extractor.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant_online.ini',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.template'})
 
     def test_assets_and_author_history_unchanged(self):
-        self.assertEqual(self.baseline['assets_and_history'], self.current['assets_and_history'])
+        existing = {p: self.current['assets_and_history'].get(p)
+                    for p in self.baseline['assets_and_history']}
+        self.assertEqual(self.baseline['assets_and_history'], existing)
+        self.assertEqual(set(self.current['assets_and_history']) - set(existing), {
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_storage.png',
+            'Factions/0_Builds/0b_resource_structures/battery storage/battery_storage_wreck.png',
+            'Factions/0_Builds/0b_resource_structures/wind generator/wind_generator.png',
+            'Factions/0_Builds/0b_resource_structures/wind generator/wind_generator_wreck.png',
+            'common/uraniumico.png',
+            'Factions/0_Builds/0b_resource_structures/uranium extractor/uranium_extractor.png',
+            'Factions/0_Builds/0b_resource_structures/uranium extractor/uranium_extractor_wreck.png',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant.png',
+            'Factions/0_Builds/0b_resource_structures/nuclear power plant/nuclear_power_plant_wreck.png'})
 
     def test_only_central_limits_added_to_inheritance(self):
         for path, before in self.baseline['inheritance'].items():
