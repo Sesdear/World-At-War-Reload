@@ -213,8 +213,79 @@ def arsenal_production_additions(root=ROOT):
     return json.loads(fixture.read_text()) if fixture.is_file() else []
 
 
+@lru_cache(None)
+def aircraft_price_manifest(root=ROOT):
+    fixture = root / 'docs/balance/aircraft-price-changes.json'
+    if not fixture.is_file():
+        return {'files': [], 'effective_prices': []}
+    manifest = json.loads(fixture.read_text(encoding='utf-8'))
+    if manifest.get('schema') != 1:
+        raise ValueError('Unsupported aircraft price preservation schema')
+    for row in manifest['files']:
+        for field in row['fields']:
+            if field['key'] != 'price' or not (field['section'] == 'core' or
+                    field['section'].startswith(('canBuild_', 'action_', 'hiddenAction_'))):
+                raise ValueError('Aircraft preservation contains a non-price field')
+    for row in manifest['effective_prices']:
+        if row['key'] != 'price':
+            raise ValueError('Aircraft effective preservation contains a non-price field')
+    return manifest
+
+
+def aircraft_original_bytes(path, root=ROOT, content=None):
+    """Undo only the exact reviewed price lines, retaining historical fixtures.
+
+    Both complete-file hashes are checked. Any other edit (including a changed
+    price outside this manifest) still fails the original preservation tests.
+    """
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    row = next((r for r in aircraft_price_manifest(root)['files'] if r['file'] == rel), None)
+    if row is None:
+        return content
+    if hashlib.sha256(content).hexdigest() != row['after_sha256']:
+        raise ValueError(f'{rel}: differs from reviewed aircraft price bytes')
+    bom = b'\xef\xbb\xbf' if content.startswith(b'\xef\xbb\xbf') else b''
+    lines = content.decode('utf-8-sig').splitlines(keepends=True)
+    for field in reversed(row['fields']):
+        position = field['line'] - 1
+        if lines[position] != field['after_line']:
+            raise ValueError(f'{rel}: reviewed price line differs')
+        if field['before_line'] is None:
+            del lines[position]
+        else:
+            lines[position] = field['before_line']
+    original = bom + ''.join(lines).encode('utf-8')
+    if hashlib.sha256(original).hexdigest() != row['before_sha256']:
+        raise ValueError(f'{rel}: aircraft price before SHA256 differs')
+    changed = {(f['section'], f['key']) for f in row['fields']}
+    old_entries = entries(path, original)[0]
+    new_entries = entries(path, content)[0]
+    if ([(s, k, v) for s, k, v, _ in old_entries if (s, k) not in changed] !=
+            [(s, k, v) for s, k, v, _ in new_entries if (s, k) not in changed]):
+        raise ValueError(f'{rel}: aircraft manifest hides a non-price change')
+    return original
+
+
+def aircraft_original_effective(data, root=ROOT):
+    """Normalize exact reviewed prices only for pre-update preservation checks."""
+    name = data.get('core', {}).get('name', '').lower()
+    result = data
+    for row in aircraft_price_manifest(root)['effective_prices']:
+        if row['id'] != name:
+            continue
+        section, key = row['section'], row['key']
+        if data.get(section, {}).get(key) != row['after']:
+            raise ValueError(f'{name}: effective price differs from reviewed after value')
+        if result is data:
+            result = {s: dict(v) for s, v in data.items()}
+        result[section][key] = row['before']
+    return result
+
+
 def arsenal_original_bytes(path, root=ROOT, content=None):
     content = path.read_bytes() if content is None else content
+    content = aircraft_original_bytes(path, root, content)
     rel = path.relative_to(root).as_posix()
     row = next((r for r in arsenal_production_additions(root) if r['file'] == rel), None)
     if row is None:

@@ -1,0 +1,6174 @@
+{
+  "schema": 1,
+  "workbook_sha256": "500c991b0c9dd261a163f0f3025a4430f0afd0e8adebbb9496a87b266b0bc3f8",
+  "files": [
+    {
+      "file": "Factions/0_Units Air/AWACS/AW_E2 US/E2.ini",
+      "before_sha256": "37a880751c37f5c30fe4439b1dbf81e868421d7f613d89718e7986f11ded48d5",
+      "after_sha256": "d7bdd9e45938c666275305f8d04902a972f89fd55c42273a126ba02a293a8d54",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1500,oil=1000",
+          "after": "10500,oil=7000",
+          "line": 15,
+          "before_line": "\tprice: 1500,oil=1000\r\n",
+          "after_line": "\tprice: 10500,oil=7000\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/AWACS/Beriev A-50/Beriev A-50.ini",
+      "before_sha256": "cba2f9d00220f05d60022f92fe12d4e397299a59cace901f3b609f5e4dd46911",
+      "after_sha256": "ce1cc584a67bf7f5800f2a2e2bcd2fe7316b8bc79f763fc8ddd975d1d7e338a4",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2500,oil=1666",
+          "after": "17500,oil=11662",
+          "line": 11,
+          "before_line": "\tprice: 2500,oil=1666\r\n",
+          "after_line": "\tprice: 17500,oil=11662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/AWACS/E3 Sentry/E3 Sentry.ini",
+      "before_sha256": "54f33c4070293bdb148198db9b207aaedcaa8d7199211a1a23c2e96da78d5577",
+      "after_sha256": "ec31f2ccf69708e8a74b17beb976ea92b85775683326ca5083f3e770ec5c2efb",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2500,oil=1666",
+          "after": "17500,oil=11662",
+          "line": 11,
+          "before_line": "\tprice: 2500,oil=1666\r\n",
+          "after_line": "\tprice: 17500,oil=11662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/AWACS/KJ600/Kj600.ini",
+      "before_sha256": "298c7eec5d09671227dcdd5f49d6ce7c635f35b9ac6bfd5e336d605a05c97779",
+      "after_sha256": "6a9f1e55382fa3e6fc98db5e20ab47454e3a18bf6085924ef47da539e8674814",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1500,oil=1000",
+          "after": "10500,oil=7000",
+          "line": 15,
+          "before_line": "\tprice: 1500,oil=1000\r\n",
+          "after_line": "\tprice: 10500,oil=7000\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/AWACS/TR_Shaanxi Y-8 CH/Shaanxi KJ-500.ini",
+      "before_sha256": "1a4570ec80fcb816af4dcf85da6029fbc8b3284bdce990179842248ea8313de9",
+      "after_sha256": "2221686b95ee04deb459d02118141660f8a12f6f4af05a06c1b618adb9610d76",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1500,oil=1000",
+          "after": "10500,oil=7000",
+          "line": 15,
+          "before_line": "\tprice: 1500,oil=1000\r\n",
+          "after_line": "\tprice: 10500,oil=7000\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/AWACS/aew&c/E7 Sentry.ini",
+      "before_sha256": "a722f0ed7bd0ff62aea2448aba66ca9276edb63f6319699cffbefac02ef9c231",
+      "after_sha256": "a196cae61c25d71aa7e7400ea6eda97114aaf29de0835f7896847faa3d07d829",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2500,oil=1666",
+          "after": "17500,oil=11662",
+          "line": 11,
+          "before_line": "\tprice: 2500,oil=1666\r\n",
+          "after_line": "\tprice: 17500,oil=11662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F14 IRN/F14.ini",
+      "before_sha256": "671d6e9ad2bbbe853341fd1ee3a577d10589e5304e716796dd79a4761cdca623",
+      "after_sha256": "ea198bdab27d86ee6bdbc0662456d17f524022de8d787f510ac3760d10cd330d",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14B.ini",
+      "before_sha256": "350fbf141af09e1b721b5cdd18754f278102340fb295f99de661d3fc079114a7",
+      "after_sha256": "b94dee51ff9dc1d98922d5ae98b5a11be13407cbf816663505c33c15ef685848",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14bomb.ini",
+      "before_sha256": "3fdad6437cb41a269a6a07a0db855abc0702b6caa3491aa9ef11ee347861b416",
+      "after_sha256": "d8aed27a1ddc7c4de014043842b54adbba15ec69e9acda5c79d5fbf9e6a33c6c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F14 US/F14guided.ini",
+      "before_sha256": "beb0c8a2ad1866379e840b15c4bc8c6c8fce901aad7af411f426715ee8424e40",
+      "after_sha256": "f2774b6eb47b79a5d90420dea82861da514ac0c99340f872c4cb1aa79d8ba36e",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F15 JPN/f15.ini",
+      "before_sha256": "c7ae99bd6e253a8c64d95fd44bdf90c3ef16fa1cc4f4ae1a5357f8b568925da4",
+      "after_sha256": "eaf869b02d91cb9b57cdb6fcfcf181e540fc10b6e325096cec4e74014bdef6a7",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F15D Ra'am IS/f15.ini",
+      "before_sha256": "0b125e616717ea9c7fadda218bfeb59380901c9633cea1523ea90777f6272912",
+      "after_sha256": "e0d0b3b4d1494fadb9d04a9c0616c9adfad386e83ebf9f968bb25de7d1c6f600",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F15c US/f15.ini",
+      "before_sha256": "8f8f1c5f12bbf94e838240f5bd625da5ec54a4cf2ac3f3760823a3d5ec2f5dd7",
+      "after_sha256": "2543b7e8b65224b5185912b4a8e863702180efcbab3b70c37a146d9a57d6e326",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/F15stolmtd US/F15stolmtd_US.ini",
+      "before_sha256": "3902252dc57ce089fdd8c84aa9effdf7a912853a993a84d958300e91b00ee8d4",
+      "after_sha256": "ff5bb4396caf91014c14be5a54b4e4fcf3b508c06774c3c13276fed5462d5dd6",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1500",
+          "after": "16800,oil=10500",
+          "line": 11,
+          "before_line": "\tprice: 2400,oil=1500\r\n",
+          "after_line": "\tprice: 16800,oil=10500\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su-27/Sukhoi27.ini",
+      "before_sha256": "949414579d4692f0506546fb753c5eeb004e07d918222d41368fb097e48c0e2a",
+      "after_sha256": "8957e2e5ed5c7826dfb0b1deaa618ee37b3f3576db01bd0baf0f574fc1959cbf",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1850,oil=1250",
+          "after": "12950,oil=8750",
+          "line": 11,
+          "before_line": "\tprice: 1850,oil=1250  \r\n",
+          "after_line": "\tprice: 12950,oil=8750  \r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su-37/Sukhoi37.ini",
+      "before_sha256": "ac82aadc58cd19264a1e2a3dd6b9fd2ac7576267be2ca2fa4ac5436b99bfa317",
+      "after_sha256": "e75415b041be4aef0e8d8dca8194d2cc587c879a30001b1376528ae7a5b35b5d",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1640",
+          "after": "19600,oil=11480",
+          "line": 11,
+          "before_line": "\tprice: 2800,oil=1640\r\n",
+          "after_line": "\tprice: 19600,oil=11480\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su-47/Sukhoi47.ini",
+      "before_sha256": "3703039746da0adcae4502737f4392de1fce438dc6f608dd8fdd811a7dd581ef",
+      "after_sha256": "555e314c8e6715a1706045e239a1a0b1508bb6b36953fe56dd210384e92d5ab3",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2300,oil=1500",
+          "after": "16100,oil=10500",
+          "line": 11,
+          "before_line": "\tprice: 2300,oil=1500\r\n",
+          "after_line": "\tprice: 16100,oil=10500\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/RU_Su27M_Su35/Sukhoi35.ini",
+      "before_sha256": "ffedbb60663661c5dc8a123ebaa88034b1feee8b534ff42d9ec660ed3c0a5f41",
+      "after_sha256": "c589f49af6d3af4522e5d0007b61e2606a5c3e83d20e16db22ee17023a7773e3",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2050,oil=1366",
+          "after": "14350,oil=9562",
+          "line": 11,
+          "before_line": "\tprice: 2050,oil=1366\r\n",
+          "after_line": "\tprice: 14350,oil=9562\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/RU_su-35s/Sukhoi35s.ini",
+      "before_sha256": "378c94b9d013a5ec3386634995f7b5b287660f28741f6d311cd7dc2bde12e139",
+      "after_sha256": "f84b419a915f2cdeeec10b05491dc302cd72dd71a1297aab9c8b5487fb4b4681",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2250,oil=1490",
+          "after": "15750,oil=10430",
+          "line": 11,
+          "before_line": "\tprice: 2250,oil=1490\r\n",
+          "after_line": "\tprice: 15750,oil=10430\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/Su27 UKR/Sukhoi27.ini",
+      "before_sha256": "d6d8c2f07de05432fabd3964730e701d35e71de1d1fadf4f0ad1a6d4e60816e8",
+      "after_sha256": "73cae751828438dbe1175f76977ddb57756c2e575266d317a67255243f0ac513",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1850,oil=1250",
+          "after": "12950,oil=8750",
+          "line": 11,
+          "before_line": "\tprice: 1850,oil=1250  \r\n",
+          "after_line": "\tprice: 12950,oil=8750  \r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air superiority Fighters/j11/j11.ini",
+      "before_sha256": "abae792116f5483a0478515b778b08bd47b3d1edf638e688bbbbb2eb6a28fe34",
+      "after_sha256": "8079b2f252ca47b5e9fb4f4c1f2c85fdfa868976c60f72c74fe1a58d7708a62f",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1850,oil=1250",
+          "after": "12950,oil=8750",
+          "line": 11,
+          "before_line": "\tprice: 1850,oil=1250  \r\n",
+          "after_line": "\tprice: 12950,oil=8750  \r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/a400base.template",
+      "before_sha256": "1042824959f6c607a77e2ef74fb48b34e75db09af5bfada9083d70b703a03085",
+      "after_sha256": "32ee3e6c64bbb4299e293749e7bb7952a3d567a00924df7349f1dfcdb2aff9a5",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1900,oil=1300",
+          "after": "13300,oil=9100",
+          "line": 15,
+          "before_line": "\tprice: 1900,oil=1300\r\n",
+          "after_line": "\tprice: 13300,oil=9100\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/an12.template",
+      "before_sha256": "826fb5aef5dadfc7013fcaf76b2c966a1320e5bd6adcefafd23d7e5689f31bd8",
+      "after_sha256": "4a84fca86c90bf5db8750267569ee6d0341a311c9d1060d94b01127779958d47",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/c130base.template",
+      "before_sha256": "05be75baf992668f66ff252805441f86e91b8ae765e978786bfbb92f4def72ca",
+      "after_sha256": "781ddd4043a3d41ba92755b3092e9b55b9e68e68a895cbe87c78559f59179598",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/c17base.template",
+      "before_sha256": "b067ad8d48b4732d6c9d3314bfffe986f4c09367f5055bc0f809ba1206c73c6a",
+      "after_sha256": "845de21c72280de43870cca967d8d5ba2e47b8308609e2c531d26adc5c554532",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1600",
+          "after": "16800,oil=11200",
+          "line": 15,
+          "before_line": "\tprice: 2400,oil=1600\r\n",
+          "after_line": "\tprice: 16800,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/0_transportplanesbase/il76base.template",
+      "before_sha256": "95a55a160f9359cb533388857b4186dd154effc45b574e7c7cc3ac6d7e268b27",
+      "after_sha256": "5f926b77a9866e3f35be9e565d6d49bedadcf929e5fad1197b6965686a822d25",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1600",
+          "after": "16800,oil=11200",
+          "line": 15,
+          "before_line": "\tprice: 2400,oil=1600\r\n",
+          "after_line": "\tprice: 16800,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/CH_y_20/y_20.ini",
+      "before_sha256": "d877ca3dbdc0dcf4191a2bb9b97d4a4382c02a88f758564c3a74468a74c7ca4e",
+      "after_sha256": "4b594f2dd9e5b703db153a584a6151e84f247f3e0649748fb38d7716bd2e9930",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1600",
+          "after": "16800,oil=11200",
+          "line": 15,
+          "before_line": "\tprice: 2400,oil=1600\r\n",
+          "after_line": "\tprice: 16800,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/TR_c5/c5.ini",
+      "before_sha256": "867b3eaff24f0609b53ce055439dafbdba367828f1fc8912166b21003c4dc1b7",
+      "after_sha256": "30bf5aa8569d6cdd8c332ec2383efccad38abb7ee9d6bd9c24efa2b37e973fad",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3300,oil=2100",
+          "after": "23100,oil=14700",
+          "line": 15,
+          "before_line": "\tprice: 3300,oil=2100\r\n",
+          "after_line": "\tprice: 23100,oil=14700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Air transports/c130 US/c130.ini",
+      "before_sha256": "2ef802a371477efb63ca3144c935a29d9415dbf060b66b3deef2e07670aab3bc",
+      "after_sha256": "6e3aab3c33363c7265f3794dde42141d16550f2ae3be397ebb38b920b42c9ffa",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/AT_F15E/f15.ini",
+      "before_sha256": "37106cb96986305c5f6aeb1b8c45377b5ef08bd59336948df0abb166918bdc7f",
+      "after_sha256": "baf2341e3f49cb1baf2ba77640ffc36f6358e566cfbf847b47196ac4ddcf663c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2450,oil=1633",
+          "after": "17150,oil=11431",
+          "line": 11,
+          "before_line": "\tprice: 2450,oil=1633\r\n",
+          "after_line": "\tprice: 17150,oil=11431\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/AT_F15E IS/f15.ini",
+      "before_sha256": "f919c8e386a80bb99b0aab4ae061c84ad415138bc03b52ffc1c81ee384f7d43d",
+      "after_sha256": "eb42517f1e13f524ad2e26503d60eb56ccdb9633f04647b6fdc9320160f50267",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2450,oil=1633",
+          "after": "17150,oil=11431",
+          "line": 11,
+          "before_line": "\tprice: 2450,oil=1633\r\n",
+          "after_line": "\tprice: 17150,oil=11431\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/AT_F15K/f15.ini",
+      "before_sha256": "e0b5f0f28f935d95b61e68f3c718834e36c530e919a074e8612756ee461aff65",
+      "after_sha256": "e3f543b11f3b24d17f74df5c7b6c6d00a12c2feaf861d75b1e39a87a72a8ab37",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2450,oil=1633",
+          "after": "17150,oil=11431",
+          "line": 11,
+          "before_line": "\tprice: 2450,oil=1633\r\n",
+          "after_line": "\tprice: 17150,oil=11431\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/Su25a RU/su25.ini",
+      "before_sha256": "47e33fdfff8c8d79845fedc6bf683fa1a5eb1f5656516a24cf77c5d557c19a1d",
+      "after_sha256": "9c94a07da331663bc105e838b4f3f80bcb0846fb317eb4ba836019304259b407",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1350,oil=950",
+          "after": "9450,oil=6650",
+          "line": 11,
+          "before_line": "\tprice: 1350,oil=950\r\n",
+          "after_line": "\tprice: 9450,oil=6650\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/Xian JH-7/Xian JH-7.ini",
+      "before_sha256": "f06c9b0dce5919dba7e69d318cf3c6c2c668582233f28cc2e997ad203ac5bb23",
+      "after_sha256": "28f640df43431f3892463bec0cdcf625c767cbfd52da04dbd563d30a61746da8",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/a10 US/a10.ini",
+      "before_sha256": "1d2aa86e32699d79fec56a55bf833329a6c334dc454ea808ddb6fa603c96cc0b",
+      "after_sha256": "17a30509545e6e1df3f937c730f34313a0b9c3c9313238043b13489448b30bb9",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/a10 US/a10a.ini",
+      "before_sha256": "70d421501c398df012b8560c1dba34683a382dd9d157969792bfbcb607fbc02c",
+      "after_sha256": "cf4d17ca09b115043f26cea84db3a539a06a57021a1800cb78976da752904c22",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1250,oil=833",
+          "after": "8750,oil=5831",
+          "line": 11,
+          "before_line": "\tprice: 1250,oil=833\r\n",
+          "after_line": "\tprice: 8750,oil=5831\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/a37b/a37b.ini",
+      "before_sha256": "0c8ed4f873e1cf89a206b3a71e6bc1264e43bb2c9f2cb05fb7471b43a4846882",
+      "after_sha256": "c0acb1480f30512fd7eb18b896aed135a94b2dd5d61f5dd890ef177ffcd54052",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "950,oil=633",
+          "after": "6650,oil=4431",
+          "line": 11,
+          "before_line": "\tprice: 950,oil=633\r\n",
+          "after_line": "\tprice: 6650,oil=4431\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/amx/amx.ini",
+      "before_sha256": "469151e6cd1bf052122e97538b9d58552b7807d0ba9ba38a73fe1c3d669db58a",
+      "after_sha256": "580a4a68f899dcd21383f74c442c0f26bbc8399b370681f3e326c6725dcb65ed",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1020,oil=1200",
+          "after": "7140,oil=8400",
+          "line": 11,
+          "before_line": "\tprice: 1020,oil=1200\r\n",
+          "after_line": "\tprice: 7140,oil=8400\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/embraer super tucano PH_BR/supertucano.ini",
+      "before_sha256": "8c4ca9ff0b1711341f9443ed4cad760ad20fef117f70181681dd81dacf82fb72",
+      "after_sha256": "d25edd867721976ebf39e14bd6f0788807e9df76cae44f978887d571594c317c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1250,oil=833",
+          "after": "8750,oil=5831",
+          "line": 15,
+          "before_line": "\tprice: 1250,oil=833\r\n",
+          "after_line": "\tprice: 8750,oil=5831\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/f111 US/F111.ini",
+      "before_sha256": "3a68d29d6b3c20c2f27050549f01496af4cc503e50896a68bdc4fabbb7ba9ea1",
+      "after_sha256": "6c33bfd21349907c99d05ddba9d679870c363a29a07cd0cad1204196074e97e8",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3420,oil=1433",
+          "after": "23940,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 3420,oil=1433\r\n",
+          "after_line": "\tprice: 23940,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/f111 cold war/F111.ini",
+      "before_sha256": "4d5c837d5435facff7e2002084d6166e04947091fbdd75f064399c28c05347f1",
+      "after_sha256": "fc7f630d451ee3f47a2ef3d913993e02430a29f6d8f0b27d000c2eb8d43df258",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3420,oil=1433",
+          "after": "23940,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 3420,oil=1433\r\n",
+          "after_line": "\tprice: 23940,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/f117 US/f117.ini",
+      "before_sha256": "c67ca32a2bfbeede680d32b698179160dbfdbfc386ba1cd81ff75ca4d8729df2",
+      "after_sha256": "75cf1e4ec54f0b70f1441c89e2a9dbffe065ed4defb8b805c91a95324865be4c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2600,oil=1600",
+          "after": "18200,oil=11200",
+          "line": 11,
+          "before_line": "\tprice: 2600,oil=1600\r\n",
+          "after_line": "\tprice: 18200,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/ia58 ARG/ia58.ini",
+      "before_sha256": "5a622f49235b6831c4d096472e986c32c7158542a198f36b321b53a85d152f68",
+      "after_sha256": "ee4a2124c7cefcbe8646fc6a4c0451c4de9c03bbb0f71fc1be8e2e1c33e9bcca",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1250,oil=833",
+          "after": "8750,oil=5831",
+          "line": 15,
+          "before_line": "\tprice: 1250,oil=833\r\n",
+          "after_line": "\tprice: 8750,oil=5831\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/j16 CH/j16.ini",
+      "before_sha256": "94b5877e791e10f150b7bf1ded231e9b01193a298dba62c27a1ed5b66cd1b19e",
+      "after_sha256": "9d59bc9f856cdd44377cd836860f7c3092067b077f38de8d5bbc21ac1f725dcb",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2450,oil=1633",
+          "after": "17150,oil=11431",
+          "line": 11,
+          "before_line": "\tprice: 2450,oil=1633\r\n",
+          "after_line": "\tprice: 17150,oil=11431\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/su24 RU/su24.ini",
+      "before_sha256": "8a26937ea06cd9025b02b5be6e74999d5c1a5d82520d24d48d46965960bf2594",
+      "after_sha256": "8ab8db808a81be564ed5e10e7874a36861e70402c310ae055e6d8a664b1c863f",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1600",
+          "after": "16800,oil=11200",
+          "line": 11,
+          "before_line": "\tprice: 2400,oil=1600\r\n",
+          "after_line": "\tprice: 16800,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/su24 UKR/su24.ini",
+      "before_sha256": "6e6b33b21e4cf73e9d0d2fbc574f4e247677b0cacb9e3b78e557234810f5f5be",
+      "after_sha256": "531e7ee62e3cadb3596af6d4a96816b44b9487452cd1373725067a148f95f4d2",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1600",
+          "after": "16800,oil=11200",
+          "line": 11,
+          "before_line": "\tprice: 2400,oil=1600\r\n",
+          "after_line": "\tprice: 16800,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/su25 UKR/su25.ini",
+      "before_sha256": "38a517e818e70f8911582cf3b224c69d25d7ffe93203d14e4b79cf240e2063ad",
+      "after_sha256": "05d0b546fa8e029b9586f0b586c096631ec4e0e1488f24dd1de8adeccb1fc480",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/su25T RU/su25.ini",
+      "before_sha256": "f0a667a1a0572e78dea64048f3010af382390d3e27376be17d6147550438089b",
+      "after_sha256": "32964550c980dbd32352c1f22526336e6152d903833c0dc020407fddefd9e6d1",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/su25T RU/su25k.ini",
+      "before_sha256": "aa4213dd11cb2f79b9ad78acc963fb6d48ce435eb986f63230a4a4e5b53a1ed8",
+      "after_sha256": "19415d394c1c7277887115d0e45d623bd65078bbcaed294ac17fd6059c0c067b",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/su34 RU/su34.ini",
+      "before_sha256": "9f449026ea6b05a25cb2f533d8b8c20588ebf5eeab57f07b6ba081f1bf4df155",
+      "after_sha256": "57e16280d6aa1e7ee269f23f3789e98d1df55a39b39b7fa6bf620049cb7aa636",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2450,oil=1633",
+          "after": "17150,oil=11431",
+          "line": 11,
+          "before_line": "\tprice: 2450,oil=1633\r\n",
+          "after_line": "\tprice: 17150,oil=11431\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/su34m RU/su34.ini",
+      "before_sha256": "aa3a306bd18fde7aed7fe169fcdb4bcbdaa4b3c7eb827772d4104c03e8f356f3",
+      "after_sha256": "1456b8920ea663261798a50d2b8dc269e152eee38d3e61e375fb7d5445aaa0b3",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1723",
+          "after": "19600,oil=12061",
+          "line": 11,
+          "before_line": "\tprice: 2800,oil=1723\r\n",
+          "after_line": "\tprice: 19600,oil=12061\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/tornado ADV/tornadoADV.ini",
+      "before_sha256": "62d58a8e3110e73d81e19489f03e1380afa3924cf42bda9c44d9c6dacf30491b",
+      "after_sha256": "a7c52150f04f7e343d72290f6d09b4f56ed0804e70a9376ecca42644f1bdc187",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/tornado GR/tornadoGR.ini",
+      "before_sha256": "4b6bcd629afcc187e2534fb88e073ac66cf196d2308cceafae870b55282f6a60",
+      "after_sha256": "2475bfb83574734a5ce33298a9a391b67b5fc326aa5553aea787e38190464369",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/tornado ITA/tornadoITA.ini",
+      "before_sha256": "4c68e2837d8ead31f7292aa512ad1c8b22660d8b92708092e4b7b10bf6b7ab83",
+      "after_sha256": "d20d0c3d672dbb9144e43655fc9a4a688b787e7e6248c4d5404dcf1e8aa5400e",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Electronic Warfare/EA-18G Growler/EA-18G Growler.ini",
+      "before_sha256": "46d688980c92bb0e235b25f2043847a19dc5d6c671d3550bb3dd30ffe5791ee0",
+      "after_sha256": "75c2a3004cde3822dd5760e0a30b3a5d09e64737314f10b93160178b9715825a",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Electronic Warfare/EA-18G Growler/EA-18G GrowlerReload.ini",
+      "before_sha256": "d285e517c577d274af83cf19d07e8d48d27e98d83d3bd401d2ff2074571433a8",
+      "after_sha256": "c02910349ccdea0e573997de95f16766753dd4fb2a3ead041ce6caf1d5fc303f",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 12,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Electronic Warfare/ea6prowler/ea6prowler.ini",
+      "before_sha256": "3d09e54039c22d826ad778414297b23aabc5b4f8c549c88740c4e0daa69e0980",
+      "after_sha256": "1e0eb9daa241a191fc7ade50c7669ec6ea82ca869123199d4954087609c6e0cb",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1300,oil=866",
+          "after": "9100,oil=6062",
+          "line": 11,
+          "before_line": "\tprice: 1300,oil=866\r\n",
+          "after_line": "\tprice: 9100,oil=6062\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Electronic Warfare/ea6prowler/ea6prowlerReload.ini",
+      "before_sha256": "6aab110b430dc202b761704c5870b8323e9455eb7b3b617af2ede013078a76ed",
+      "after_sha256": "d3ba33b0eb3b9df035b5d54829c24db3a4fe6c5c4f078f2ced3c5783d819cce5",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=866",
+          "after": "11550,oil=6062",
+          "line": 12,
+          "before_line": "\tprice: 1650,oil=866\r\n",
+          "after_line": "\tprice: 11550,oil=6062\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/A-4AR ARG/A-4AR.ini",
+      "before_sha256": "47b08083e92a5af0b916392aa613715a514ef2b5695c2faa4baa6d233d277b79",
+      "after_sha256": "9fe568fd26ad33a6ef6b660e2f2bd537dca00e85d6a032489a45dfa1aaf1e0d9",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1000,oil=666",
+          "after": "7000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 1000,oil=666\r\n",
+          "after_line": "\tprice: 7000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-16 ROK/f16.ini",
+      "before_sha256": "dfeb1850a7da43985e920a154f4074aa39c12541f936b17a85b8856e0c81a37e",
+      "after_sha256": "59726a259a6aee2b075d22c11c13accba34dc81e20240eb5344b2be044c96a41",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-16 UKR/f16.ini",
+      "before_sha256": "9168c9a160670d2d7ba288294730b0f80543c2d1fb2ba83531e8de4a495ee5cb",
+      "after_sha256": "5040e24454964f6ab130855d77b145ea6c8d47c83d75c50678810ed360f96a3c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-16 US/f16.ini",
+      "before_sha256": "1094fa2d8b675d95ef3b677cbac54029887d549adf800459bd1957e0a93f646e",
+      "after_sha256": "f91d100a359e79df558f13d6d0af90d4f0fc16f8b1edb09a246c9ea546fe9527",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-16 VN/f16.ini",
+      "before_sha256": "38aec91f2bf7a001b17b0e81712a20a6e43b88dc77049b71698dd9b240fa64db",
+      "after_sha256": "bd101c55f0b73450ef857ad431617ae5956e92527f0d319f75521ed0628ef30a",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-16I Sufa IS/f16.ini",
+      "before_sha256": "97a5c51b9ea67dab3c812459d94f420209e5921b2c16d317ff64f27cff507908",
+      "after_sha256": "9d9ba7ff47b52906edc57df5fd0d525cf642d0d044b1a7aa534f3263b12a37ce",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-16XL US/f16xl.ini",
+      "before_sha256": "38b38b54b557067fec3f934c360a920f88f70e2464cb11e73c63cc8af7e25436",
+      "after_sha256": "71c6e1dfc95604ed6521e9a48da1ebebbf2107fd38c4d7ef087d056bb789404e",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1750,oil=1533",
+          "after": "12250,oil=10731",
+          "line": 11,
+          "before_line": "\tprice: 1750,oil=1533\r\n",
+          "after_line": "\tprice: 12250,oil=10731\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-2 JPN/f16.ini",
+      "before_sha256": "19db90abcf26e92e9e276ee5ff2a9d34678da3faf51fa1463de6fc77119f9036",
+      "after_sha256": "cf4d7eed674d257b8d3d22d53bbeda349c10a60803d62442a5dc3b63b5ef4977",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-5 BR/F-5.ini",
+      "before_sha256": "8d7adda2d8f031b2f051944eacb8992fae1cc81c9b0e959a729247d2758bf8dc",
+      "after_sha256": "a1858b5a64395e71a0d6b104892ba9220e616a078b6f0cfae66b48d3bd09fa74",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "900,oil=1033",
+          "after": "6300,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 900,oil=1033\r\n",
+          "after_line": "\tprice: 6300,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/FA50 PH/fa50.ini",
+      "before_sha256": "7ee5264285a667cc19b92e1abb28533e034b48e5aa78d4199daab3dfa14fa035",
+      "after_sha256": "71b2995190bf25e97daddd8cd8be5e086d7978137dfb0daa2157c159de0e1068",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/FR_mirage2000c/mirage2000fr.ini",
+      "before_sha256": "3eb66c3b6b14125ad8bfa40b54a13e388c621a7bfae83199be41315a640a9c87",
+      "after_sha256": "250e212d637a5d54fd8604c1867a4e76997065d7df9df7ec9d87ee1d7e316d68",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1500,oil=1033",
+          "after": "10500,oil=7231",
+          "line": 12,
+          "before_line": "\tprice: 1500,oil=1033\r\n",
+          "after_line": "\tprice: 10500,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/Su30 IND/Sukhoi30.ini",
+      "before_sha256": "8657eb7e1cf0cf057e71e8c3acc1e6b2d877d4096b750bdaef49866cf5e4a4ee",
+      "after_sha256": "3f3e933af3ceffd9b1326950fd5eb6a48b392d3f1723f2d299db7749e09923c4",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/Su30 VN/Sukhoi30.ini",
+      "before_sha256": "8f1fdd1659bfe3cca659875ae19381836bd46c5bd8ef56ab788832172b5299b5",
+      "after_sha256": "774d8ac5ece4a6855185ed195e9a0abe0590be6bcfed33f09a9c989198049072",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/eurofighter GR/eurofighter.ini",
+      "before_sha256": "2770c2abac9ff67960d5503da3790b30022b40b2e9c10f512a1ba4ebe8868bb7",
+      "after_sha256": "031bd12870b1088ff7693a7cf9a0f374436a2475ede3673f4524003f3cf06b40",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/eurofighter ITA/eurofighter.ini",
+      "before_sha256": "332d696f481ff7c521deabf7203e851399e5b7ef7bf929e5aef76b23b29ee8cf",
+      "after_sha256": "4b23aac41d37e5f5270905ccd59ed7ca219d41bc8254818a88c3a43deff9beb1",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/eurofighter SP/eurofighter.ini",
+      "before_sha256": "e0e6daed2643829979bd67c2803d1e4ae9874f05dbe4881a316e3523d9c0039d",
+      "after_sha256": "28496cfe4cab5bd7d7827e2985fd1c8f62a77005fef87a0d880e24de0084dbd8",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/eurofighter UK/eurofighter.ini",
+      "before_sha256": "2cd9a2a7377072305e8dcaa0f0074868068f2ff745f64fc4d7a9081ba6b0a644",
+      "after_sha256": "068ba99cb6d3f8aa05baf6686dec4aac73bac343238ca84206b49a78b3c2fe1b",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/f4 IRN/f4.ini",
+      "before_sha256": "c08d414e6851732b867ef4d7f34777d3cc70f32fc6a7a31baf74e2650c86ad61",
+      "after_sha256": "798c5c5601bf4a4fb42bbcf979f55f2cf2cba1ace4678dc9c524e142d30da4a0",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1150,oil=766",
+          "after": "8050,oil=5362",
+          "line": 11,
+          "before_line": "\tprice: 1150,oil=766\r\n",
+          "after_line": "\tprice: 8050,oil=5362\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/f4 JPN/f4.ini",
+      "before_sha256": "f09cf5ff61f6ba571d5b158e69bca60f627fbea40bd008d47eb2e6e12cf466f8",
+      "after_sha256": "b083faa51c583888d270c5165ab62d3d90aeba4480f936b3af724efa9e857676",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1150,oil=766",
+          "after": "8050,oil=5362",
+          "line": 11,
+          "before_line": "\tprice: 1150,oil=766\r\n",
+          "after_line": "\tprice: 8050,oil=5362\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/f4 TK/f4.ini",
+      "before_sha256": "e3fc453d0804b94d02f2d56db65c9b87e7ca6b5a531e5442cd8433b09dd8cb27",
+      "after_sha256": "835924f419a913554bd961b7e8ccdca5768798f3786fac6f3e7d954c471aa4e4",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1150,oil=766",
+          "after": "8050,oil=5362",
+          "line": 11,
+          "before_line": "\tprice: 1150,oil=766\r\n",
+          "after_line": "\tprice: 8050,oil=5362\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/j10 CH/j10.ini",
+      "before_sha256": "00bad2224529feb935bb7a4934163aaebf4bee2398217f75f874e96a180044bc",
+      "after_sha256": "f4905d3b46f031b953ff8566a68c56615bf58a769fcb0682bd404a3a0261fde2",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/jas39/jas39.ini",
+      "before_sha256": "70b9706f3c44f6c460286ee9c971a022406c4ac67ad85e65bf3e539020f494ad",
+      "after_sha256": "e9ee8e0882a9074366103a3deeaaac39ab613473528da47a390c2a2f57acdef7",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1500,oil=1050",
+          "after": "10500,oil=7350",
+          "line": 11,
+          "before_line": "\tprice: 1500,oil=1050\r\n",
+          "after_line": "\tprice: 10500,oil=7350\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig17 sovietera/mig17.ini",
+      "before_sha256": "3a33fbb0ca1ef045f520a7c8c077ae024c92bb92420a7cb5a36584e54df1c65e",
+      "after_sha256": "049667d616cf0d5052a9ca62e741b168aa5c8ce6fdbc15029c7c1c05466a2687",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "600,oil=400",
+          "after": "4200,oil=2800",
+          "line": 11,
+          "before_line": "\tprice: 600,oil=400\r\n",
+          "after_line": "\tprice: 4200,oil=2800\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig21 DPRK/mig21.ini",
+      "before_sha256": "a04d63af96f72642e29ba5cd90b5e43ff1c28c7f3a2e0fa2d8a4ea100791e2cb",
+      "after_sha256": "02217fb1349b003a8fb090d6d52a15528dd66f388f498477e17c7140f82aab92",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1000,oil=666",
+          "after": "7000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 1000,oil=666\r\n",
+          "after_line": "\tprice: 7000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig21 SY/mig21.ini",
+      "before_sha256": "805982872efca4d8b5be138735a7db35e92b91503f1b5868dad156dc09b89950",
+      "after_sha256": "7f73d31e6752a0a7c03e7bbb8e0d2648521c656611df756376a881221cd105af",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1000,oil=666",
+          "after": "7000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 1000,oil=666\r\n",
+          "after_line": "\tprice: 7000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig21 sovietera/mig21.ini",
+      "before_sha256": "2ace50f2e9c72ee8e35fef4dcb26e8835235beb5ef3b11f55f3c17a5633cf30e",
+      "after_sha256": "2b5b01fa5d0d207afacf77314288f77c92b1b9558aeecb7084784a17d6929f10",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1000,oil=666",
+          "after": "7000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 1000,oil=666\r\n",
+          "after_line": "\tprice: 7000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig29 DPRK/mig29.ini",
+      "before_sha256": "f50de57fc9813cbbc548d3903801ef533c53a7fe56be99c429c12de3facb31b0",
+      "after_sha256": "8dc383eaa292ea538031316484678e963d176880c02abb2585e14498e563ee15",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig29 IRN/mig29.ini",
+      "before_sha256": "ba504c82350e81aa24b802439703b10c00813b85815f4de175283fb167880016",
+      "after_sha256": "b8bcb49821c45051b4b3e05ba77b784c8e83d7cb409fe769607ad17df2d424ce",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 12,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig29 PN/mig29.ini",
+      "before_sha256": "d5c007bde40a9ada9464643618f18cba07b304b0b1cc4548024e04f84fb22a3c",
+      "after_sha256": "81cb122b0e4c83c8566588e12eac36ad0f704a29fc667af061aeda28dac82427",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig29 RU/mig29.ini",
+      "before_sha256": "c729029f380bda9dec072bca128caa326892c8753cfb451733bb8cd5b1ced8b4",
+      "after_sha256": "3bd4d013f309adae8df80607fd727cf195331a3cdeafcc535e49e5687a275e35",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig29 SY/mig29.ini",
+      "before_sha256": "b557e261ff8903c3b56e56ea69518d3910a1e6d1fb84bcafb7bacf07339f3739",
+      "after_sha256": "8a418566686e1aea716f090949a06b8dec4897f705512c4e97f17aaf653b7708",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 12,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig29 UKR/mig29.ini",
+      "before_sha256": "d97c6324358f4e493cf418c659c8416895c2ebe74d6a1465e14654623d3592bd",
+      "after_sha256": "b47cdb0debfa877a9e25ee08d5717fbdb2349d030e0e2d6095ca76f5ab6afd11",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 13,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/rafale IND/rafale.ini",
+      "before_sha256": "736049d0e978e67ff7f56fbf58d5bed37196125b4285e9a747007819383a4156",
+      "after_sha256": "76ba2a745c8fb5b975102dd37f2d2c815251e5a454bdfc19469f369968a338fe",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1350,oil=900",
+          "after": "9450,oil=6300",
+          "line": 11,
+          "before_line": "\tprice: 1350,oil=900\r\n",
+          "after_line": "\tprice: 9450,oil=6300\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_Shenyang J-15 CH/ShenyangJ15.ini",
+      "before_sha256": "0830091d49ac87b6b881b7e3b0a385622e2478f7c08325a18e57e5c5ee1c3357",
+      "after_sha256": "2a8f75bac49fc187c49d623cd6125dd91f5d2fc096e4b47fbf606f03ad690f18",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1850,oil=1250",
+          "after": "12950,oil=8750",
+          "line": 11,
+          "before_line": "\tprice: 1850,oil=1250 \r\n",
+          "after_line": "\tprice: 12950,oil=8750 \r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_Su33/Sukhoi33.ini",
+      "before_sha256": "6c2221b878064abc6f4a0a50209cf1acaa3b38df4303c1f3aa9c2f2f8728e2c8",
+      "after_sha256": "b1b7ca7128a710ee8a35fb8eac86dc25bd1955a503c928db5802093f89c7dc20",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1850,oil=1250",
+          "after": "12950,oil=8750",
+          "line": 11,
+          "before_line": "\tprice: 1850,oil=1250 \r\n",
+          "after_line": "\tprice: 12950,oil=8750 \r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_av8 ITA/av8.ini",
+      "before_sha256": "0365dc2014af58824d331ae7f175b3e30474c2af8c746fdad41e343b5b6aa5d0",
+      "after_sha256": "8b6a6c0a856bbb2cc36397955a7594c26d357567d5e3b40a34c3a0b8941229d9",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2150,oil=1433",
+          "after": "15050,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 2150,oil=1433\r\n",
+          "after_line": "\tprice: 15050,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_av8 SP/av8.ini",
+      "before_sha256": "73c15067ce511e7ee048730be03fe7b5a88a8e5ceae52b808db25d628e8f520d",
+      "after_sha256": "7a434c712bf46900a555fe6013631c7de9cea6f7f1ac27a37b4aa41b36ca342d",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2150,oil=1433",
+          "after": "15050,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 2150,oil=1433\r\n",
+          "after_line": "\tprice: 15050,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_av8 SP/av8_carrier.ini",
+      "before_sha256": "34b9608bc715eebcd7a19cda0cb73b519d2a8595aca6973f80bc0e841d37313a",
+      "after_sha256": "d97f7e512379bd13e3f74dae70703e62bdf079ece97ddec1d6d643742eb51ed2",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2150,oil=1433",
+          "after": "15050,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 2150,oil=1433\r\n",
+          "after_line": "\tprice: 15050,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_av8 US/av8 vtol carrier.ini",
+      "before_sha256": "2826d49f2bc0c88c2aed43513d505b6e16aafc3d6a4843cfd04f138cd6d18f8b",
+      "after_sha256": "25e82f7d3259e367e29c1535709e182bdb7a7157c1bfacfe5232760c46277b32",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1950,oil=1433",
+          "after": "13650,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 1950,oil=1433\r\n",
+          "after_line": "\tprice: 13650,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_av8 US/av8.ini",
+      "before_sha256": "890af7ff380a3a6369df4744b1099d808049b350af6af0777b7dc292863f7ea1",
+      "after_sha256": "210e2559fe7eafcae05979c001f8cef910c14a395da837581cdea6903bba20d4",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1950,oil=1433",
+          "after": "13650,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 1950,oil=1433\r\n",
+          "after_line": "\tprice: 13650,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_f18 AUS CN/f18AUS.ini",
+      "before_sha256": "5eaa4fd4bd747b125e8bbde7ccc382f0567564c8c738290979c18461981b9163",
+      "after_sha256": "a0c2632fdbdcfccf1151c0aab8dad13b3b8ae6a5ca75886209fb6eda0e0e6d86",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1600,oil=1066",
+          "after": "11200,oil=7462",
+          "line": 12,
+          "before_line": "\tprice: 1600,oil=1066\r\n",
+          "after_line": "\tprice: 11200,oil=7462\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_f18 AUS CN/f18CN.ini",
+      "before_sha256": "25f2ff8346b2dc4cb163a795f71d604091d303475c519b0a57b8dffbfd8d7e23",
+      "after_sha256": "c04d0a05d6afbfcb67196dcdb6a405270d1e323d6981c989f8d82cea16010eee",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1550,oil=1033",
+          "after": "10850,oil=7231",
+          "line": 12,
+          "before_line": "\tprice: 1550,oil=1033\r\n",
+          "after_line": "\tprice: 10850,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_f18 US/f18US.ini",
+      "before_sha256": "cd3301f793763858719f3e9d2813de23fe6eb3f2984e4462da4686880a320504",
+      "after_sha256": "37f36c39bbe6bfc2c917e1b4a34b4ad010718084c4eb8c72376dd7ba91edef32",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_f18 US/f18US_carrier.ini",
+      "before_sha256": "333e9bc04ac5513ca3d1ca643e55f0b6fec971c26a7557794c0e31d9eede146d",
+      "after_sha256": "d58113b199dc28a0865d7baff87368983a6201cf3bb3919b77d3df258732697c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 12,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_mig29 IND/mig29.ini",
+      "before_sha256": "aadb98880dbb72ae9184a3d6bc05b8c187abc075e3ac3cf83196bfbc2a784bb0",
+      "after_sha256": "d4c465ff784040c4b74c925da9ee1f1e54a609b079d461890e91a2aaab1e8f0b",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_mig29 RU/mig29k.ini",
+      "before_sha256": "0642002bc39f613f4a0ae7de366f134bc6d4bade9dd1a739227c7c4a5455674b",
+      "after_sha256": "e32a29be7670c30ebbbe80ba5e1161838d4bb66db95aa1670e3895871feb384c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_rafale FR/rafale.ini",
+      "before_sha256": "fa4bcb6430fe6cf765de81e462680c602aa19a12343db507194d575b7bd56629",
+      "after_sha256": "057babffdb25f14299dda9964df42f899416de950ccc3cf723fd0e027648bcf0",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/NV_rafale FR/rafale_carrier.ini",
+      "before_sha256": "c95a1e807af5f0dc7e2c1731a3f258d8886c03562816e34b8e8a4713f45de03f",
+      "after_sha256": "073f5f4762d97f12aa802caaa3a3c269edc0a36ab3c896d3d06226e713cecb2a",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1650,oil=1100",
+          "after": "11550,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 1650,oil=1100\r\n",
+          "after_line": "\tprice: 11550,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters Navy/f_18 SP/f18SP.ini",
+      "before_sha256": "37b12d206523a06ef74a4655491b5d3a81fd23fc342322dedacd2b3b93dd35fd",
+      "after_sha256": "6d294f60dbcf10bcd4baf8d7c8426ff460042b656304e887fbd8d7ea84c252f5",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1600,oil=1066",
+          "after": "11200,oil=7462",
+          "line": 12,
+          "before_line": "\tprice: 1600,oil=1066\r\n",
+          "after_line": "\tprice: 11200,oil=7462\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Gunships/GN_ac130U US/ac130u.ini",
+      "before_sha256": "4f3d856926fad0511c50e508d4a5ac8f6df4b5d80ef120311fe927c632efc876",
+      "after_sha256": "2eaff72a623ccfc1d5eabc1156906e54baea5a6aed887ac382cb3891d7e9c687",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3500,oil=2333",
+          "after": "24500,oil=16331",
+          "line": 15,
+          "before_line": "\tprice: 3500,oil=2333\r\n",
+          "after_line": "\tprice: 24500,oil=16331\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Gunships/GN_ac130a US/ac130a.ini",
+      "before_sha256": "11bbcdbf013724fbf5cbcdb6dcc3a29578f74f2d99218408ced56583505933f8",
+      "after_sha256": "c540951244170d454f32e27be0af525a8fee0f43e35bd4826f1c41dd4927231e",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2300,oil=1533",
+          "after": "16100,oil=10731",
+          "line": 15,
+          "before_line": "\tprice: 2300,oil=1533\r\n",
+          "after_line": "\tprice: 16100,oil=10731\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/ARG_p3/p3.ini",
+      "before_sha256": "e8601ace8831b6621df4f56622b0478009c09f35c4ec88ec14882814484f7367",
+      "after_sha256": "27a11d686e501099cd995c8d65d0a351037632267528c2e45647f929b2e50be6",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1300",
+          "after": "16800,oil=9100",
+          "line": 22,
+          "before_line": "\tprice: 2400,oil=1300\r\n",
+          "after_line": "\tprice: 16800,oil=9100\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/BR_p3/p3.ini",
+      "before_sha256": "fa0c54753360a57788c6704bbe003bd93640933fc84f16ca67e4117d9fa8c667",
+      "after_sha256": "aa92df4687832cfeb36b4faac3c83356c481f395e7fea1447284df2593effc1c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/CN_p3/p3.ini",
+      "before_sha256": "280d8ad120f8286de0c6d0190ec2c25de41e6e604e6ea1d4c9b75fdff529c195",
+      "after_sha256": "e19265c5ece43ad41fd2a021e0eab5eab03c512017fe05f57f8e3760159a2072",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/GR_p3/p3.ini",
+      "before_sha256": "50842ff56713d7b51feb35f7de6059a4023d13f0959c2c679ee0935f28b9f9b5",
+      "after_sha256": "bfedabcdb62387c12b2328f1c05e582afb9b25d4748e01628716aca6da0e23cc",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/IRN_p3/p3.ini",
+      "before_sha256": "456e98161a27a9453f5bc400b9bfd8618561c9c7a2ff967810fc7b33f0f24aa9",
+      "after_sha256": "ce5f63cb9d9065e5b124e4b0408558dadb40b23640fa034eac42d16f1016e17e",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/JPN_p3/p3.ini",
+      "before_sha256": "8b70d6c7e4ed7377b223a10dbb1a15ef204d428ef77f647314dbb7e16fbeb690",
+      "after_sha256": "f4a231bd8990296ab4f1d098e640fe257f8f09602b3e09643b89845fab34236c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/ROK_p3/p3.ini",
+      "before_sha256": "68cf71fd9cdbfbe2278ae766758eca7ca75e968bc15da58f760d7a51a364fc1a",
+      "after_sha256": "cff5f825cedc6f9430a71a64d6b66a74dabe00c832f0e016ef1970a34c532df6",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/SP_p3/p3.ini",
+      "before_sha256": "0eafa370d76b5b4fb33f510aa711bc7557d0f0278e9587a1e629b4190f9a9bf4",
+      "after_sha256": "e34be17f76a4f7cd13103b3565c048ba41aea15e986a61bccfa44477048381ad",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/UK_p3/p3.ini",
+      "before_sha256": "fce91edccc5092b5d16c818e153cbcdaabc0070f5f16505706997ce5e3be33e2",
+      "after_sha256": "4c885d99e21ca9abec30b302c57ab4d54c1b2fed4f4716b75f3fa03c146240d7",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/US_p3/p3.ini",
+      "before_sha256": "3a14a280ac43959f148088d3da86dc25bc825fb1da3101f9a797ad1b5b532617",
+      "after_sha256": "3754ef1d4d0adc1a0f5efea58184f033a51fc82cfb3d43554bf8effad8082d22",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1600",
+          "after": "19600,oil=11200",
+          "line": 22,
+          "before_line": "\tprice: 2800,oil=1600\r\n",
+          "after_line": "\tprice: 19600,oil=11200\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/p8/p8.ini",
+      "before_sha256": "72193de4ef4a5111327f6060a37ce2f6b5c3e8e7ed6ddf640ea2af1681078509",
+      "after_sha256": "5b0488dacf911610e51e745bb6a7b2113a8191b09094b20d801ddb6b2f54d76b",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "4250,oil=2833",
+          "after": "29750,oil=19831",
+          "line": 11,
+          "before_line": "\tprice: 4250,oil=2833\r\n",
+          "after_line": "\tprice: 29750,oil=19831\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/antisub aircraft/s3 viking/s3.ini",
+      "before_sha256": "d87a0d1fd95bb2744934897ef2cc9daed9eb1119fba61e1770fff592847b62d2",
+      "after_sha256": "055dacd4fa8c11c38aa1eaa5b5af608aa962388d9cbc35032d5ff51d2e44427d",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "1400,oil=933",
+          "after": "9800,oil=6531",
+          "line": 11,
+          "before_line": "\tprice: 1400,oil=933\r\n",
+          "after_line": "\tprice: 9800,oil=6531\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/interceptor/mig_31k/mig31k_.ini",
+      "before_sha256": "65c71190d7c74de74c69e5d5b19ff61105da41f875a8abc8357de0d38e3182b7",
+      "after_sha256": "879cea7a0a129d221b6f0cc0834a2dda3fad83209b9fbf9a7f249fa508f825c2",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "4250,oil=2490",
+          "after": "29750,oil=17430",
+          "line": 11,
+          "before_line": "\tprice: 4250,oil=2490\r\n",
+          "after_line": "\tprice: 29750,oil=17430\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/spyplane/SR71/sr71.ini",
+      "before_sha256": "0ea0f99359ae515549404c05e72c045f761b65a825884efc3f55576f61cbc288",
+      "after_sha256": "63c1b6cc6bc3c22370142b3cb782ff667ee9814d45f2178398e13541ecb56f52",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "4900,oil=3000",
+          "after": "34300,oil=21000",
+          "line": 11,
+          "before_line": "\tprice: 4900,oil=3000\r\n",
+          "after_line": "\tprice: 34300,oil=21000\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/spyplane/U2/u2.ini",
+      "before_sha256": "c8b42b23a395541a10ea529baa7b75d8429e45d31b19bbce6cd76f41c39629a2",
+      "after_sha256": "4f2a77e6052505d426d6b27fc9b3247e5028dd0ed66b89a78d1442b447cf3c87",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2600,oil=1700",
+          "after": "18200,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 2600,oil=1700\r\n",
+          "after_line": "\tprice: 18200,oil=11900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/spyplane/m55/m55.ini",
+      "before_sha256": "ea54a91d78b488d4fdbd1e33120ed853745766938e6d31918146e26bab9e9ccc",
+      "after_sha256": "78119716383080f3f49d36520b6ccbde3999d4aa489273bf6aa1a764b9f7b684",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2600,oil=1700",
+          "after": "18200,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 2600,oil=1700\r\n",
+          "after_line": "\tprice: 18200,oil=11900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/CH_j20/j20.ini",
+      "before_sha256": "63ebdb1ac87a5f0e0387da1769477516321c46bf3e0a9dae0cc5f579763bb6f7",
+      "after_sha256": "2df166e5a73c13f6ac2e72ec7048d695c6203dc6d10d72a67a6cc65394eb2099",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1800",
+          "after": "21000,oil=12600",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1800\r\n",
+          "after_line": "\tprice: 21000,oil=12600\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/IS_F-35I Adir/f35.ini",
+      "before_sha256": "27d39e50434ecf09705840be2f45100b60ccea49882516037a5cb8446fd1e1d7",
+      "after_sha256": "bd6f4120edd3d0bab21daa32f95fac9ba47524add7ec3df797816600a8d727df",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2150,oil=1433",
+          "after": "15050,oil=10031",
+          "line": 11,
+          "before_line": "\tprice: 2150,oil=1433\r\n",
+          "after_line": "\tprice: 15050,oil=10031\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/RU_su57/pak_fa.ini",
+      "before_sha256": "6a9c2d79f1bc551c0edc4c541ef344de1c4b556101e0ee4b1ad5b512c58b79c4",
+      "after_sha256": "6e05cd5dee7adfe2a082e06871e393cbc0d1f3297255480b56b6b7d813621ea3",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2600,oil=1500",
+          "after": "18200,oil=10500",
+          "line": 11,
+          "before_line": "\tprice: 2600,oil=1500\r\n",
+          "after_line": "\tprice: 18200,oil=10500\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/RU_su57/su57.ini",
+      "before_sha256": "4c89b075fe0a60030c8e14a4fb4a9ff633598616ec107d6275f14d3fb7deac0b",
+      "after_sha256": "b8a2806ae6eeb3a5b1042dd3b9f71074095a7989e0f04b202b16c121d25e0935",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1800",
+          "after": "21000,oil=12600",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1800\r\n",
+          "after_line": "\tprice: 21000,oil=12600\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/RU_su75/su75.ini",
+      "before_sha256": "c1ded5ae31607e4de8b2f7482813c5d1a0c71142c8e6b08f4aacea489d7ca1cf",
+      "after_sha256": "16f4d85a6ee14502bf16ba1cd19648ed5b91e464e1cc432e1e50f012fa681480",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2150,oil=1550",
+          "after": "15050,oil=10850",
+          "line": 11,
+          "before_line": "\tprice: 2150,oil=1550\r\n",
+          "after_line": "\tprice: 15050,oil=10850\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/US_b2/b2.ini",
+      "before_sha256": "024d3f499f0cb641b1585db8fcc082afbe375f2f0327407f145730988f162f74",
+      "after_sha256": "241f2ce9ecac42a9c660ede57fff03f5692c63090e23e2a8d6d5b45f6f68ac91",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "4050,oil=2700",
+          "after": "28350,oil=18900",
+          "line": 11,
+          "before_line": "\tprice: 4050,oil=2700\r\n",
+          "after_line": "\tprice: 28350,oil=18900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/US_f22/f22.ini",
+      "before_sha256": "c5e2a67ad6b69c36f763e6d4dea99fda7d070773795c301780dec3aaf5eec105",
+      "after_sha256": "fc7184dac69f60c34b68409c9cfa5cfe9d813420416cf317e81e5ece71b25d6c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1800",
+          "after": "21000,oil=12600",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1800\r\n",
+          "after_line": "\tprice: 21000,oil=12600\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/US_f35A/f35a.ini",
+      "before_sha256": "23392c7d056dd2e5add04c6799b0df35036d9da70774ee4491f6781d29bfeb0b",
+      "after_sha256": "6a816140afb757e4e3fa19f252516e7c22c1a7eaed1124780f91ddbb45b908a5",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2350,oil=1666",
+          "after": "16450,oil=11662",
+          "line": 11,
+          "before_line": "\tprice: 2350,oil=1666\r\n",
+          "after_line": "\tprice: 16450,oil=11662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/US_f35B/f35b.ini",
+      "before_sha256": "6550039d3249fbcc85718ba59ff4fa06cf3ebf06d99a217bb812094f82763348",
+      "after_sha256": "332443a885799625527cf87a18bfd913e35a244f91d465e7b876f761b69cb451",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2350,oil=1666",
+          "after": "16450,oil=11662",
+          "line": 12,
+          "before_line": "\tprice: 2350,oil=1666\r\n",
+          "after_line": "\tprice: 16450,oil=11662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/US_f35c/f35c.ini",
+      "before_sha256": "0d27f33467226206876932c9da9d532be660100bf3e23d3c0f63ff5faa3b99c0",
+      "after_sha256": "678aebccf3e2aff82e7691125b7bcd8a7a781a12821a940ccd3adf7542a7b01a",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2350,oil=1666",
+          "after": "16450,oil=11662",
+          "line": 11,
+          "before_line": "\tprice: 2350,oil=1666\r\n",
+          "after_line": "\tprice: 16450,oil=11662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/stealth/US_yf22/yf22.ini",
+      "before_sha256": "2c80d169a03da1fa0e1dfc2d8545269bb61e8251d97304173146e750d1131274",
+      "after_sha256": "a332ae697649424ce41692e8e5a4af2fc8adfcf68a800b57dc00cb595aa5eaf6",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2800,oil=1700",
+          "after": "19600,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 2800,oil=1700\r\n",
+          "after_line": "\tprice: 19600,oil=11900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/Tu160/tu160.ini",
+      "before_sha256": "8c903a250330116912de15b11bf293d2ffb4d7a2b06535c7e47aa1cb5bad56b9",
+      "after_sha256": "32674c7dac6930acc2cf5babc702500cb216748a8caae1d8465ca3c893ed8086",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "5000,oil=3200",
+          "after": "35000,oil=22400",
+          "line": 11,
+          "before_line": "\tprice: 5000,oil=3200\r\n",
+          "after_line": "\tprice: 35000,oil=22400\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/Xian H6/tu16.ini",
+      "before_sha256": "37208a28aaaf10f5d08d923d1d60654b1e6f6fa3a99141e45076d68c4c375994",
+      "after_sha256": "470b9a6c84b02c5af871aa68098194d7f68e2d148137112a46cf71ac877836a9",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3050,oil=2033",
+          "after": "21350,oil=14231",
+          "line": 11,
+          "before_line": "\tprice: 3050,oil=2033\r\n",
+          "after_line": "\tprice: 21350,oil=14231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/b1b/b1b.ini",
+      "before_sha256": "c0a37e3f417869cc899b58f8bdfa6439bf108e511f72fb05c47656fc71ee33a9",
+      "after_sha256": "1fd83a45393f3b95d3c78315031a5bc4a3a3c789ee8b34d3241d8eaa66b38503",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "5000,oil=3200",
+          "after": "35000,oil=22400",
+          "line": 11,
+          "before_line": "\tprice: 5000,oil=3200\r\n",
+          "after_line": "\tprice: 35000,oil=22400\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/b52/b52.ini",
+      "before_sha256": "1630e10a975b5642316e3f05fd061dfcc6a7d8f5efc9942b5ac7c38f2d566cf5",
+      "after_sha256": "77267acdddcc89f1c81d90cbfc125ed8b9d76eb3d34c37a6f0f736d57bb5c523",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3050,oil=2033",
+          "after": "21350,oil=14231",
+          "line": 11,
+          "before_line": "\tprice: 3050,oil=2033\r\n",
+          "after_line": "\tprice: 21350,oil=14231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/tu22/tu22.ini",
+      "before_sha256": "61e3ef08083954c1e1bf3da3b8c69f86e1b2beb9d75be07f7a7dcd72af7fbec9",
+      "after_sha256": "8089bda966d630960579fc92598e72fcaaf803864fcc65d9a3866e0b7da19bbc",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "6050,oil=3700",
+          "after": "42350,oil=25900",
+          "line": 11,
+          "before_line": "\tprice: 6050,oil=3700\r\n",
+          "after_line": "\tprice: 42350,oil=25900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/tu95/tu142.ini",
+      "before_sha256": "f1dc66c12ae8f5d61593d877c3ddc81d08d09144fdb8c37ace44bb3da8b5e73a",
+      "after_sha256": "ce835a602464a2b9df6a2ada4e406e68a18203c2bbc4fb52cff7649d79c70a09",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "4250,oil=2833",
+          "after": "29750,oil=19831",
+          "line": 15,
+          "before_line": "\tprice: 4250,oil=2833\r\n",
+          "after_line": "\tprice: 29750,oil=19831\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/strategic bombers/tu95/tu95.ini",
+      "before_sha256": "ae08770b72fb65e9e86d4c77207e8e4dccbacb734c39e4f03542436e6ffc0701",
+      "after_sha256": "0c4099fc5f2565d929cb1e2f0fc58c42f177d8de7ad958e3a3270c482db3364a",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3050,oil=2033",
+          "after": "21350,oil=14231",
+          "line": 15,
+          "before_line": "\tprice: 3050,oil=2033\r\n",
+          "after_line": "\tprice: 21350,oil=14231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/tankers/0_tankerplanebase/kc130base.template",
+      "before_sha256": "df15ea2a605017f811b9445cda1319800aa3f423efe10d1c1679f06cff003039",
+      "after_sha256": "9f00f67741c6f40ed57b48c816024de114ac4fe6892cacb4e73b29370645808c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2100,oil=1100",
+          "after": "14700,oil=7700",
+          "line": 11,
+          "before_line": "\tprice: 2100,oil=1100\r\n",
+          "after_line": "\tprice: 14700,oil=7700\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/tankers/CH_hy_6/CH_hy_6.ini",
+      "before_sha256": "8f9d158c2ed1aeeaef5af807fde310f1dd5e8c6f5c2e9eb14f3dfd370718e9d6",
+      "after_sha256": "ce2f1d22b811f8774c70a0417340e4ad7f768645fcaa92a603345ff1a33070e9",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "2400,oil=1400",
+          "after": "16800,oil=9800",
+          "line": 11,
+          "before_line": "\tprice: 2400,oil=1400\r\n",
+          "after_line": "\tprice: 16800,oil=9800\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/tankers/CH_yu20/CH_yu20.ini",
+      "before_sha256": "65da94db2dbac4a076999f8aeaef646199077dd79bf46d46c55115ebe42ce374",
+      "after_sha256": "ffd98be95bdb5dcaaf9f624d0afca9a132c256af41be3d77e585e27699bee738",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1700",
+          "after": "21000,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1700\r\n",
+          "after_line": "\tprice: 21000,oil=11900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/tankers/IND_il78/il78ind.ini",
+      "before_sha256": "1330dc34319c857ed5add5bda468a9b24a807b88233fb775ebec21dc8448c40e",
+      "after_sha256": "898b36b11b29f45286f01e1ea2fc937191c8cf51d384fa6319e508c60bbca24f",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1700",
+          "after": "21000,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1700\r\n",
+          "after_line": "\tprice: 21000,oil=11900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/tankers/KA_6D/KA_6D.ini",
+      "before_sha256": "5326f026de50e1d00d4d9f6b3a230e2be52ffb083c6a7fd1adaaec35d00c17ab",
+      "after_sha256": "5813c68247c68e020bb688046c76a1d418545c5ed30cd4ec4eb931fd39d6734a",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1700",
+          "after": "21000,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1700\r\n",
+          "after_line": "\tprice: 21000,oil=11900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/tankers/RU_il78/il78ru.ini",
+      "before_sha256": "64295a4728e10506adc1faafe4b7e0eb0d887546138074f6f2132cfb4a8d74c9",
+      "after_sha256": "14c2684d1d635b5732dec17c4ceb20d95f08d9f11fd928678430fe1b94e700ad",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1700",
+          "after": "21000,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1700\r\n",
+          "after_line": "\tprice: 21000,oil=11900\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/tankers/US_kc135/k135.ini",
+      "before_sha256": "048612b2b7865f6d027c9fa1bbe1c05ff523f56b131638393c8c8a8489cb134c",
+      "after_sha256": "3a966a19acd87ede6c6ce9459c186432e87a6b6a276e2393e07817e473910471",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "3000,oil=1700",
+          "after": "21000,oil=11900",
+          "line": 11,
+          "before_line": "\tprice: 3000,oil=1700\r\n",
+          "after_line": "\tprice: 21000,oil=11900\r\n"
+        }
+      ]
+    }
+  ],
+  "effective_prices": [
+    {
+      "id": "e2us",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1000",
+      "after": "10500,oil=7000"
+    },
+    {
+      "id": "berieva50",
+      "section": "core",
+      "key": "price",
+      "before": "2500,oil=1666",
+      "after": "17500,oil=11662"
+    },
+    {
+      "id": "kj2000",
+      "section": "core",
+      "key": "price",
+      "before": "2500,oil=1666",
+      "after": "17500,oil=11662"
+    },
+    {
+      "id": "e3sentryus",
+      "section": "core",
+      "key": "price",
+      "before": "2500,oil=1666",
+      "after": "17500,oil=11662"
+    },
+    {
+      "id": "kj600",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1000",
+      "after": "10500,oil=7000"
+    },
+    {
+      "id": "kj500ch",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1000",
+      "after": "10500,oil=7000"
+    },
+    {
+      "id": "e7a",
+      "section": "core",
+      "key": "price",
+      "before": "2500,oil=1666",
+      "after": "17500,oil=11662"
+    },
+    {
+      "id": "f14irn",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f14irnfast",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f14us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f14usfast",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f14usfastguided",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f14usfastbomb",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f14bombus",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f14guidedus",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f15jpn",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f15is",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "f15stolmtd_us",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1500",
+      "after": "16800,oil=10500"
+    },
+    {
+      "id": "sukhoi27ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "sukhoi27rucobra",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "sukhoi37ru",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1640",
+      "after": "19600,oil=11480"
+    },
+    {
+      "id": "sukhoi47ru",
+      "section": "core",
+      "key": "price",
+      "before": "2300,oil=1500",
+      "after": "16100,oil=10500"
+    },
+    {
+      "id": "sukhoi35ru",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "sukhoi35airtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "sukhoi35rocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "sukhoi35antiradru",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "sukhoi35antishipru",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "sukhoi35sru",
+      "section": "core",
+      "key": "price",
+      "before": "2250,oil=1490",
+      "after": "15750,oil=10430"
+    },
+    {
+      "id": "sukhoi35sairtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "2250,oil=1490",
+      "after": "15750,oil=10430"
+    },
+    {
+      "id": "sukhoi35srocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "2250,oil=1490",
+      "after": "15750,oil=10430"
+    },
+    {
+      "id": "sukhoi35santiradru",
+      "section": "core",
+      "key": "price",
+      "before": "2250,oil=1490",
+      "after": "15750,oil=10430"
+    },
+    {
+      "id": "sukhoi35santishipru",
+      "section": "core",
+      "key": "price",
+      "before": "2250,oil=1490",
+      "after": "15750,oil=10430"
+    },
+    {
+      "id": "sukhoi27ukr",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "j11ch",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "y_20",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "y_20landed",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "an12ch",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "a400fr",
+      "section": "core",
+      "key": "price",
+      "before": "1900,oil=1300",
+      "after": "13300,oil=9100"
+    },
+    {
+      "id": "a400gr",
+      "section": "core",
+      "key": "price",
+      "before": "1900,oil=1300",
+      "after": "13300,oil=9100"
+    },
+    {
+      "id": "a400sp",
+      "section": "core",
+      "key": "price",
+      "before": "1900,oil=1300",
+      "after": "13300,oil=9100"
+    },
+    {
+      "id": "a400tk",
+      "section": "core",
+      "key": "price",
+      "before": "1900,oil=1300",
+      "after": "13300,oil=9100"
+    },
+    {
+      "id": "a400uk",
+      "section": "core",
+      "key": "price",
+      "before": "1900,oil=1300",
+      "after": "13300,oil=9100"
+    },
+    {
+      "id": "c17us",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "c17uk",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "c5us",
+      "section": "core",
+      "key": "price",
+      "before": "3300,oil=2100",
+      "after": "23100,oil=14700"
+    },
+    {
+      "id": "an12ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "an12ukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130aus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130cn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130fr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130gr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130irn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130is",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130jpn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130pn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130rok",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130sp",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130uk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "c130vn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "il76grey",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "il76",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "f15use",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15harpoonus",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15ise",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15airtoairis",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15harpoonis",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15maverickis",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15rok",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15airtoairrok",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15harpoonrok",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "f15maverickrok",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "xianjh7guidedch",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "j10rocketsch",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "xianjh7",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "a10us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "a10guidedus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "a10maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "a10rocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "a10napalmus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "a37b",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "6650,oil=4431"
+    },
+    {
+      "id": "amxbr",
+      "section": "core",
+      "key": "price",
+      "before": "1020,oil=1200",
+      "after": "7140,oil=8400"
+    },
+    {
+      "id": "amxrocketsbr",
+      "section": "core",
+      "key": "price",
+      "before": "1020,oil=1200",
+      "after": "7140,oil=8400"
+    },
+    {
+      "id": "supertucanoph",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "supertucanobr",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "f111",
+      "section": "core",
+      "key": "price",
+      "before": "3420,oil=1433",
+      "after": "23940,oil=10031"
+    },
+    {
+      "id": "f111fast",
+      "section": "core",
+      "key": "price",
+      "before": "3420,oil=1433",
+      "after": "23940,oil=10031"
+    },
+    {
+      "id": "f111coldwar",
+      "section": "core",
+      "key": "price",
+      "before": "3420,oil=1433",
+      "after": "23940,oil=10031"
+    },
+    {
+      "id": "f111fastcoldwar",
+      "section": "core",
+      "key": "price",
+      "before": "3420,oil=1433",
+      "after": "23940,oil=10031"
+    },
+    {
+      "id": "f117us",
+      "section": "core",
+      "key": "price",
+      "before": "2600,oil=1600",
+      "after": "18200,oil=11200"
+    },
+    {
+      "id": "ia58",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "j16",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "j16airtoairch",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "j16harpoonch",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "j16maverickch",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "su24ru",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "s24fastru",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "su24ukr",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "s24fastukr",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1600",
+      "after": "16800,oil=11200"
+    },
+    {
+      "id": "su25ukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25rocketsukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25shrikeukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25guidedukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25napalmukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25rocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25shrikeru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25guidedru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25kru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su25napalmru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "su34ru",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "su34airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "su34harpoonus",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "su34maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "2450,oil=1633",
+      "after": "17150,oil=11431"
+    },
+    {
+      "id": "su34mru",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1723",
+      "after": "19600,oil=12061"
+    },
+    {
+      "id": "su34mairtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1723",
+      "after": "19600,oil=12061"
+    },
+    {
+      "id": "su34mharpoonus",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1723",
+      "after": "19600,oil=12061"
+    },
+    {
+      "id": "su34mmaverickus",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1723",
+      "after": "19600,oil=12061"
+    },
+    {
+      "id": "su34mrocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1723",
+      "after": "19600,oil=12061"
+    },
+    {
+      "id": "su34guidedru",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1723",
+      "after": "19600,oil=12061"
+    },
+    {
+      "id": "tornadoadv",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "tornadoadvfast",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "tornadogr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "tornadogrfast",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "tornadoita",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "tornadoitafast",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ea18ggrowler",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ea18ggrowlerreload",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ea6prowler",
+      "section": "core",
+      "key": "price",
+      "before": "1300,oil=866",
+      "after": "9100,oil=6062"
+    },
+    {
+      "id": "ea6prowlerreload",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=866",
+      "after": "11550,oil=6062"
+    },
+    {
+      "id": "a4ar",
+      "section": "core",
+      "key": "price",
+      "before": "1000,oil=666",
+      "after": "7000,oil=4662"
+    },
+    {
+      "id": "a4br",
+      "section": "core",
+      "key": "price",
+      "before": "1000,oil=666",
+      "after": "7000,oil=4662"
+    },
+    {
+      "id": "f16rok",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16airtoairrok",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16maverickrok",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16shrikerok",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16ukr",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16airtoairukr",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16maverickukr",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16shrikeukr",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16vn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16airtoairvn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16maverickvn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16shrikevn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16is",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16airtoairis",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16maverickis",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16shrikeis",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16xlus",
+      "section": "core",
+      "key": "price",
+      "before": "1750,oil=1533",
+      "after": "12250,oil=10731"
+    },
+    {
+      "id": "f16xlairtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1750,oil=1533",
+      "after": "12250,oil=10731"
+    },
+    {
+      "id": "f16jpn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16airtoairjpn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16maverickjpn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f16shrikejpn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f5br",
+      "section": "core",
+      "key": "price",
+      "before": "900,oil=1033",
+      "after": "6300,oil=7231"
+    },
+    {
+      "id": "f5brrockets",
+      "section": "core",
+      "key": "price",
+      "before": "900,oil=1033",
+      "after": "6300,oil=7231"
+    },
+    {
+      "id": "fa50ph",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "mirage2000cfr",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1033",
+      "after": "10500,oil=7231"
+    },
+    {
+      "id": "mirage2000frairtoair",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1033",
+      "after": "10500,oil=7231"
+    },
+    {
+      "id": "mirage2000frexocet",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1033",
+      "after": "10500,oil=7231"
+    },
+    {
+      "id": "sukhoi30ind",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "sukhoi30vn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofightergr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherairtoairgr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherharpoongr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigthermaverickgr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofighterita",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherairtoairita",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherharpoonita",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigthermaverickita",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofightersp",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherairtoairsp",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherharpoonsp",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigthermavericksp",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofighteruk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherairtoairuk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigtherharpoonuk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "eurofigthermaverickuk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "f4irn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4airtoairirn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4maverickirn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4shrikeirn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4jpn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4airtoairjpn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4maverickjpn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4shrikejpn",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4tk",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4airtoairtk",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4mavericktk",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "f4shriketk",
+      "section": "core",
+      "key": "price",
+      "before": "1150,oil=766",
+      "after": "8050,oil=5362"
+    },
+    {
+      "id": "j10",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "j10airtoairch",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "j10harpoonch",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "j10shrikech",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "jas39",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1050",
+      "after": "10500,oil=7350"
+    },
+    {
+      "id": "jas39airtoair",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1050",
+      "after": "10500,oil=7350"
+    },
+    {
+      "id": "jas39harpoon",
+      "section": "core",
+      "key": "price",
+      "before": "1500,oil=1050",
+      "after": "10500,oil=7350"
+    },
+    {
+      "id": "mig17soviet",
+      "section": "core",
+      "key": "price",
+      "before": "600,oil=400",
+      "after": "4200,oil=2800"
+    },
+    {
+      "id": "mig21dprk",
+      "section": "core",
+      "key": "price",
+      "before": "1000,oil=666",
+      "after": "7000,oil=4662"
+    },
+    {
+      "id": "mig21sy",
+      "section": "core",
+      "key": "price",
+      "before": "1000,oil=666",
+      "after": "7000,oil=4662"
+    },
+    {
+      "id": "mig21soviet",
+      "section": "core",
+      "key": "price",
+      "before": "1000,oil=666",
+      "after": "7000,oil=4662"
+    },
+    {
+      "id": "mig29dprk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29airtoairdprk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29rocketsdprk",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29irn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29airtoairirn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29rocketsirn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29pn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29airtoairpn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29rocketspn",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29airtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29rocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29sy",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29airtoairsy",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29rocketssy",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29ukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29airtoairukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29rocketsukr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "rafaleind",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=900",
+      "after": "9450,oil=6300"
+    },
+    {
+      "id": "rafaleairtoairind",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=900",
+      "after": "9450,oil=6300"
+    },
+    {
+      "id": "rafaleharpoonind",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=900",
+      "after": "9450,oil=6300"
+    },
+    {
+      "id": "rafalemaverickind",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=900",
+      "after": "9450,oil=6300"
+    },
+    {
+      "id": "rafaleshrikeind",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=900",
+      "after": "9450,oil=6300"
+    },
+    {
+      "id": "shenyangj15",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "shenyangj15airtoairch",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "shenyangj15rocketsch",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "shenyangj15antiradch",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "shenyangj15antishipch",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "sukhoi33ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "sukhoi33airtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "sukhoi33rocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "sukhoi33antiradru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "sukhoi33antishipru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "av8itavtol",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1433",
+      "after": "15050,oil=10031"
+    },
+    {
+      "id": "av8ita",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1433",
+      "after": "15050,oil=10031"
+    },
+    {
+      "id": "av8spvtol",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1433",
+      "after": "15050,oil=10031"
+    },
+    {
+      "id": "av8sp",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1433",
+      "after": "15050,oil=10031"
+    },
+    {
+      "id": "av8spcarrier",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1433",
+      "after": "15050,oil=10031"
+    },
+    {
+      "id": "av8uscarrier",
+      "section": "core",
+      "key": "price",
+      "before": "1950,oil=1433",
+      "after": "13650,oil=10031"
+    },
+    {
+      "id": "av8usvtol",
+      "section": "core",
+      "key": "price",
+      "before": "1950,oil=1433",
+      "after": "13650,oil=10031"
+    },
+    {
+      "id": "av8us",
+      "section": "core",
+      "key": "price",
+      "before": "1950,oil=1433",
+      "after": "13650,oil=10031"
+    },
+    {
+      "id": "f18aus",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18airtoairaus",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18harpoonaus",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18maverickaus",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18shrikeaus",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18cn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f18airtoaircn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f18harpooncn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f18maverickcn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f18shrikecn",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "f18us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "f18airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "f18harpoonus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "f18maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "f18shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "f18uscarrier",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29ind",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29kru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29kairtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "mig29krocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "rafale",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "rafaleairtoairfr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "rafaleharpoonfr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "rafalemaverickfr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "rafaleshrikefr",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "rafalecarrier",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "f18sp",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18airtoairsp",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18harpoonsp",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18mavericksp",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "f18shrikesp",
+      "section": "core",
+      "key": "price",
+      "before": "1600,oil=1066",
+      "after": "11200,oil=7462"
+    },
+    {
+      "id": "ac130uus",
+      "section": "core",
+      "key": "price",
+      "before": "3500,oil=2333",
+      "after": "24500,oil=16331"
+    },
+    {
+      "id": "ac130aus",
+      "section": "core",
+      "key": "price",
+      "before": "2300,oil=1533",
+      "after": "16100,oil=10731"
+    },
+    {
+      "id": "p3arg",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1300",
+      "after": "16800,oil=9100"
+    },
+    {
+      "id": "p3argharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1300",
+      "after": "16800,oil=9100"
+    },
+    {
+      "id": "p3br",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3brharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3cn",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3cnharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3gr",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3grharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3irn",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3irnharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3jpn",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3jpnharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3rok",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3rokharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3sp",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3spharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3uk",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3ukharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3us",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p3usharpoon",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1600",
+      "after": "19600,oil=11200"
+    },
+    {
+      "id": "p8",
+      "section": "core",
+      "key": "price",
+      "before": "4250,oil=2833",
+      "after": "29750,oil=19831"
+    },
+    {
+      "id": "p8harpoon",
+      "section": "core",
+      "key": "price",
+      "before": "4250,oil=2833",
+      "after": "29750,oil=19831"
+    },
+    {
+      "id": "s3us",
+      "section": "core",
+      "key": "price",
+      "before": "1400,oil=933",
+      "after": "9800,oil=6531"
+    },
+    {
+      "id": "s3harpoonus",
+      "section": "core",
+      "key": "price",
+      "before": "1400,oil=933",
+      "after": "9800,oil=6531"
+    },
+    {
+      "id": "mig31k",
+      "section": "core",
+      "key": "price",
+      "before": "4250,oil=2490",
+      "after": "29750,oil=17430"
+    },
+    {
+      "id": "mig31k_airtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "4250,oil=2490",
+      "after": "29750,oil=17430"
+    },
+    {
+      "id": "mig31k_antiradru",
+      "section": "core",
+      "key": "price",
+      "before": "4250,oil=2490",
+      "after": "29750,oil=17430"
+    },
+    {
+      "id": "mig31k_hypersonicru",
+      "section": "core",
+      "key": "price",
+      "before": "4250,oil=2490",
+      "after": "29750,oil=17430"
+    },
+    {
+      "id": "sr71us",
+      "section": "core",
+      "key": "price",
+      "before": "4900,oil=3000",
+      "after": "34300,oil=21000"
+    },
+    {
+      "id": "sr71usslow",
+      "section": "core",
+      "key": "price",
+      "before": "4900,oil=3000",
+      "after": "34300,oil=21000"
+    },
+    {
+      "id": "u2us",
+      "section": "core",
+      "key": "price",
+      "before": "2600,oil=1700",
+      "after": "18200,oil=11900"
+    },
+    {
+      "id": "m55",
+      "section": "core",
+      "key": "price",
+      "before": "2600,oil=1700",
+      "after": "18200,oil=11900"
+    },
+    {
+      "id": "j20",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1800",
+      "after": "21000,oil=12600"
+    },
+    {
+      "id": "f35isvtol",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1433",
+      "after": "15050,oil=10031"
+    },
+    {
+      "id": "f35is",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1433",
+      "after": "15050,oil=10031"
+    },
+    {
+      "id": "pak_faru",
+      "section": "core",
+      "key": "price",
+      "before": "2600,oil=1500",
+      "after": "18200,oil=10500"
+    },
+    {
+      "id": "su57ru",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1800",
+      "after": "21000,oil=12600"
+    },
+    {
+      "id": "su75",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1550",
+      "after": "15050,oil=10850"
+    },
+    {
+      "id": "su75airtoair",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1550",
+      "after": "15050,oil=10850"
+    },
+    {
+      "id": "su75guided",
+      "section": "core",
+      "key": "price",
+      "before": "2150,oil=1550",
+      "after": "15050,oil=10850"
+    },
+    {
+      "id": "b2",
+      "section": "core",
+      "key": "price",
+      "before": "4050,oil=2700",
+      "after": "28350,oil=18900"
+    },
+    {
+      "id": "f22us",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1800",
+      "after": "21000,oil=12600"
+    },
+    {
+      "id": "f35aairtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35guidedus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35aus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35bairtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35bguidedus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35gbuusvtol",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35busgpbomb",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35busgpbombvtol",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35bshrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35us",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35usvtolata",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35usvtol",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35shrikeusvtol",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35cairtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35cguidedus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35cshrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35charpoonus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "f35cus",
+      "section": "core",
+      "key": "price",
+      "before": "2350,oil=1666",
+      "after": "16450,oil=11662"
+    },
+    {
+      "id": "yf22us",
+      "section": "core",
+      "key": "price",
+      "before": "2800,oil=1700",
+      "after": "19600,oil=11900"
+    },
+    {
+      "id": "tu160ru",
+      "section": "core",
+      "key": "price",
+      "before": "5000,oil=3200",
+      "after": "35000,oil=22400"
+    },
+    {
+      "id": "tu160rufast",
+      "section": "core",
+      "key": "price",
+      "before": "5000,oil=3200",
+      "after": "35000,oil=22400"
+    },
+    {
+      "id": "tu16",
+      "section": "core",
+      "key": "price",
+      "before": "3050,oil=2033",
+      "after": "21350,oil=14231"
+    },
+    {
+      "id": "tu16harpoon",
+      "section": "core",
+      "key": "price",
+      "before": "3050,oil=2033",
+      "after": "21350,oil=14231"
+    },
+    {
+      "id": "b1b",
+      "section": "core",
+      "key": "price",
+      "before": "5000,oil=3200",
+      "after": "35000,oil=22400"
+    },
+    {
+      "id": "b1bfast",
+      "section": "core",
+      "key": "price",
+      "before": "5000,oil=3200",
+      "after": "35000,oil=22400"
+    },
+    {
+      "id": "b52",
+      "section": "core",
+      "key": "price",
+      "before": "3050,oil=2033",
+      "after": "21350,oil=14231"
+    },
+    {
+      "id": "b52extra",
+      "section": "core",
+      "key": "price",
+      "before": "3050,oil=2033",
+      "after": "21350,oil=14231"
+    },
+    {
+      "id": "b52harpoon",
+      "section": "core",
+      "key": "price",
+      "before": "3050,oil=2033",
+      "after": "21350,oil=14231"
+    },
+    {
+      "id": "tu22ru",
+      "section": "core",
+      "key": "price",
+      "before": "6050,oil=3700",
+      "after": "42350,oil=25900"
+    },
+    {
+      "id": "tu22rufast",
+      "section": "core",
+      "key": "price",
+      "before": "6050,oil=3700",
+      "after": "42350,oil=25900"
+    },
+    {
+      "id": "tu22k",
+      "section": "core",
+      "key": "price",
+      "before": "6050,oil=3700",
+      "after": "42350,oil=25900"
+    },
+    {
+      "id": "tu22krufast",
+      "section": "core",
+      "key": "price",
+      "before": "6050,oil=3700",
+      "after": "42350,oil=25900"
+    },
+    {
+      "id": "tu142",
+      "section": "core",
+      "key": "price",
+      "before": "4250,oil=2833",
+      "after": "29750,oil=19831"
+    },
+    {
+      "id": "tu95",
+      "section": "core",
+      "key": "price",
+      "before": "3050,oil=2033",
+      "after": "21350,oil=14231"
+    },
+    {
+      "id": "hy_6",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1400",
+      "after": "16800,oil=9800"
+    },
+    {
+      "id": "hy_6arm",
+      "section": "core",
+      "key": "price",
+      "before": "2400,oil=1400",
+      "after": "16800,oil=9800"
+    },
+    {
+      "id": "yu20",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "yu20arm",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "il78ind",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "il78indarm",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "ka_6d",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "ka_6darm",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "il78ru",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "il78ruarm",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "kc135us",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "kc135usarm",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "kc130arg",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130argarm",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130fr",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130frarm",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130gr",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130grarm",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130jpn",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130jpnarm",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130uk",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "kc130ukarm",
+      "section": "core",
+      "key": "price",
+      "before": "2100,oil=1100",
+      "after": "14700,oil=7700"
+    },
+    {
+      "id": "ars_arg_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_arg_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_arg_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_arg_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_arg_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_arg_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_arg_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_arg_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_aus_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_aus_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_aus_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_aus_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_aus_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_aus_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_aus_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_aus_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_br_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_br_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_br_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_br_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_br_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_br_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_br_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_br_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ch_sukhoi27ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_ch_sukhoi27rucobra",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_ch_an12ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_ch_berieva50",
+      "section": "core",
+      "key": "price",
+      "before": "2500,oil=1666",
+      "after": "17500,oil=11662"
+    },
+    {
+      "id": "ars_ch_il78ru",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "ars_ch_il78ruarm",
+      "section": "core",
+      "key": "price",
+      "before": "3000,oil=1700",
+      "after": "21000,oil=11900"
+    },
+    {
+      "id": "ars_ch_mig29airtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_ch_mig29ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_ch_mig29rocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_ch_su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_ch_su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_ch_tu95",
+      "section": "core",
+      "key": "price",
+      "before": "3050,oil=2033",
+      "after": "21350,oil=14231"
+    },
+    {
+      "id": "ars_cn_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_cn_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_cn_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_cn_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_cn_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_cn_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_cn_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_cn_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_dprk_sukhoi27ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_dprk_sukhoi27rucobra",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_dprk_su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_dprk_su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_fr_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_fr_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_fr_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_fr_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_fr_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_fr_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_fr_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_fr_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_gr_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_gr_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_gr_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_gr_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_gr_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_gr_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_gr_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_gr_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ind_sukhoi27ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_ind_sukhoi27rucobra",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_ind_an12ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_ind_su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_ind_su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_irn_sukhoi27ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_irn_sukhoi27rucobra",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_irn_an12ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_irn_su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_irn_su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_is_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_is_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_is_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_is_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_is_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_is_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_is_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_is_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ita_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_ita_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_ita_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_ita_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_ita_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ita_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ita_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ita_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_jpn_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_jpn_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_jpn_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_jpn_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_jpn_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_jpn_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_jpn_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_jpn_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ph_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_ph_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_ph_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_ph_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_ph_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ph_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ph_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ph_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_pn_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_pn_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_pn_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_pn_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_rok_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_rok_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_rok_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_rok_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_rok_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_rok_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_rok_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_rok_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_sp_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_sp_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_sp_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_sp_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_sp_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_sp_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_sp_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_sp_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_sy_sukhoi27ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_sy_sukhoi27rucobra",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_sy_an12ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_sy_su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_sy_su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_tk_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_tk_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_tk_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_tk_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_uk_a10arocketsus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_uk_a10aus",
+      "section": "core",
+      "key": "price",
+      "before": "1250,oil=833",
+      "after": "8750,oil=5831"
+    },
+    {
+      "id": "ars_uk_c130us",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_uk_f15us",
+      "section": "core",
+      "key": "price",
+      "before": "2050,oil=1366",
+      "after": "14350,oil=9562"
+    },
+    {
+      "id": "ars_uk_f16airtoairus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_uk_f16maverickus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_uk_f16shrikeus",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_uk_f16us",
+      "section": "core",
+      "key": "price",
+      "before": "1550,oil=1033",
+      "after": "10850,oil=7231"
+    },
+    {
+      "id": "ars_ukr_su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_ukr_su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_vn_sukhoi27ru",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_vn_sukhoi27rucobra",
+      "section": "core",
+      "key": "price",
+      "before": "1850,oil=1250",
+      "after": "12950,oil=8750"
+    },
+    {
+      "id": "ars_vn_an12ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_vn_mig29airtoairru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_vn_mig29ru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_vn_mig29rocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1650,oil=1100",
+      "after": "11550,oil=7700"
+    },
+    {
+      "id": "ars_vn_su25aru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    },
+    {
+      "id": "ars_vn_su25arocketsru",
+      "section": "core",
+      "key": "price",
+      "before": "1350,oil=950",
+      "after": "9450,oil=6650"
+    }
+  ]
+}

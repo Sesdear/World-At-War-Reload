@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from arsenal_audit import ROOT, DOCS, BASE, Inventory, effective_overrides, inherited, unit_names
 from arsenal_textures import rgba
 from test_bmd_assets import pixels
-from modlib import arsenal_original_bytes
+from modlib import arsenal_original_bytes, aircraft_original_effective
 
 
 class ArsenalExpansion(unittest.TestCase):
@@ -26,7 +26,7 @@ class ArsenalExpansion(unittest.TestCase):
             if path.startswith(('Factions/', 'config/', 'generic/', 'choser/', 'common/', 'sounds/')) or path == 'all-units.template':
                 self.assertEqual(hashlib.sha256(arsenal_original_bytes(ROOT / path)).hexdigest(), digest, path)
         for name, old in self.before['unit_effective'].items():
-            self.assertEqual(effective_overrides(self.inv.data[name]), old, name)
+            self.assertEqual(effective_overrides(aircraft_original_effective(self.inv.data[name])), old, name)
         for producer, menu in self.before['menus'].items():
             self.assertTrue(set(menu) <= self.inv.menus[producer], producer)
 
