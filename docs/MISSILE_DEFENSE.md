@@ -91,3 +91,12 @@ These are actual native-engine attempts, not a mathematical simulation. Targets 
 The engine loads the final graphics and inherited definitions. This does not establish visual alignment, every team color, AI choices or multiplayer synchronization. Static regression checks cover all national definitions, while controlled behavioral trials use representative units of each tier and the RU radar.
 
 Still required: visible selected-circle inspection; queued Deploy/Undeploy at terrain/water/footprint edges for all platforms; capture and save/load during reload; ally-only and overlapping radar networks; real generator loss and battery recovery rather than direct net-resource changes; simultaneous first-shot RNG correlation; two-client deterministic replays, mass volleys and measured frame times at increasing densities up to 150000 units. No performance or desync guarantee is inferred from loading or these controlled trials.
+
+## Shared ground-system limit (December 2026 update)
+
+`BMD_TOTAL_LIMIT` is now **10 per owner**, including native factory queues.
+Every ground tier, national copy and deployed/mobile state shares `missileDefense`.
+Factory queues and ordinary-Patriot PAC-3 upgrade queues reserve the same slots;
+conversion of an already counted launcher retains one slot. Radars and ordinary AA
+are excluded. The existing naval retrofit remains unchanged.
+See [the update report](unit-update/README.md) for native-engine evidence and artwork.

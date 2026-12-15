@@ -54,7 +54,7 @@ class ArsenalExpansion(unittest.TestCase):
     def test_clone_overrides_cannot_change_combat_weapons_economy_or_ai(self):
         # This allowlist is independent of the generator's field constants.
         core_allowed = {'copyFrom', 'name', 'tags', 'displayText', 'displayText_ru'}
-        references = {'convertTo', 'ai_considerSameAsBuilding', 'unitShownInUI', 'textAddUnitName',
+        references = {'convertTo', 'guiBuildUnit', 'ai_considerSameAsBuilding', 'unitShownInUI', 'textAddUnitName',
                       'descriptionAddFromUnit', 'descriptionAddUnitStats', 'upgradedFrom', 'onCreateSpawnUnitOf',
                       'spawnUnits', 'produceUnits', 'attachments_addNewUnits', 'unitsSpawnedOnDeath'}
         images = {'image', 'image_wreak', 'image_turret', 'image_shadow', 'icon_zoomed_out', 'image_back',
@@ -71,7 +71,7 @@ class ArsenalExpansion(unittest.TestCase):
                     self.assertTrue(allowed, (row['id'], section, key))
             self.assertEqual(new.get('ai'), old.get('ai'), row['id'])
             for section, values in new.items():
-                for key in ('convertTo', 'attachments_addNewUnits'):
+                for key in ('convertTo', 'guiBuildUnit', 'attachments_addNewUnits'):
                     for target in unit_names(values.get(key, '')):
                         if target in self.inv.paths and '/0_Units ' in self.inv.paths[target]:
                             self.assertTrue(target.startswith('ars_' + row['nation'].lower() + '_'), (row['id'], target))

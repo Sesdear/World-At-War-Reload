@@ -1,0 +1,765 @@
+{
+  "engine": "Steam Rusted Warfare 1.15p9 build 28",
+  "suite": "tests/manual/LimitsElephantAcceptance.java",
+  "suite_sha256": "5518f837bb336322cbb1b8feee40533e9008d48ae5041e6de6524d6490e330d7",
+  "isolated_profile": true,
+  "third_party_mods_enabled": false,
+  "mode": "Controlled native engine unit updates, production queues and pathfinding; not a full visual/network match",
+  "passed": true,
+  "check_count": 186,
+  "checks": [
+    {
+      "name": "modern_factory_available_above_old_cap",
+      "passed": true
+    },
+    {
+      "name": "initial_count_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_1",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_2",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_3",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_4",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_5",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_6",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_7",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_8",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_9",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_10",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_11",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_12",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_13",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_14",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_15",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_16",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_17",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_18",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_19",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckeastkaki",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_suppliertruck_20",
+      "passed": true
+    },
+    {
+      "name": "twenty_first_blocked_across_factories_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "cancel_releases_reservation_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "independent_player_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "twenty_finished_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "destruction_releases_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "native_removal_releases_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "ground_air_independent_suppliertruck",
+      "passed": true
+    },
+    {
+      "name": "initial_count_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_1",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_2",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_3",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_4",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_5",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_6",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_7",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_8",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_9",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_10",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_11",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_12",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_13",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_14",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_15",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_16",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_17",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_18",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_19",
+      "passed": true
+    },
+    {
+      "name": "queue_available_RU_heloworker",
+      "passed": true
+    },
+    {
+      "name": "shared_queue_reservation_supplyhelo_20",
+      "passed": true
+    },
+    {
+      "name": "twenty_first_blocked_across_factories_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "cancel_releases_reservation_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "independent_player_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "twenty_finished_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "destruction_releases_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "native_removal_releases_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "ground_air_independent_supplyhelo",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "queue_available_supplytruckwestkaki",
+      "passed": true
+    },
+    {
+      "name": "queue_available_US_heloworker",
+      "passed": true
+    },
+    {
+      "name": "same_tick_twenty_ground_and_twenty_air",
+      "passed": true
+    },
+    {
+      "name": "same_tick_both_twenty_first_blocked",
+      "passed": true
+    },
+    {
+      "name": "twenty_ground_and_twenty_air_alive_together",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdS300V4",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_1",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdS300V4",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_2",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdS300V4",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_3",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdArrow2",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_4",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdArrow2",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_5",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdArrow2",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_6",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdArrow3",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_7",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdArrow3",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_8",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdArrow3",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_9",
+      "passed": true
+    },
+    {
+      "name": "queue_available_bmdArrow3",
+      "passed": true
+    },
+    {
+      "name": "bmd_mixed_tier_queue_10",
+      "passed": true
+    },
+    {
+      "name": "eleventh_bmd_blocked",
+      "passed": true
+    },
+    {
+      "name": "upgrade_blocked_at_ten",
+      "passed": true
+    },
+    {
+      "name": "radars_and_ordinary_aa_excluded",
+      "passed": true
+    },
+    {
+      "name": "ten_bmd_finished",
+      "passed": true
+    },
+    {
+      "name": "deploy_keeps_single_slot",
+      "passed": true
+    },
+    {
+      "name": "supported_state_keeps_single_slot",
+      "passed": true
+    },
+    {
+      "name": "autonomous_state_keeps_single_slot",
+      "passed": true
+    },
+    {
+      "name": "undeploy_keeps_single_slot",
+      "passed": true
+    },
+    {
+      "name": "bmd_disposal_frees_slot",
+      "passed": true
+    },
+    {
+      "name": "upgrade_enabled_at_nine",
+      "passed": true
+    },
+    {
+      "name": "upgrade_reserves_last_slot",
+      "passed": true
+    },
+    {
+      "name": "upgrade_replaces_reservation_once",
+      "passed": true
+    },
+    {
+      "name": "national_same_counter",
+      "passed": true
+    },
+    {
+      "name": "bmd_independent_players",
+      "passed": true
+    },
+    {
+      "name": "elephant_native_components",
+      "passed": true
+    },
+    {
+      "name": "idle_interpolates_trunk_and_ears",
+      "passed": true
+    },
+    {
+      "name": "walking_native_movement_and_interpolation",
+      "passed": true
+    },
+    {
+      "name": "riders_stay_with_platform_during_walk",
+      "passed": true
+    },
+    {
+      "name": "rider_actual_rifle_and_recoil_0",
+      "passed": true
+    },
+    {
+      "name": "rider_actual_rifle_and_recoil_1",
+      "passed": true
+    },
+    {
+      "name": "rider_actual_rifle_and_recoil_2",
+      "passed": true
+    },
+    {
+      "name": "shared_rifle_projectile",
+      "passed": true
+    },
+    {
+      "name": "elephant_death",
+      "passed": true
+    },
+    {
+      "name": "death_stops_looping_animation",
+      "passed": true
+    }
+  ],
+  "animation_evidence": [
+    "ELEPHANT walk=true poses=37 x=600.0->686.8561 animation=walk speed=1.0 movable=true waypoint=com.corrodinggames.rts.game.units.au@768398a2",
+    "ELEPHANT nativeIdlePoses=111 nativeWalkPoses=37 deathAnimation=fire"
+  ],
+  "simultaneous_supply_evidence": [
+    "TOGETHER trucks=20 helicopters=20 counted=20.0,20.0"
+  ],
+  "completion": "LIMITS ELEPHANT COMPLETE",
+  "temporary_log": "/tmp/rw-bmd-engine.EMd7re/probe.log"
+}

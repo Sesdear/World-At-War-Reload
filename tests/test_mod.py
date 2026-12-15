@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from modlib import (ROOT, AI_COUNTS, audit, conjunction, configs, expand, fields, globals_for,
                     modernization_manifest, modernization_original_bytes, snapshot,
-                    spotted_equivalence)
+                    spotted_equivalence, unit_update_original_bytes)
 
 
 class ModernizationManifestGuard(unittest.TestCase):
@@ -194,7 +194,8 @@ class ModRegression(unittest.TestCase):
                 original = modernization_original_bytes(path)
                 self.assertEqual(hashlib.sha256(original).hexdigest(),
                                  manifest['original_sha256'][row['file']])
-                self.assertEqual(path.read_bytes(), row['after_text'].encode('utf-8'))
+                self.assertEqual(unit_update_original_bytes(path, ROOT, path.read_bytes()),
+                                 row['after_text'].encode('utf-8'))
         for key in ('new_configs', 'new_assets', 'new_localization_configs'):
             self.assertTrue(manifest[key])
             self.assertTrue(all((ROOT / path).is_file() for path in manifest[key]), key)
