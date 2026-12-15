@@ -1,0 +1,36 @@
+{
+  "removed_files": [],
+  "changed_original_game_files": [],
+  "production_only_appendices": [
+    "Factions/0_Builds/2c_modern_factory/ARG_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/AUS_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/BR_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/IND_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/JPN_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/PH_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/ROK_ModernFactory.ini",
+    "Factions/0_Builds/2c_modern_factory/SY_ModernFactory.ini",
+    "Factions/0_Builds/4a_docks/drydock ARG/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock AUS/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock BR/BR_dock.ini",
+    "Factions/0_Builds/4a_docks/drydock CN/CN_dock.ini",
+    "Factions/0_Builds/4a_docks/drydock FR/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock GR/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock IS/IS_dock.ini",
+    "Factions/0_Builds/4a_docks/drydock ITA/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock JPN/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock PH/PH_dock.ini",
+    "Factions/0_Builds/4a_docks/drydock PN/PN_dock.ini",
+    "Factions/0_Builds/4a_docks/drydock ROK/ROK_dock.ini",
+    "Factions/0_Builds/4a_docks/drydock SP/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock TK/dock.ini",
+    "Factions/0_Builds/4a_docks/drydock UK/dock.ini"
+  ],
+  "changed_tooling_or_docs": [
+    "tools/modlib.py"
+  ],
+  "removed_units": [],
+  "changed_old_effective_configs": [],
+  "removed_build_options": {},
+  "added_ids": 1615
+}

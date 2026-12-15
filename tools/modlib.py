@@ -155,6 +155,16 @@ def modernization_manifest(root=ROOT):
             raise ValueError(f'Unsupported modernization fixture: {source}')
         result['changes'].extend(addition.get('changes', []))
         result['file_texts'].extend(addition.get('file_texts', []))
+    arsenal = fixture.parent / 'arsenal-additions.json'
+    if arsenal.is_file():
+        additions = json.loads(arsenal.read_text(encoding='utf-8'))
+        if additions.get('schema') != 1:
+            raise ValueError(f'Unsupported arsenal fixture: {arsenal}')
+        for key in ('new_configs', 'new_assets', 'new_localization_configs'):
+            for path in additions.get(key, []):
+                if not path.startswith('Factions/arsenal_expansion/') or '..' in Path(path).parts:
+                    raise ValueError(f'Invalid arsenal addition: {path}')
+                result[key].append(path)
     for key in ('new_configs', 'new_assets', 'new_localization_configs'):
         if len(result[key]) != len(set(result[key])):
             raise ValueError(f'Duplicate modernization {key}')
@@ -197,13 +207,39 @@ def modernization_manifest(root=ROOT):
     return result
 
 
+@lru_cache(None)
+def arsenal_production_additions(root=ROOT):
+    fixture = root / 'docs/arsenal_expansion/production-additions.json'
+    return json.loads(fixture.read_text()) if fixture.is_file() else []
+
+
+def arsenal_original_bytes(path, root=ROOT, content=None):
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    row = next((r for r in arsenal_production_additions(root) if r['file'] == rel), None)
+    if row is None:
+        return content
+    suffix = row['append_text'].encode('utf-8')
+    if not suffix or not content.endswith(suffix):
+        raise ValueError(f'{rel}: arsenal production appendix changed')
+    original = content[:-len(suffix)]
+    if hashlib.sha256(original).hexdigest() != row['original_sha256']:
+        raise ValueError(f'{rel}: original bytes before arsenal appendix changed')
+    parsed, malformed = entries(path, suffix)
+    allowed = {'name', 'pos', 'isLocked', 'isLockedMessage', 'isLockedMessage_ru'}
+    if malformed or any(not s.startswith('canBuild_arsenal_') or k not in allowed
+                        or (k == 'name' and not v.startswith('ars_')) for s, k, v, _ in parsed):
+        raise ValueError(f'{rel}: appendix contains a non-production change')
+    return original
+
+
 def modernization_original_bytes(path, root=ROOT, content=None):
     """Reverse only an exact reviewed file, verifying its pre-feature SHA256.
 
     A changed damage/range value, missing field, reordered line or unrelated
     addition fails here instead of being hidden by a broad baseline exemption.
     """
-    content = path.read_bytes() if content is None else content
+    content = arsenal_original_bytes(path, root, content)
     rel = path.relative_to(root).as_posix()
     manifest = modernization_manifest(root)
     row = next((row for row in manifest['file_texts'] if row['file'] == rel), None)

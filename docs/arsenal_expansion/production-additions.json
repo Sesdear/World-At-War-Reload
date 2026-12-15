@@ -1,0 +1,204 @@
+[
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/ARG_ModernFactory.ini",
+    "original_sha256": "e8b413616d17be42f0291b2accf34ac09bbaeca245d85adbbce879bef8d80168",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_ARG_bmdAegisAshoreKit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_ARG_bmdPatriotPAC3\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_ARG_bmdTHAAD\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_ARG_bmdAegisAshoreKit",
+      "ars_ARG_bmdPatriotPAC3",
+      "ars_ARG_bmdTHAAD"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/AUS_ModernFactory.ini",
+    "original_sha256": "60ca727bd79c32e707be2185a05ef22f898824fdda7cecdaaa0669b0cb3aca49",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_AUS_bmdAegisAshoreKit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_AUS_bmdPatriotPAC3\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_AUS_bmdTHAAD\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_AUS_bmdAegisAshoreKit",
+      "ars_AUS_bmdPatriotPAC3",
+      "ars_AUS_bmdTHAAD"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/BR_ModernFactory.ini",
+    "original_sha256": "75bb80206fc7870caef32a8115cff171b6f27d4b567346e7bb0878680ef5d3c1",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_BR_bmdAegisAshoreKit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_BR_bmdPatriotPAC3\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_BR_bmdTHAAD\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_BR_bmdAegisAshoreKit",
+      "ars_BR_bmdPatriotPAC3",
+      "ars_BR_bmdTHAAD"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/IND_ModernFactory.ini",
+    "original_sha256": "cdc606e159b7ce159e47e41dac1781e4bc868c1a5e702adfef64e3f70ce5a510",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_IND_bmdA135Kit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_IND_bmdS300V4\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_IND_bmdS400\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_4]\nname: ars_IND_bmdS500\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_IND_bmdA135Kit",
+      "ars_IND_bmdS300V4",
+      "ars_IND_bmdS400",
+      "ars_IND_bmdS500"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/JPN_ModernFactory.ini",
+    "original_sha256": "f467ab6f7bf3f4c6713d9ee814a023f32e25598dfc176cc37171a239f12b2099",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_JPN_bmdAegisAshoreKit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_JPN_bmdPatriotPAC3\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_JPN_bmdTHAAD\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_JPN_bmdAegisAshoreKit",
+      "ars_JPN_bmdPatriotPAC3",
+      "ars_JPN_bmdTHAAD"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/PH_ModernFactory.ini",
+    "original_sha256": "239c050b8af199931dad6a0a4e02d50708af5bb32817e9de42e1fb97943e4330",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_PH_bmdAegisAshoreKit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_PH_bmdPatriotPAC3\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_PH_bmdTHAAD\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_PH_bmdAegisAshoreKit",
+      "ars_PH_bmdPatriotPAC3",
+      "ars_PH_bmdTHAAD"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/ROK_ModernFactory.ini",
+    "original_sha256": "4a142ceaadbeb25711b9d0278bb6670208e54ffb3137999429dcd39f72b49861",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_ROK_bmdAegisAshoreKit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_ROK_bmdPatriotPAC3\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_ROK_bmdTHAAD\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_ROK_bmdAegisAshoreKit",
+      "ars_ROK_bmdPatriotPAC3",
+      "ars_ROK_bmdTHAAD"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/2c_modern_factory/SY_ModernFactory.ini",
+    "original_sha256": "34b089bfb09cb1d610ef02149ac50c247ad194d29ab5ce06d80277ba3018c7b1",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_SY_bmdA135Kit\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_2]\nname: ars_SY_bmdS300V4\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_3]\nname: ars_SY_bmdS400\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n\n[canBuild_arsenal_4]\nname: ars_SY_bmdS500\npos: 8\nisLocked: if numberOfUnitsInTeam(withTag='missileDefense',greaterThan=${BMD_TOTAL_LIMIT-1},incompleteBuildings=true)\nisLockedMessage: Missile defense limit reached\nisLockedMessage_ru: Достигнут лимит комплексов ПРО\n",
+    "options": [
+      "ars_SY_bmdA135Kit",
+      "ars_SY_bmdS300V4",
+      "ars_SY_bmdS400",
+      "ars_SY_bmdS500"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ARG/dock.ini",
+    "original_sha256": "a71734bad9fff87229267f963b547f445c3e6a5b84bc125b2a4cb3e50a6bd8d5",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_ARG_burkeclass\npos: 8\n",
+    "options": [
+      "ars_ARG_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock AUS/dock.ini",
+    "original_sha256": "ee33411f41d0ed97874b9006290640467116f232420209cbd5448f7ceb7e0d3b",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_AUS_burkeclass\npos: 8\n",
+    "options": [
+      "ars_AUS_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock BR/BR_dock.ini",
+    "original_sha256": "d5441c81f506510aaf7f84281ea63aa5aeb87b45430552cf1d8475ca3e084aaa",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_BR_burkeclass\npos: 8\n",
+    "options": [
+      "ars_BR_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock CN/CN_dock.ini",
+    "original_sha256": "82a84234c6ab9c4932193fba433f353ecde304d6cb547f62e204e2d248fc603d",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_CN_burkeclass\npos: 8\n",
+    "options": [
+      "ars_CN_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock FR/dock.ini",
+    "original_sha256": "5363ccdc83177f8fe0951e20bc77559180f5be6796dbfaeb4e6c48d387108572",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_FR_burkeclass\npos: 8\n",
+    "options": [
+      "ars_FR_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock GR/dock.ini",
+    "original_sha256": "c98ea455ba89bfd46687f89fc8cac9677bfa24e76a4664166d198d3764cf2024",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_GR_burkeclass\npos: 8\n",
+    "options": [
+      "ars_GR_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock IS/IS_dock.ini",
+    "original_sha256": "8ec856d7dfb5e57f8abe2a14090b7b648f9744ce10c2aa5b721d4f4c605dbaeb",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_IS_burkeclass\npos: 8\n",
+    "options": [
+      "ars_IS_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ITA/dock.ini",
+    "original_sha256": "2284fb4cb6d57c455e900975a9247de6ef99b4ee7676362de7a0c01f6c3520a2",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_ITA_burkeclass\npos: 8\n",
+    "options": [
+      "ars_ITA_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock JPN/dock.ini",
+    "original_sha256": "6f20050b9f49bf9bd78210c51bcce93e348e017ee59afd837b2bfdfc1adb16b9",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_JPN_burkeclass\npos: 8\n",
+    "options": [
+      "ars_JPN_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PH/PH_dock.ini",
+    "original_sha256": "202fb354ae5ded858534973381c646a363d31f84eca9be0e561fb5dd31350d8f",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_PH_burkeclass\npos: 8\n",
+    "options": [
+      "ars_PH_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock PN/PN_dock.ini",
+    "original_sha256": "ef80436c04523b65a5d9c9ca018d764ea58018cdbcf7bbcbf3854f4fb1d9cafa",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_PN_burkeclass\npos: 8\n",
+    "options": [
+      "ars_PN_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock ROK/ROK_dock.ini",
+    "original_sha256": "2616a28d27b2a63ef46a8aa1b564ead81db521086acdd12ca4f69643a52670c8",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_ROK_burkeclass\npos: 8\n",
+    "options": [
+      "ars_ROK_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock SP/dock.ini",
+    "original_sha256": "fa5b3470711f175171c245516b8ca75af6e25e5440f2e9c6c48fd96965ab7b54",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_SP_burkeclass\npos: 8\n",
+    "options": [
+      "ars_SP_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock TK/dock.ini",
+    "original_sha256": "c36eca281fbe5254fff11db20a8fde98ec2a153c1652a1827246a5aa5294c8da",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_TK_burkeclass\npos: 8\n",
+    "options": [
+      "ars_TK_burkeclass"
+    ]
+  },
+  {
+    "file": "Factions/0_Builds/4a_docks/drydock UK/dock.ini",
+    "original_sha256": "abc72d6d9edff36ff4bfcf3536c6ddb06a4fc18695dcd2299fabe60327285498",
+    "append_text": "\n[canBuild_arsenal_1]\nname: ars_UK_burkeclass\npos: 8\n",
+    "options": [
+      "ars_UK_burkeclass"
+    ]
+  }
+]
