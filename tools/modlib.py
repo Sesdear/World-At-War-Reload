@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import base64
+import gzip
 import json
 import re
 from collections import Counter
@@ -158,6 +159,196 @@ def unit_update_original_bytes(path, root=ROOT, content=None):
     return base64.b64decode(row['before_base64'], validate=True)
 
 
+_AIRCRAFT_BALANCE_HELPERS = {
+    'Factions/0_Neutral/harpoon/harpoon_air_fighter_600.ini': ('0.25', '210', '175'),
+    'Factions/0_Neutral/harpoon/harpoon_air_attacker_600.ini': ('1', '60', '50'),
+}
+
+
+def _aircraft_balance_field(section, key, after):
+    """Only the workbook's fields and their local representation dependencies."""
+    scalar = {
+        'core': {'maxHp', 'energyMax', 'energyRegen', 'fogOfWarSightRange', 'maxTransportingUnits'},
+        'movement': {'moveSpeed', 'moveAccelerationSpeed', 'maxTurnSpeed'},
+        'attack': {'maxAttackRange', 'shootDamageMultiplier'},
+    }
+    numeric = key in scalar.get(section, set())
+    if section.startswith('projectile_'):
+        numeric = key in {'directDamage', 'areaDamage', 'areaRadius'}
+        if section == 'projectile_harpoon' and key == 'spawnUnit':
+            return after in {Path(p).stem for p in _AIRCRAFT_BALANCE_HELPERS}
+        if numeric:
+            return after is not None and bool(re.fullmatch(r'\d+', after))
+    if section.startswith('turret_'):
+        numeric = key in {'limitingRange', 'interceptProjectiles_andUnderDistance'}
+    if numeric:
+        return after is not None and bool(re.fullmatch(r'-?\d+(?:\.\d+)?', after))
+    number = r'\d+(?:\.\d+)?'
+    if section in {'hiddenAction_fuelcreated', 'hiddenAction_refuelairstrip',
+                   'hiddenAction_refueltankernear', 'hiddenAction_createdflares'} and key == 'addResources':
+        resource = 'localflares' if section == 'hiddenAction_createdflares' else 'localfuel'
+        return after is not None and bool(re.fullmatch(resource + r'\s*[:=]\s*' + number, after))
+    compact = re.sub(r'\s+', '', after or '')
+    fuel = r"self\.resource\(type='localfuel',lessThan=" + number + r'\)'
+    flares = r"self\.resource\(type='localflares',lessThan=" + number + r'\)'
+    if section in {'hiddenAction_refuelairstrip', 'hiddenAction_refueltankernear',
+                   'hiddenAction_reloadflare'} and key == 'requireConditional':
+        return bool(re.fullmatch('if' + (flares if section == 'hiddenAction_reloadflare' else fuel), compact))
+    full_fuel = r"self\.resource\(type='localfuel',greaterThan=" + number + r'\)'
+    triggers = {'hiddenAction_fuelhalf': 'if' + full_fuel,
+                'hiddenAction_tankerdisconnect': r"ifself\.hasParent\(withTag='gastankerair'\)and" + full_fuel,
+                'hiddenAction_reloadflare': r'ifnotself\.isFlying\(\)and' + flares}
+    if section in triggers and key == 'autoTrigger':
+        return bool(re.fullmatch(triggers[section], compact))
+    if re.fullmatch(r'decal_fuel(?:100|95|90|85|80|75|70|65|60|55|50|45|40|35|30|25|20|15|10|5|0)', section) and key == 'isVisible':
+        return bool(re.fullmatch('if' + fuel + ('or' + full_fuel if section == 'decal_fuel100' else ''), compact))
+    return False
+
+
+def _aircraft_balance_rows(rows, label):
+    if not isinstance(rows, list):
+        raise ValueError(f'{label}: aircraft balance fields must be a list')
+    result = {}
+    for row in rows:
+        if not isinstance(row, dict) or set(row) != {'section', 'key', 'before', 'after'}:
+            raise ValueError(f'{label}: invalid aircraft balance field row')
+        section, key = row['section'], row['key']
+        if not isinstance(section, str) or not isinstance(key, str):
+            raise ValueError(f'{label}: invalid aircraft balance field identity')
+        if any(value is not None and not isinstance(value, str)
+               for value in (row['before'], row['after'])):
+            raise ValueError(f'{label}: aircraft balance values must be strings or null')
+        identity = section, key
+        if identity in result or row['before'] == row['after']:
+            raise ValueError(f'{label}: duplicate/unchanged aircraft balance field {section}.{key}')
+        if not _aircraft_balance_field(section, key, row['after']):
+            raise ValueError(f'{label}: forbidden aircraft balance field {section}.{key}')
+        result[identity] = row['before'], row['after']
+    return result
+
+
+def _aircraft_balance_entries(path, content):
+    parsed, malformed = entries(path, content)
+    if malformed:
+        raise ValueError(f'{path}: malformed aircraft balance configuration')
+    result = {}
+    for section, key, value, _ in parsed:
+        result.setdefault((section, key), []).append(value)
+    return result
+
+
+def _aircraft_balance_helper(path, content):
+    """Two exact service profiles, with no new graphics, actions or economy."""
+    multiplier, direct, area = _AIRCRAFT_BALANCE_HELPERS[path.as_posix()]
+    expected = {('core', 'copyFrom'): ['harpoon.ini'], ('core', 'name'): [path.stem],
+                ('attack', 'shootDamageMultiplier'): [multiplier],
+                ('projectile_harpoondamage', 'directDamage'): [direct],
+                ('projectile_harpoondamage', 'areaDamage'): [area],
+                ('projectile_harpoondamage', 'areaRadius'): ['20']}
+    if _aircraft_balance_entries(path, content) != expected:
+        raise ValueError(f'{path}: differs from exact aircraft Harpoon service profile')
+
+
+@lru_cache(maxsize=None)
+def aircraft_balance_manifest(root=ROOT):
+    """Read exact aircraft-only deltas, preserving every historical fixture."""
+    fixture = root / 'docs/balance/aircraft-balance-changes.json.gz'
+    if not fixture.is_file():
+        return {'files': [], 'effective': {}, 'new_configs': [], 'new_localization_configs': []}
+    data = json.loads(gzip.decompress(fixture.read_bytes()))
+    if not isinstance(data, dict) or data.get('schema') != 1:
+        raise ValueError('Unsupported aircraft balance preservation schema')
+    if (not isinstance(data.get('files'), list) or not isinstance(data.get('effective'), dict)
+            or not isinstance(data.get('new_configs'), list)):
+        raise ValueError('Invalid aircraft balance preservation collections')
+    additions = data['new_configs']
+    if (any(not isinstance(rel, str) for rel in additions)
+            or len(additions) != len(set(additions)) or set(additions) != set(_AIRCRAFT_BALANCE_HELPERS)):
+        raise ValueError('Aircraft balance service configurations must be the two reviewed Harpoon paths')
+    localization = data.setdefault('new_localization_configs', list(additions))
+    if (not isinstance(localization, list) or any(not isinstance(rel, str) for rel in localization)
+            or len(localization) != len(set(localization)) or set(localization) != set(additions)):
+        raise ValueError('Aircraft balance localization configurations differ from service configurations')
+    seen = set()
+    for row in data['files']:
+        if (not isinstance(row, dict) or not {'file', 'before_base64', 'before_sha256',
+                                             'after_sha256', 'fields'} <= row.keys()):
+            raise ValueError('Invalid aircraft balance file record')
+        rel = row['file']
+        if (not isinstance(rel, str) or rel in seen or '\\' in rel or '..' in Path(rel).parts
+                or Path(rel).as_posix() != rel or not rel.endswith('.ini') or not rel.startswith(
+                    ('Factions/0_Units Air/', 'Factions/arsenal_expansion/'))):
+            raise ValueError(f'Invalid aircraft balance configuration path: {rel}')
+        seen.add(rel)
+        original = base64.b64decode(row['before_base64'], validate=True)
+        if (not re.fullmatch(r'[0-9a-f]{64}', row['before_sha256'])
+                or hashlib.sha256(original).hexdigest() != row['before_sha256']):
+            raise ValueError(f'{rel}: aircraft balance original SHA256 mismatch')
+        if not re.fullmatch(r'[0-9a-f]{64}', row['after_sha256']):
+            raise ValueError(f'{rel}: invalid aircraft balance after SHA256')
+        declared = _aircraft_balance_rows(row['fields'], rel)
+        before = _aircraft_balance_entries(root / rel, original)
+        if not declared:
+            raise ValueError(f'{rel}: empty aircraft balance field changes')
+        for identity, (old, _) in declared.items():
+            if before.get(identity, []) != ([] if old is None else [old]):
+                raise ValueError(f'{rel}: aircraft balance before field differs: {identity}')
+    for name, rows in data['effective'].items():
+        if not isinstance(name, str) or not name or name != name.lower():
+            raise ValueError(f'Invalid aircraft balance effective ID: {name}')
+        _aircraft_balance_rows(rows, name)
+    for rel in additions:
+        _aircraft_balance_helper(Path(rel), (root / rel).read_bytes())
+    return data
+
+
+def aircraft_balance_original_bytes(path, root=ROOT, content=None):
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    manifest = aircraft_balance_manifest(root)
+    if rel in manifest['new_configs']:
+        _aircraft_balance_helper(Path(rel), content)
+        return content
+    row = next((r for r in manifest['files'] if r['file'] == rel), None)
+    if row is None:
+        return content
+    if hashlib.sha256(content).hexdigest() != row['after_sha256']:
+        raise ValueError(f'{rel}: differs from reviewed aircraft balance bytes')
+    original = base64.b64decode(row['before_base64'], validate=True)
+    if hashlib.sha256(original).hexdigest() != row['before_sha256']:
+        raise ValueError(f'{rel}: aircraft balance original SHA256 mismatch')
+    before, after = (_aircraft_balance_entries(path, value) for value in (original, content))
+    actual = {}
+    for identity in before.keys() | after.keys():
+        old, new = before.get(identity, []), after.get(identity, [])
+        if old != new:
+            if len(old) > 1 or len(new) > 1:
+                raise ValueError(f'{rel}: changed duplicate aircraft balance field {identity}')
+            actual[identity] = old[0] if old else None, new[0] if new else None
+    if actual != _aircraft_balance_rows(row['fields'], rel):
+        raise ValueError(f'{rel}: aircraft balance bytes differ from exact field changes')
+    return original
+
+
+def aircraft_balance_original_effective(data, root=ROOT):
+    name = data.get('core', {}).get('name', '').lower()
+    rows = aircraft_balance_manifest(root)['effective'].get(name, [])
+    if not rows:
+        return data
+    result = {section: dict(values) for section, values in data.items()}
+    for row in rows:
+        section, key = row['section'], row['key']
+        if data.get(section, {}).get(key) != row['after']:
+            raise ValueError(f'{name}: effective aircraft balance differs: {section}.{key}')
+        if row['before'] is None:
+            result.get(section, {}).pop(key, None)
+            if section in result and not result[section]:
+                del result[section]
+        else:
+            result.setdefault(section, {})[key] = row['before']
+    return result
+
+
 @lru_cache(maxsize=None)
 def modernization_manifest(root=ROOT):
     """Exact feature changes; the historical optimization baseline stays immutable.
@@ -168,8 +359,9 @@ def modernization_manifest(root=ROOT):
     """
     fixture = root / 'tests/fixtures/modernization-changes.json'
     if not fixture.is_file():
-        return {'changes': [], 'file_texts': [], 'new_configs': [], 'new_assets': [],
-                'new_localization_configs': [], 'original_sha256': {}}
+        balance = aircraft_balance_manifest(root)
+        return {'changes': [], 'file_texts': [], 'new_configs': list(balance['new_configs']), 'new_assets': [],
+                'new_localization_configs': list(balance['new_localization_configs']), 'original_sha256': {}}
     data = json.loads(fixture.read_text(encoding='utf-8'))
     if data.get('schema') != 1:
         raise ValueError(f'Unsupported modernization fixture: {fixture}')
@@ -197,6 +389,9 @@ def modernization_manifest(root=ROOT):
     for key in ('new_configs', 'new_assets'):
         result[key].extend(update[key])
     result['new_localization_configs'].extend(update['new_configs'])
+    balance = aircraft_balance_manifest(root)
+    result['new_configs'].extend(balance['new_configs'])
+    result['new_localization_configs'].extend(balance['new_localization_configs'])
     for key in ('new_configs', 'new_assets', 'new_localization_configs'):
         if len(result[key]) != len(set(result[key])):
             raise ValueError(f'Duplicate modernization {key}')
@@ -264,12 +459,100 @@ def aircraft_price_manifest(root=ROOT):
     return manifest
 
 
+@lru_cache(None)
+def aviation_price_manifest(root=ROOT):
+    fixture = root / 'docs/balance/aviation-price-changes.json'
+    if not fixture.is_file():
+        return {'files': [], 'effective_prices': []}
+    manifest = json.loads(fixture.read_text(encoding='utf-8'))
+    if manifest.get('schema') != 1:
+        raise ValueError('Unsupported aviation price preservation schema')
+    seen_files = set()
+    for row in manifest['files']:
+        rel = row.get('file')
+        if (not isinstance(rel, str) or rel in seen_files or '\\' in rel or '..' in Path(rel).parts
+                or Path(rel).as_posix() != rel or not rel.startswith('Factions/0_Units Air/')):
+            raise ValueError(f'Invalid aviation price configuration path: {rel}')
+        seen_files.add(rel)
+        if not (isinstance(row.get('before_sha256'), str) and re.fullmatch(r'[0-9a-f]{64}', row['before_sha256'])
+                and isinstance(row.get('after_sha256'), str) and re.fullmatch(r'[0-9a-f]{64}', row['after_sha256'])):
+            raise ValueError(f'{rel}: invalid aviation price SHA256')
+        if not isinstance(row.get('fields'), list) or not row['fields']:
+            raise ValueError(f'{rel}: empty aviation price fields')
+        for field in row['fields']:
+            if (field.get('section') != 'core' or field.get('key') != 'price'
+                    or not isinstance(field.get('before'), str) or not isinstance(field.get('after'), str)
+                    or field['before'] == field['after']
+                    or not isinstance(field.get('line'), int) or field['line'] < 1
+                    or not isinstance(field.get('before_line'), str)
+                    or not isinstance(field.get('after_line'), str)
+                    or not re.search(r'\bprice\s*[:=]', field['before_line'])
+                    or not re.search(r'\bprice\s*[:=]', field['after_line'])):
+                raise ValueError(f'{rel}: aviation price update contains a non-core-price field')
+    seen_effective = set()
+    for row in manifest['effective_prices']:
+        if (not isinstance(row.get('id'), str) or row['id'] != row['id'].lower()
+                or row['id'] in seen_effective
+                or row.get('section') != 'core' or row.get('key') != 'price'
+                or not isinstance(row.get('before'), str) or not isinstance(row.get('after'), str)
+                or row['before'] == row['after']):
+            raise ValueError('Invalid aviation effective price record')
+        seen_effective.add(row['id'])
+    return manifest
+
+
+def aviation_price_original_bytes(path, root=ROOT, content=None):
+    """Undo the exact reviewed aircraft/UAV price lines from the latest update."""
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    row = next((r for r in aviation_price_manifest(root)['files'] if r['file'] == rel), None)
+    if row is None:
+        return content
+    if hashlib.sha256(content).hexdigest() != row['after_sha256']:
+        raise ValueError(f'{rel}: differs from reviewed aviation price bytes')
+    bom = b'\xef\xbb\xbf' if content.startswith(b'\xef\xbb\xbf') else b''
+    lines = content.decode('utf-8-sig').splitlines(keepends=True)
+    for field in reversed(row['fields']):
+        position = field['line'] - 1
+        if position >= len(lines) or lines[position] != field['after_line']:
+            raise ValueError(f'{rel}: reviewed aviation price line differs')
+        lines[position] = field['before_line']
+    original = bom + ''.join(lines).encode('utf-8')
+    if hashlib.sha256(original).hexdigest() != row['before_sha256']:
+        raise ValueError(f'{rel}: aviation price before SHA256 differs')
+    changed = {(f['section'], f['key']) for f in row['fields']}
+    old_entries = entries(path, original)[0]
+    new_entries = entries(path, content)[0]
+    if ([(s, k, v) for s, k, v, _ in old_entries if (s, k) not in changed] !=
+            [(s, k, v) for s, k, v, _ in new_entries if (s, k) not in changed]):
+        raise ValueError(f'{rel}: aviation manifest hides a non-price change')
+    return original
+
+
+def aviation_price_original_effective(data, root=ROOT):
+    """Restore exact pre-update effective credits before older preservation layers."""
+    name = data.get('core', {}).get('name', '').lower()
+    result = data
+    for row in aviation_price_manifest(root)['effective_prices']:
+        if row['id'] != name:
+            continue
+        section, key = row['section'], row['key']
+        if data.get(section, {}).get(key) != row['after']:
+            raise ValueError(f'{name}: effective aviation price differs: {section}.{key}')
+        if result is data:
+            result = {s: dict(v) for s, v in data.items()}
+        result[section][key] = row['before']
+    return result
+
+
 def aircraft_original_bytes(path, root=ROOT, content=None):
-    """Undo only the exact reviewed price lines, retaining historical fixtures.
+    """Undo reviewed balance/price lines, retaining historical fixtures.
 
     Both complete-file hashes are checked. Any other edit (including a changed
     price outside this manifest) still fails the original preservation tests.
     """
+    content = aviation_price_original_bytes(path, root, content)
+    content = aircraft_balance_original_bytes(path, root, content)
     content = unit_update_original_bytes(path, root, content)
     rel = path.relative_to(root).as_posix()
     row = next((r for r in aircraft_price_manifest(root)['files'] if r['file'] == rel), None)
@@ -300,7 +583,9 @@ def aircraft_original_bytes(path, root=ROOT, content=None):
 
 
 def aircraft_original_effective(data, root=ROOT):
-    """Normalize exact reviewed prices only for pre-update preservation checks."""
+    """Normalize exact reviewed aircraft changes for historical preservation checks."""
+    data = aviation_price_original_effective(data, root)
+    data = aircraft_balance_original_effective(data, root)
     name = data.get('core', {}).get('name', '').lower()
     update = unit_update_manifest(root)
     if name != 'warelephantind':

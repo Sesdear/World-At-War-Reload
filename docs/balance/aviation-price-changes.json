@@ -1,0 +1,630 @@
+{
+  "schema": 1,
+  "summary": {
+    "aircraft_configurations": 538,
+    "uav_configurations": 26,
+    "changed_files": 15,
+    "changed_aircraft_configurations": 11,
+    "changed_uav_configurations": 26,
+    "total_units": 3234,
+    "unchanged_units": 3197,
+    "rules": {
+      "aircraft_min_credits": 8000,
+      "uav_increment_credits": 1500
+    }
+  },
+  "files": [
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/a37b/a37b.ini",
+      "before_sha256": "a1a734329651f110389723777186bdf504c161f1abee4386b355e39ec74a774b",
+      "after_sha256": "124fd5d3fe4e63511040c2208107f385468103dc06b8088515f7330ffee5d748",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "6650,oil=4431",
+          "after": "8000,oil=4431",
+          "line": 11,
+          "before_line": "\tprice: 6650,oil=4431\r\n",
+          "after_line": "\tprice: 8000,oil=4431\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Attakers_FighterBombers/amx/amx.ini",
+      "before_sha256": "6b27ced040f9ae45be938c64bac7fb970918656b4ee49a4e63c016ed7c8bcac7",
+      "after_sha256": "2cace69b53e0fd164aa8aec56ab9c58fe18f0bceaffa4702688d79ed4cc44c29",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "7140,oil=8400",
+          "after": "8000,oil=8400",
+          "line": 11,
+          "before_line": "\tprice: 7140,oil=8400\r\n",
+          "after_line": "\tprice: 8000,oil=8400\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/A-4AR ARG/A-4AR.ini",
+      "before_sha256": "0ef8865dfb39ac365fac695d3b9d8111cbd4f33b8ff4af0e439608be7d7b52cb",
+      "after_sha256": "ae07fbeca419b2c4aff3059456fb373fd5102daabee401fc2f879f0efb0cb28d",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "7000,oil=4662",
+          "after": "8000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 7000,oil=4662\r\n",
+          "after_line": "\tprice: 8000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/F-5 BR/F-5.ini",
+      "before_sha256": "e99c60d2b7ac9ba94dbfd2b29bc56456b2925575d562122e7c2a65f3ea6c40fd",
+      "after_sha256": "6983e516210ad69651e98d52c7f0fd1c916c61a7cc040b125162c0f89ecf240c",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "6300,oil=7231",
+          "after": "8000,oil=7231",
+          "line": 11,
+          "before_line": "\tprice: 6300,oil=7231\r\n",
+          "after_line": "\tprice: 8000,oil=7231\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig17 sovietera/mig17.ini",
+      "before_sha256": "ff80641596ca9834a61e309d3925f7bf4e5257ac1e035ee08d49219725a0c92f",
+      "after_sha256": "e34f419e471fd0a8a72cf9e4f669f5e9795f267bcb6f264cb176e9ea0053d1b4",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "4200,oil=2800",
+          "after": "8000,oil=2800",
+          "line": 11,
+          "before_line": "\tprice: 4200,oil=2800\r\n",
+          "after_line": "\tprice: 8000,oil=2800\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig21 DPRK/mig21.ini",
+      "before_sha256": "b891bdf30995edd3c12ea40f3d1e57eef31afdfb468fd0bd8a8840bd7dbe5313",
+      "after_sha256": "aa687f311b4e70c9114d93f8a985a048fe498459b6a54b1d84dd36a8858f9471",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "7000,oil=4662",
+          "after": "8000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 7000,oil=4662\r\n",
+          "after_line": "\tprice: 8000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig21 SY/mig21.ini",
+      "before_sha256": "ce86504987c3aff882dc733b68c1280eee5de2f1d3dfc7ea704b5542425f1e5e",
+      "after_sha256": "fe3033e64d3c0c0fbe37b19f3d4b8fd471322c2bf4215669620cb1658af3be19",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "7000,oil=4662",
+          "after": "8000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 7000,oil=4662\r\n",
+          "after_line": "\tprice: 8000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/Fighters/mig21 sovietera/mig21.ini",
+      "before_sha256": "5dbcb83f668c43da70a115ed5a46673be96147d87da46b88b1292039e7d3ebc5",
+      "after_sha256": "4c51a3d48f2f4c2f37e4154718711f17243aa4d3039dd4e94188b53f44cc6912",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "7000,oil=4662",
+          "after": "8000,oil=4662",
+          "line": 11,
+          "before_line": "\tprice: 7000,oil=4662\r\n",
+          "after_line": "\tprice: 8000,oil=4662\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/drones/DR_bayraktartb2/DR_bayraktartb2.ini",
+      "before_sha256": "f58006df76fdaefbcddb5495dbb47ec6da31e32812477333d7fdf7376052dc1d",
+      "after_sha256": "cc2a24ec2674c95bed666a89adacf6695376b2ddd332b7d79c60a3acc6d8eb91",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "800,oil=533",
+          "after": "2300,oil=533",
+          "line": 11,
+          "before_line": "\tprice: 800,oil=533\r\n",
+          "after_line": "\tprice: 2300,oil=533\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini",
+      "before_sha256": "c81ad381a28d3d071f0f16a63b0c0360e89f9d7d03888c7bd1a4a490ec524371",
+      "after_sha256": "7ff4b24a4fa333067dac7bccf4f7aa5ddccdce762b78150ec0ede9a311b7b833",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "800,oil=533",
+          "after": "2300,oil=533",
+          "line": 11,
+          "before_line": "\tprice: 800,oil=533\r\n",
+          "after_line": "\tprice: 2300,oil=533\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/drones/DR_su70/su70.ini",
+      "before_sha256": "2531b3f93b5fe99703598147b27a9c3c5302b20517ee311547e539d5d43fb1b1",
+      "after_sha256": "7ded016d25f5a6fe0dd8da9ee35f4bc539fbaef53fe2ee6ea9c4f380ac7b7cba",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "950,oil=633",
+          "after": "2450,oil=633",
+          "line": 11,
+          "before_line": "\tprice: 950,oil=633\r\n",
+          "after_line": "\tprice: 2450,oil=633\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini",
+      "before_sha256": "27301a0dfc32f72586720b1bc22c4017c4b0384ea72c4e1e13b7e44c3c2d4f6c",
+      "after_sha256": "3f1365aba006faa37bc435732fb0825cb8adc86733a3c5c2e541b83b94bebc46",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "950,oil=633",
+          "after": "2450,oil=633",
+          "line": 11,
+          "before_line": "\tprice: 950,oil=633\r\n",
+          "after_line": "\tprice: 2450,oil=633\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/drones/eurodrone/eurodrone.ini",
+      "before_sha256": "99799bca0844fceea7e471df70bf66c5de12fcac80111f20b0098c19b814368a",
+      "after_sha256": "be278834652935e1d5b36bb458ba34663479139fa40a6a5181d1283dc57c4d56",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "810,oil=540",
+          "after": "2310,oil=540",
+          "line": 11,
+          "before_line": "\tprice: 810,oil=540\r\n",
+          "after_line": "\tprice: 2310,oil=540\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/drones/forpost-r/forpost-r.ini",
+      "before_sha256": "3445cd1e5fe10aa6434c086994d0da459cb9fb6fc8693f9eab9531c05858e557",
+      "after_sha256": "afd85173d198d21f4b4b94e246178e38c3be0ceb31737551e6ad5209a2c405ae",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "600,oil=400",
+          "after": "2100,oil=400",
+          "line": 11,
+          "before_line": "\tprice: 600,oil=400\r\n",
+          "after_line": "\tprice: 2100,oil=400\r\n"
+        }
+      ]
+    },
+    {
+      "file": "Factions/0_Units Air/drones/wz10/wz10.ini",
+      "before_sha256": "4850055f7f682a4a0ae690dff85063928cdef153cf1ae93a2862df9c93256528",
+      "after_sha256": "c7ebc04ce55dfb1069387c6345e6377c2bf2fc2ec6010a101392924d27595c6a",
+      "fields": [
+        {
+          "section": "core",
+          "key": "price",
+          "before": "800,oil=533",
+          "after": "2300,oil=533",
+          "line": 11,
+          "before_line": "\tprice: 800,oil=533\r\n",
+          "after_line": "\tprice: 2300,oil=533\r\n"
+        }
+      ]
+    }
+  ],
+  "effective_prices": [
+    {
+      "id": "a37b",
+      "section": "core",
+      "key": "price",
+      "before": "6650,oil=4431",
+      "after": "8000,oil=4431",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Attakers_FighterBombers/a37b/a37b.ini",
+      "price_source": "Factions/0_Units Air/Attakers_FighterBombers/a37b/a37b.ini"
+    },
+    {
+      "id": "a4ar",
+      "section": "core",
+      "key": "price",
+      "before": "7000,oil=4662",
+      "after": "8000,oil=4662",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/A-4AR ARG/A-4AR.ini",
+      "price_source": "Factions/0_Units Air/Fighters/A-4AR ARG/A-4AR.ini"
+    },
+    {
+      "id": "a4br",
+      "section": "core",
+      "key": "price",
+      "before": "7000,oil=4662",
+      "after": "8000,oil=4662",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/A-4AR ARG/A-4KU.ini",
+      "price_source": "Factions/0_Units Air/Fighters/A-4AR ARG/A-4AR.ini"
+    },
+    {
+      "id": "amxbr",
+      "section": "core",
+      "key": "price",
+      "before": "7140,oil=8400",
+      "after": "8000,oil=8400",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Attakers_FighterBombers/amx/amx.ini",
+      "price_source": "Factions/0_Units Air/Attakers_FighterBombers/amx/amx.ini"
+    },
+    {
+      "id": "amxrocketsbr",
+      "section": "core",
+      "key": "price",
+      "before": "7140,oil=8400",
+      "after": "8000,oil=8400",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Attakers_FighterBombers/amx/amxRockets.ini",
+      "price_source": "Factions/0_Units Air/Attakers_FighterBombers/amx/amx.ini"
+    },
+    {
+      "id": "ars_ch_forpost",
+      "section": "core",
+      "key": "price",
+      "before": "600,oil=400",
+      "after": "2100,oil=400",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/CH/ars_CH_forpost.ini",
+      "price_source": "Factions/0_Units Air/drones/forpost-r/forpost-r.ini"
+    },
+    {
+      "id": "ars_ch_su70",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/CH/ars_CH_su70.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_su70/su70.ini"
+    },
+    {
+      "id": "ars_fr_mq9reaper",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/FR/ars_FR_mq9reaper.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini"
+    },
+    {
+      "id": "ars_fr_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/FR/ars_FR_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_gr_mq9reaper",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/GR/ars_GR_mq9reaper.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini"
+    },
+    {
+      "id": "ars_gr_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/GR/ars_GR_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_ind_forpost",
+      "section": "core",
+      "key": "price",
+      "before": "600,oil=400",
+      "after": "2100,oil=400",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/IND/ars_IND_forpost.ini",
+      "price_source": "Factions/0_Units Air/drones/forpost-r/forpost-r.ini"
+    },
+    {
+      "id": "ars_ind_su70",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/IND/ars_IND_su70.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_su70/su70.ini"
+    },
+    {
+      "id": "ars_ita_mq9reaper",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/ITA/ars_ITA_mq9reaper.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini"
+    },
+    {
+      "id": "ars_ita_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/ITA/ars_ITA_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_pn_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/PN/ars_PN_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_rok_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/ROK/ars_ROK_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_sp_mq9reaper",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/SP/ars_SP_mq9reaper.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini"
+    },
+    {
+      "id": "ars_sp_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/SP/ars_SP_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_tk_mq9reaper",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/TK/ars_TK_mq9reaper.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini"
+    },
+    {
+      "id": "ars_tk_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/TK/ars_TK_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_uk_xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/UK/ars_UK_xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    },
+    {
+      "id": "ars_ukr_forpost",
+      "section": "core",
+      "key": "price",
+      "before": "600,oil=400",
+      "after": "2100,oil=400",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/UKR/ars_UKR_forpost.ini",
+      "price_source": "Factions/0_Units Air/drones/forpost-r/forpost-r.ini"
+    },
+    {
+      "id": "ars_ukr_su70",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/arsenal_expansion/UKR/ars_UKR_su70.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_su70/su70.ini"
+    },
+    {
+      "id": "chenwz10",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/0_Units Air/drones/wz10/wz10.ini",
+      "price_source": "Factions/0_Units Air/drones/wz10/wz10.ini"
+    },
+    {
+      "id": "dr_bayraktartb2",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/0_Units Air/drones/DR_bayraktartb2/DR_bayraktartb2.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_bayraktartb2/DR_bayraktartb2.ini"
+    },
+    {
+      "id": "eurodrone",
+      "section": "core",
+      "key": "price",
+      "before": "810,oil=540",
+      "after": "2310,oil=540",
+      "category": "uav",
+      "configuration": "Factions/0_Units Air/drones/eurodrone/eurodrone.ini",
+      "price_source": "Factions/0_Units Air/drones/eurodrone/eurodrone.ini"
+    },
+    {
+      "id": "f5br",
+      "section": "core",
+      "key": "price",
+      "before": "6300,oil=7231",
+      "after": "8000,oil=7231",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/F-5 BR/F-5.ini",
+      "price_source": "Factions/0_Units Air/Fighters/F-5 BR/F-5.ini"
+    },
+    {
+      "id": "f5brrockets",
+      "section": "core",
+      "key": "price",
+      "before": "6300,oil=7231",
+      "after": "8000,oil=7231",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/F-5 BR/F-5Rockets.ini",
+      "price_source": "Factions/0_Units Air/Fighters/F-5 BR/F-5.ini"
+    },
+    {
+      "id": "forpost",
+      "section": "core",
+      "key": "price",
+      "before": "600,oil=400",
+      "after": "2100,oil=400",
+      "category": "uav",
+      "configuration": "Factions/0_Units Air/drones/forpost-r/forpost-r.ini",
+      "price_source": "Factions/0_Units Air/drones/forpost-r/forpost-r.ini"
+    },
+    {
+      "id": "mig17soviet",
+      "section": "core",
+      "key": "price",
+      "before": "4200,oil=2800",
+      "after": "8000,oil=2800",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/mig17 sovietera/mig17.ini",
+      "price_source": "Factions/0_Units Air/Fighters/mig17 sovietera/mig17.ini"
+    },
+    {
+      "id": "mig21dprk",
+      "section": "core",
+      "key": "price",
+      "before": "7000,oil=4662",
+      "after": "8000,oil=4662",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/mig21 DPRK/mig21.ini",
+      "price_source": "Factions/0_Units Air/Fighters/mig21 DPRK/mig21.ini"
+    },
+    {
+      "id": "mig21soviet",
+      "section": "core",
+      "key": "price",
+      "before": "7000,oil=4662",
+      "after": "8000,oil=4662",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/mig21 sovietera/mig21.ini",
+      "price_source": "Factions/0_Units Air/Fighters/mig21 sovietera/mig21.ini"
+    },
+    {
+      "id": "mig21sy",
+      "section": "core",
+      "key": "price",
+      "before": "7000,oil=4662",
+      "after": "8000,oil=4662",
+      "category": "aircraft",
+      "configuration": "Factions/0_Units Air/Fighters/mig21 SY/mig21.ini",
+      "price_source": "Factions/0_Units Air/Fighters/mig21 SY/mig21.ini"
+    },
+    {
+      "id": "mq9reaper",
+      "section": "core",
+      "key": "price",
+      "before": "800,oil=533",
+      "after": "2300,oil=533",
+      "category": "uav",
+      "configuration": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_mq9reaper/mq9reaper.ini"
+    },
+    {
+      "id": "su70",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/0_Units Air/drones/DR_su70/su70.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_su70/su70.ini"
+    },
+    {
+      "id": "xb_47",
+      "section": "core",
+      "key": "price",
+      "before": "950,oil=633",
+      "after": "2450,oil=633",
+      "category": "uav",
+      "configuration": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini",
+      "price_source": "Factions/0_Units Air/drones/DR_xb47/xb_47.ini"
+    }
+  ]
+}

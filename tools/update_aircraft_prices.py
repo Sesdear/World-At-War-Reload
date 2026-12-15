@@ -22,7 +22,7 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-from modlib import ROOT, configs, entries, reference_path
+from modlib import ROOT, configs, entries, reference_path, aviation_price_manifest
 from arsenal_audit import unit_names
 
 WORKBOOK = Path('Tables/World_At_War_Reload_aircraft_plus600.xlsx')
@@ -334,6 +334,9 @@ def build_plan(root, workbook):
     root = root.resolve()
     table, main, notes = table_prices(workbook)
     index = Index(root)
+    approved = {row['id']: money_oil(resource_price(row['after']))
+                for row in aviation_price_manifest(root)['effective_prices']
+                if row['section'] == 'core' and row['key'] == 'price'}
     targets, origins, errors, unmatched = {}, {}, [], []
     for name, aircraft in table.items():
         if name not in index.units:
@@ -360,7 +363,10 @@ def build_plan(root, workbook):
         targets[name], origins[name] = table_paths[nearest[0]], 'inherited copy'
     for name, aircraft in targets.items():
         price = money_oil(index.price(index.units[name]))
-        if price not in {aircraft.old, aircraft.new}:
+        allowed = {aircraft.old, aircraft.new}
+        if name in approved:
+            allowed.add(approved[name])
+        if price not in allowed:
             errors.append(f'Conflicting core price {name}: {price}, table {aircraft.old} -> {aircraft.new}')
 
     edits, edit_fields = {}, defaultdict(list)
@@ -396,6 +402,9 @@ def build_plan(root, workbook):
         wanted = {targets[n].new for n in names}
         safe = len(wanted) == 1 and set(consumers[source]) <= targets.keys()
         if safe:
+            if all(money_oil(index.price(index.units[n])) == approved.get(n)
+                   and approved.get(n) != targets[n].new for n in names):
+                continue
             name = names[0]
             if money_oil(index.price(index.units[name])) != targets[name].new:
                 change(source, 'core', 'price', targets[name].new, index.units[name])
@@ -406,7 +415,10 @@ def build_plan(root, workbook):
             changed_roots = {}
             for name in ordered:
                 path, wanted = index.units[name], targets[name].new
-                if money_oil(index.price(path)) == wanted:
+                current = money_oil(index.price(path))
+                if current == wanted:
+                    continue
+                if current == approved.get(name) and approved.get(name) != wanted:
                     continue
                 if any(p in index.ancestors(path) and v == wanted for p, v in changed_roots.items()):
                     continue
@@ -471,9 +483,12 @@ def build_plan(root, workbook):
             name = next(iter(matched))
             aircraft = targets[name]
             amount = money_oil(index.price(path, section))
-            if amount not in {aircraft.old, aircraft.new}:
+            allowed = {aircraft.old, aircraft.new}
+            if name in approved:
+                allowed.add(approved[name])
+            if amount not in allowed:
                 errors.append(f'Conflicting production price: {owner} [{section}]: {amount}')
-            elif amount != aircraft.new:
+            elif amount != aircraft.new and amount != approved.get(name):
                 # A shared action needs all effective consumers checked too.
                 source = found[1]
                 if any((section, price_key) in index.effective(p)
@@ -521,7 +536,8 @@ def build_plan(root, workbook):
         if name not in targets:
             continue
         aircraft = targets[name]
-        if money_oil(after.price(path)) != aircraft.new:
+        actual = money_oil(after.price(path))
+        if actual != aircraft.new and actual != approved.get(name):
             errors.append(f'Planned effective price does not match XLSX: {name}')
         nation = national_rows.get(name, {}).get('nation')
         nation = countries.get(nation, nation) if nation else '; '.join(availability[name])
