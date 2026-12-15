@@ -8,7 +8,7 @@ soundOnMoveOrder: ROOT:/sounds/propellerengine.ogg
 	displayDescription:  -Aerial refueling tanker \n -Cannot attack \n -Refuel air units  \n -Defenseless \n -As a special feature do not consume fuel
 
 	class: CustomUnitMetadata
-	price: 2100,oil=1100
+	price: 14700,oil=7700
 	maxHp: 3100
 	mass: 2000
 

@@ -16,7 +16,8 @@ from collections import defaultdict
 from functools import lru_cache
 from pathlib import Path
 
-from modlib import ROOT, entries, fields, reference_path, arsenal_original_bytes
+from modlib import (ROOT, entries, fields, reference_path, arsenal_original_bytes,
+                    aircraft_original_effective)
 
 DOCS = ROOT / 'docs/arsenal_expansion'
 BASE = DOCS / 'baseline.json.gz'
@@ -222,7 +223,8 @@ def verify():
     game_changed = [p for p in changed if p not in production_only and (p.startswith(('Factions/', 'generic/', 'config/', 'choser/', 'common/', 'sounds/'))
                     or p == 'all-units.template')]
     units_removed = sorted(old['unit_paths'].keys() - inv.paths.keys())
-    stats_changed = [n for n, d in old['unit_effective'].items() if n not in inv.data or effective_overrides(inv.data[n]) != d]
+    stats_changed = [n for n, d in old['unit_effective'].items() if n not in inv.data or
+                     effective_overrides(aircraft_original_effective(inv.data[n])) != d]
     menus_removed = {n: sorted(set(options) - inv.menus[n]) for n, options in old['menus'].items()
                      if set(options) - inv.menus[n]}
     result = {'removed_files': missing, 'changed_original_game_files': game_changed,
