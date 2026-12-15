@@ -71,6 +71,258 @@
       "key": "@global MULTIPLAYER_UNIT_CAP",
       "before": "40000",
       "after": "150000"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "turret_bmdSolo",
+      "key": "shoot_flame",
+      "before": null,
+      "after": "smoke"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "turret_bmdSolo",
+      "key": "shoot_light",
+      "before": null,
+      "after": "#ffcc00"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdMiss",
+      "key": "invisible",
+      "before": "true",
+      "after": "false"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdMiss",
+      "key": "image",
+      "before": null,
+      "after": "ROOT:common/bmd_interceptor_missile.png"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdMiss",
+      "key": "drawSize",
+      "before": null,
+      "after": "0.8"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdMiss",
+      "key": "trailEffect",
+      "before": null,
+      "after": "true"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdMiss",
+      "key": "trailEffectRate",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdMiss",
+      "key": "spawnProjectilesOnCreate",
+      "before": null,
+      "after": "bmdVisual(offsetHeight=16)"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdHit",
+      "key": "invisible",
+      "before": null,
+      "after": "false"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdHit",
+      "key": "image",
+      "before": null,
+      "after": "ROOT:common/bmd_interceptor_missile.png"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdHit",
+      "key": "drawSize",
+      "before": null,
+      "after": "0.8"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdHit",
+      "key": "trailEffect",
+      "before": null,
+      "after": "true"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdHit",
+      "key": "trailEffectRate",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdHit",
+      "key": "spawnProjectilesOnCreate",
+      "before": null,
+      "after": "bmdVisual(offsetHeight=16)"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "life",
+      "before": null,
+      "after": "100"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "speed",
+      "before": null,
+      "after": "8"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "targetSpeed",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "initialUnguidedSpeedHeight",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "initialUnguidedSpeedX",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "initialUnguidedSpeedY",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "gravity",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "instant",
+      "before": null,
+      "after": "false"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "ballistic",
+      "before": null,
+      "after": "false"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "explodeOnEndOfLife",
+      "before": null,
+      "after": "false"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "directDamage",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "areaDamage",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "areaRadius",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "invisible",
+      "before": null,
+      "after": "false"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "turnSpeed",
+      "before": null,
+      "after": "-1"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "image",
+      "before": null,
+      "after": "ROOT:common/bmd_interceptor_missile.png"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "drawSize",
+      "before": null,
+      "after": "0.8"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "trailEffect",
+      "before": null,
+      "after": "true"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "trailEffectRate",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "explodeEffect",
+      "before": null,
+      "after": "NONE"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "explodeEffectOnShield",
+      "before": null,
+      "after": "NONE"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "section": "projectile_bmdVisual",
+      "key": "deflectionPower",
+      "before": null,
+      "after": "-1"
     }
   ],
   "file_texts": [
@@ -88,6 +340,11 @@
       "file": "Factions/0_Builds/9a_nuclear_structures/nuke_launcher esat.ini",
       "before_text": "[core]\r\ncopyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template\r\n\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=100\r\n[core]\r\nname: nukeLauncherEast\r\nclass: CustomUnitMetadata\r\n\r\n\r\n#typo in original\r\ndisplayLocaleKey: NukeLaucher\r\n\r\n\r\n\r\n\r\nisLockedIfGameModeNoNuke:true\r\n\r\n\r\n#extraBuildRangeWhenBuildingThis: 90\r\nprice: 45000,power=100\r\nmaxHp: 6500\r\nmass: 9000\r\n\r\n#footprint used for collisions with units (left, up, right, down)\r\nfootprint: -1,-2,1,1\r\n\r\n#used for placement, and placement of other buildings\r\nconstructionFootprint: -1,-2,1,1\r\n\r\n\r\ntechLevel: 1\r\nbuildSpeed: 130s\r\n#availableInDemo: true\r\n\r\nradius: 35\r\n#displayRadius: 25\r\nisBio: false\r\nisBuilding: true\r\ntags: building,nuke\r\n\r\nexit_x:0\r\nexit_y:-1\r\n\r\n[action_buildNuke]\r\nprice:  11000\r\ntext: i:gui.actions.buildNuke\r\ndescription:i:gui.actions.buildNuke.description\r\ndisplayType: NONE\r\nbuildSpeed: 60s\r\npos: 0.2\r\nisActive:if self.ammoIncludingQueued(lessThan=4)\r\naddResources: ammo=1\r\n\r\niconImage: SHARED:icon_build.png\r\n\r\n[action_launchNuke]\r\nfireTurretXAtGround: siloTop\r\nprice:  ammo=1\r\n\r\ntext: i:gui.actions.launchNuke\r\ndescription:i:gui.actions.launchNuke.description\r\ndisplayType: action\r\nbuildSpeed: 5.5s\r\npos: 0.1\r\nwhenBuilding_playAnimation: fireNuke\r\ndisplayRemainingStockpile: true\r\nhighPriorityQueue: true\r\nonlyOneUnitAtATime: true\r\n\r\n\r\n#isAlsoViewableByEnemies: true\r\niconImage: SHARED:icon_attack_point.png\r\n\r\n\r\n[graphics]\r\ntotal_frames: 1\r\n\timageScale: 0.8\r\nimage:        silotop.png\r\nimage_back:   backblue.png\r\nimage_wreak:  wreck.png\r\n\r\ndrawLayer: bottom\r\n\r\n#scaleImagesTo: 20\r\n#scaleTurretImagesTo: 9\r\n\r\n#AUTO\r\nimage_shadow: NONE\r\nshadowOffsetX:1\r\nshadowOffsetY:1\r\n\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   true\r\ncanAttackUnderwaterUnits: false\r\nmaxAttackRange: 9999\r\n\r\n\r\n[movement]\r\nmovementType: NONE\r\nmoveSpeed: 0\r\nmoveAccelerationSpeed: 0.01\r\nmoveDecelerationSpeed: 0.01\r\n\r\nmaxTurnSpeed: 0\r\nturnAcceleration: 0.1\r\n\r\n\r\n\r\n\r\n[turret_siloTop]\r\n#nuke turret\r\ncanShoot: false\r\n\r\nx: 0\r\ny: -5\r\nidleDir:0\r\n\r\ninvisible: true\r\n\r\nshoot_sound:nuke_launch\r\nshoot_sound_vol:0.27\r\nshoot_light:#FFEECCCC\r\n\r\nprojectile: nukeProjectile\r\nsize: 1\r\n\r\nturnSpeed: 40\r\n\r\n\r\n#shoot_flame:shockwave\r\nshoot_flame:custom:nukeLaunch_wave, custom:nukeLaunch_light\r\n#custom:nukeLaunch_smoke*6\r\n\r\n\r\nlimitingMinRange: 260\r\n\r\n[projectile_nukeProjectile]\r\n#nuke\r\ntags: nuke\r\nimage:missile.png\r\n\tdrawSize: 0.8\r\ndirectDamage: 123\r\n\r\nlife: 99999\r\nspeed: 0.1\r\ntargetSpeed: 9\r\ntargetSpeedAcceleration:0.02\r\n\r\n\r\nlargeHitEffect: true\r\nballistic: true\r\nballistic_delaymove_height:80\r\nballistic_height: 210\r\nframe: 0\r\nshadowFrame:1\r\n\r\ndrawType:1\r\n\r\ntargetGround: true\r\nareaDamage: 5400\r\n\r\n#hullDamageMultiplier:0 for EMP version\r\n#hullDamageMultiplier: 0\r\n\r\nareaHitAirAndLandAtSameTime: true\r\nalwaysVisibleInFog: true\r\n\r\nareaRadius: 250\r\n\r\nareaExpandTime:75\r\n\r\ndeflectionPower:-1\r\n\r\n\r\nshouldRevealFog:true\r\nnukeWeapon:true\r\n\r\nlightColor: #FFEEEE00\r\nlightSize: 1\r\n\r\nfriendlyFire: true\r\n\r\n#trailEffect: true\r\ntrailEffect: CUSTOM:projectileTrail\r\ntrailEffectRate:4\r\n\r\n[effect_projectileTrail]\r\n\r\nstripIndex: effects\r\nframeIndex: 0\r\n\r\n\r\nlife: 120\r\nfadeOut: true\r\nattachedToUnit: false\r\ncolor: #FFFFFF\r\nfadeInTime:5\r\nscaleFrom: 0.5\r\nscaleTo: 3.5\r\nalpha: 0.6\r\ndrawUnderUnits:false\r\n#ySpeedRelative:-1\r\natmospheric:true\r\n\r\ndirOffsetRandom:180\r\n\r\nshadow:true\r\n\r\nxSpeedAbsoluteRandom: 0.2\r\nySpeedAbsoluteRandom: 0.2\r\n\r\n\r\n[effect_nukeLaunch_wave]\r\npriority:high\r\n\r\nstripIndex:shockwave\r\nlife: 50\r\nscaleFrom: 0.5\r\nscaleTo: 2.5\r\n\r\n[effect_nukeLaunch_smoke]\r\npriority:high\r\n\r\nxOffsetAbsoluteRandom: 10\r\nyOffsetAbsoluteRandom: 10\r\n\r\nframeIndex: 0\r\nstripIndex: smoke_black\r\n\r\nspawnChance: 0.3\r\n\r\nlife: 90\r\nfadeOut: true\r\nattachedToUnit: false\r\n#color: #fdc14d\r\ncolor: #FFEEEE00\r\n\r\nfadeInTime:5\r\nscaleFrom: 0.3\r\nscaleTo: 0.8\r\nalpha: 0.9\r\ndrawUnderUnits:false\r\nliveAfterAttachedDies: false\r\nhSpeed:0.4\r\nxSpeedAbsoluteRandom:0.9\r\nySpeedAbsoluteRandom:0.9\r\ndirOffsetRandom:180\r\natmospheric: true\r\n\r\n\r\n[effect_nukeLaunch_light]\r\nimage: SHARED:light_50.png\r\nlife: 40\r\nfadeOut: true\r\nattachedToUnit: true\r\ncolor: #FFFFFF\r\nscaleFrom: 1.7\r\nscaleTo: 1.7\r\nalpha: 0.7\r\ndrawUnderUnits:false\r\n\r\n\r\n\r\n[projectile_randomTankNuke]\r\n#tank nuke :p\r\n\r\ndirectDamage: 123\r\n\r\nspawnUnit: tank\r\n\r\nlife: 99999\r\nspeed: 0.1\r\ntargetSpeed: 2.7\r\ntargetSpeedAcceleration:0.02\r\n\r\ntrailEffect: true\r\nlargeHitEffect: true\r\nballistic: true\r\nballistic_delaymove_height:80\r\nballistic_height: 210\r\nframe: 0\r\nshadowFrame:1\r\n\r\ndrawType:1\r\n\r\ntargetGround: true\r\n\r\ndeflectionPower:-1\r\n\r\nlightColor: #FFEEEE00\r\nlightSize: 1\r\n\r\n\r\n\r\n[arm_1]\r\nx:0\r\ny:0\r\nimage_end:Silotapa.png\r\ndrawOverBody:true\r\n\r\n#x:13\r\n#y:-9\r\n\r\n\r\n[animation_fireNuke]\r\n\r\nblendIn: 4s\r\nblendOut: 4.5s\r\n\r\narm1_0: {x:0, y:30}\r\n\r\n\r\n#arm1_0s: {x:0, y:0}\r\n#arm2_0s: {x:0, y:0} \r\n\r\n#arm1_1.400s: {x:10, y:-8}\r\n#arm2_1.400s: {x:-9, y:5}\r\n\r\n\r\n\r\n\r\n\r\n[ai]\r\n\r\nbuildPriority: 0.01\r\n\r\nnoneInBaseExtraPriority: 0.04\r\n\r\nnoneGlobalExtraPriority: 0.1\r\n\r\n\r\nmaxEachBase: ${AI_9A_NUCLEAR_STRUCTURES_MAXEACHBASE_0}\r\n\r\nai_upgradePriority: 0.2\r\n\r\n\r\n\r\n",
       "after_text": "[core]\r\ncopyFrom: ROOT:generic/0_common_builds.template, ROOT:config/unit_limits.template\r\n\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=100\r\n[core]\r\nname: nukeLauncherEast\r\nclass: CustomUnitMetadata\r\n\r\n\r\n#typo in original\r\ndisplayLocaleKey: NukeLaucher\r\n\r\n\r\n\r\n\r\nisLockedIfGameModeNoNuke:true\r\n\r\n\r\n#extraBuildRangeWhenBuildingThis: 90\r\nprice: 45000,power=100\r\nmaxHp: 6500\r\nmass: 9000\r\n\r\n#footprint used for collisions with units (left, up, right, down)\r\nfootprint: -1,-2,1,1\r\n\r\n#used for placement, and placement of other buildings\r\nconstructionFootprint: -1,-2,1,1\r\n\r\n\r\ntechLevel: 1\r\nbuildSpeed: 130s\r\n#availableInDemo: true\r\n\r\nradius: 35\r\n#displayRadius: 25\r\nisBio: false\r\nisBuilding: true\r\ntags: building,nuke\r\n\r\nexit_x:0\r\nexit_y:-1\r\n\r\n[action_buildNuke]\r\nprice:  11000\r\ntext: i:gui.actions.buildNuke\r\ndescription:i:gui.actions.buildNuke.description\r\ndisplayType: NONE\r\nbuildSpeed: 60s\r\npos: 0.2\r\nisActive:if self.ammoIncludingQueued(lessThan=4)\r\naddResources: ammo=1\r\n\r\niconImage: SHARED:icon_build.png\r\n\r\n[action_launchNuke]\r\nfireTurretXAtGround: siloTop\r\nprice:  ammo=1\r\n\r\ntext: i:gui.actions.launchNuke\r\ndescription:i:gui.actions.launchNuke.description\r\ndisplayType: action\r\nbuildSpeed: 5.5s\r\npos: 0.1\r\nwhenBuilding_playAnimation: fireNuke\r\ndisplayRemainingStockpile: true\r\nhighPriorityQueue: true\r\nonlyOneUnitAtATime: true\r\n\r\n\r\n#isAlsoViewableByEnemies: true\r\niconImage: SHARED:icon_attack_point.png\r\n\r\n\r\n[graphics]\r\ntotal_frames: 1\r\n\timageScale: 0.8\r\nimage:        silotop.png\r\nimage_back:   backblue.png\r\nimage_wreak:  wreck.png\r\n\r\ndrawLayer: bottom\r\n\r\n#scaleImagesTo: 20\r\n#scaleTurretImagesTo: 9\r\n\r\n#AUTO\r\nimage_shadow: NONE\r\nshadowOffsetX:1\r\nshadowOffsetY:1\r\n\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   true\r\ncanAttackUnderwaterUnits: false\r\nmaxAttackRange: 9999\r\n\r\n\r\n[movement]\r\nmovementType: NONE\r\nmoveSpeed: 0\r\nmoveAccelerationSpeed: 0.01\r\nmoveDecelerationSpeed: 0.01\r\n\r\nmaxTurnSpeed: 0\r\nturnAcceleration: 0.1\r\n\r\n\r\n\r\n\r\n[turret_siloTop]\r\n#nuke turret\r\ncanShoot: false\r\n\r\nx: 0\r\ny: -5\r\nidleDir:0\r\n\r\ninvisible: true\r\n\r\nshoot_sound:nuke_launch\r\nshoot_sound_vol:0.27\r\nshoot_light:#FFEECCCC\r\n\r\nprojectile: nukeProjectile\r\nsize: 1\r\n\r\nturnSpeed: 40\r\n\r\n\r\n#shoot_flame:shockwave\r\nshoot_flame:custom:nukeLaunch_wave, custom:nukeLaunch_light\r\n#custom:nukeLaunch_smoke*6\r\n\r\n\r\nlimitingMinRange: 260\r\n\r\n[projectile_nukeProjectile]\r\n#nuke\r\ntags: nuke,bmdStrategic,bmdNuclear,bmdBallistic,bmdTarget\r\nimage:missile.png\r\n\tdrawSize: 0.8\r\ndirectDamage: 123\r\n\r\nlife: 99999\r\nspeed: 0.1\r\ntargetSpeed: 9\r\ntargetSpeedAcceleration:0.02\r\n\r\n\r\nlargeHitEffect: true\r\nballistic: true\r\nballistic_delaymove_height:80\r\nballistic_height: 210\r\nframe: 0\r\nshadowFrame:1\r\n\r\ndrawType:1\r\n\r\ntargetGround: true\r\nareaDamage: 5400\r\n\r\n#hullDamageMultiplier:0 for EMP version\r\n#hullDamageMultiplier: 0\r\n\r\nareaHitAirAndLandAtSameTime: true\r\nalwaysVisibleInFog: true\r\n\r\nareaRadius: 250\r\n\r\nareaExpandTime:75\r\n\r\ndeflectionPower:-1\r\n\r\n\r\nshouldRevealFog:true\r\nnukeWeapon:true\r\n\r\nlightColor: #FFEEEE00\r\nlightSize: 1\r\n\r\nfriendlyFire: true\r\n\r\n#trailEffect: true\r\ntrailEffect: CUSTOM:projectileTrail\r\ntrailEffectRate:4\r\n\r\n[effect_projectileTrail]\r\n\r\nstripIndex: effects\r\nframeIndex: 0\r\n\r\n\r\nlife: 120\r\nfadeOut: true\r\nattachedToUnit: false\r\ncolor: #FFFFFF\r\nfadeInTime:5\r\nscaleFrom: 0.5\r\nscaleTo: 3.5\r\nalpha: 0.6\r\ndrawUnderUnits:false\r\n#ySpeedRelative:-1\r\natmospheric:true\r\n\r\ndirOffsetRandom:180\r\n\r\nshadow:true\r\n\r\nxSpeedAbsoluteRandom: 0.2\r\nySpeedAbsoluteRandom: 0.2\r\n\r\n\r\n[effect_nukeLaunch_wave]\r\npriority:high\r\n\r\nstripIndex:shockwave\r\nlife: 50\r\nscaleFrom: 0.5\r\nscaleTo: 2.5\r\n\r\n[effect_nukeLaunch_smoke]\r\npriority:high\r\n\r\nxOffsetAbsoluteRandom: 10\r\nyOffsetAbsoluteRandom: 10\r\n\r\nframeIndex: 0\r\nstripIndex: smoke_black\r\n\r\nspawnChance: 0.3\r\n\r\nlife: 90\r\nfadeOut: true\r\nattachedToUnit: false\r\n#color: #fdc14d\r\ncolor: #FFEEEE00\r\n\r\nfadeInTime:5\r\nscaleFrom: 0.3\r\nscaleTo: 0.8\r\nalpha: 0.9\r\ndrawUnderUnits:false\r\nliveAfterAttachedDies: false\r\nhSpeed:0.4\r\nxSpeedAbsoluteRandom:0.9\r\nySpeedAbsoluteRandom:0.9\r\ndirOffsetRandom:180\r\natmospheric: true\r\n\r\n\r\n[effect_nukeLaunch_light]\r\nimage: SHARED:light_50.png\r\nlife: 40\r\nfadeOut: true\r\nattachedToUnit: true\r\ncolor: #FFFFFF\r\nscaleFrom: 1.7\r\nscaleTo: 1.7\r\nalpha: 0.7\r\ndrawUnderUnits:false\r\n\r\n\r\n\r\n[projectile_randomTankNuke]\r\n#tank nuke :p\r\n\r\ndirectDamage: 123\r\n\r\nspawnUnit: tank\r\n\r\nlife: 99999\r\nspeed: 0.1\r\ntargetSpeed: 2.7\r\ntargetSpeedAcceleration:0.02\r\n\r\ntrailEffect: true\r\nlargeHitEffect: true\r\nballistic: true\r\nballistic_delaymove_height:80\r\nballistic_height: 210\r\nframe: 0\r\nshadowFrame:1\r\n\r\ndrawType:1\r\n\r\ntargetGround: true\r\n\r\ndeflectionPower:-1\r\n\r\nlightColor: #FFEEEE00\r\nlightSize: 1\r\n\r\n\r\n\r\n[arm_1]\r\nx:0\r\ny:0\r\nimage_end:Silotapa.png\r\ndrawOverBody:true\r\n\r\n#x:13\r\n#y:-9\r\n\r\n\r\n[animation_fireNuke]\r\n\r\nblendIn: 4s\r\nblendOut: 4.5s\r\n\r\narm1_0: {x:0, y:30}\r\n\r\n\r\n#arm1_0s: {x:0, y:0}\r\n#arm2_0s: {x:0, y:0} \r\n\r\n#arm1_1.400s: {x:10, y:-8}\r\n#arm2_1.400s: {x:-9, y:5}\r\n\r\n\r\n\r\n\r\n\r\n[ai]\r\n\r\nbuildPriority: 0.01\r\n\r\nnoneInBaseExtraPriority: 0.04\r\n\r\nnoneGlobalExtraPriority: 0.1\r\n\r\n\r\nmaxEachBase: ${AI_9A_NUCLEAR_STRUCTURES_MAXEACHBASE_0}\r\n\r\nai_upgradePriority: 0.2\r\n\r\n\r\n\r\n"
+    },
+    {
+      "file": "generic/missile_defense.template",
+      "before_text": "# Mechanics only: safe to add to an existing ship without replacing its weapons.\n[core]\ncopyFrom: ROOT:config/missile_defense.template, ROOT:config/unit_limits.template, ROOT:generic/missile_defense_actions.template\n@global BMD_INITIALLY_ENABLED: true\ndefineUnitMemory: bool bmdEnabled, bool bmdAssisted, bool bmdHit, float bmdRoll, float bmdSecond, float bmdNextShot, float bmdNextReload, unit bmdRadar, unit bmdTargetRadar\nautoTriggerCheckRate: every8Frames\nautoTriggerCooldownTime: 0.2s\n\n[resource_bmdAmmo]\ndisplayName: Interceptors\ndisplayName_ru: Перехватчики\ndisplayRoundedDown: true\nhidden: true\n[resource_bmdSoloGate]\nhidden: true\n[resource_bmdRadarGate]\nhidden: true\n\n[hiddenAction_bmdInitialize]\nautoTriggerOnEvent: created\nsetResourcesWithLogic: bmdAmmo=select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})), bmdSoloGate=0, bmdRadarGate=0\nsetUnitMemory: bmdEnabled=${BMD_INITIALLY_ENABLED}, bmdNextReload=self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD})), bmdSecond=-1\n\n# Cheap clock predicate; spatial queries run at most once per game second.\n[hiddenAction_bmdClock]\nautoTrigger: if int(self.timeAlive()/${BMD_STATE_INTERVAL}) > memory.bmdSecond\nsetUnitMemory: bmdSecond=int(self.timeAlive()/${BMD_STATE_INTERVAL})\nalsoTriggerAction: bmdRefreshRadar, bmdReload, bmdArm\n\n[hiddenAction_bmdRefreshRadar]\nsetUnitMemory: bmdRadar=select(memory.bmdEnabled,nearestUnit(withTag='bmdRadarOnline', withinRange=${BMD_RADAR_COVERAGE}, relation='own'),null)\nalsoTriggerAction: bmdSetMode\n[hiddenAction_bmdSetMode]\nsetUnitMemory: bmdAssisted=memory.bmdEnabled and memory.bmdRadar != null and memory.bmdRadar.completed and memory.bmdRadar.readUnitMemory('radarEnabled',type='bool',default=false) and memory.bmdRadar.resource(type='power') >= 0\n\n[hiddenAction_bmdReload]\nrequireConditional: if self.resource(type='bmdAmmo') < select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})) and self.timeAlive() >= memory.bmdNextReload\nsetResourcesWithLogic: bmdAmmo=min(select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})), self.resource(type='bmdAmmo')+1)\nsetUnitMemory: bmdNextReload=self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))\n[hiddenAction_bmdArm]\nrequireConditional: if memory.bmdEnabled and self.completed and self.timeAlive() >= memory.bmdNextShot\nsetResourcesWithLogic: bmdSoloGate=select(memory.bmdAssisted,0,1), bmdRadarGate=select(memory.bmdAssisted,1,0)\n\n# Called by native interception only AFTER one round and a gate have been spent.\n# No random expression in autoTrigger or altProjectileCondition.\n[hiddenAction_bmdAttempt]\nsetResourcesWithLogic: bmdSoloGate=0, bmdRadarGate=0\nsetUnitMemory: bmdRoll=rnd(0,1), bmdNextShot=self.timeAlive()+${BMD_SHOT_INTERVAL}, bmdNextReload=select(self.resource(type='bmdAmmo') == (select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))-1),self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD})),memory.bmdNextReload), bmdTargetRadar=createMarker(thisActionTarget.x,thisActionTarget.y,teamId=self.teamId).nearestUnit(withTag='bmdRadarOnline',withinRange=${BMD_RADAR_COVERAGE},relation='own')\nalsoTriggerAction: bmdRefreshRadar, bmdResolveAttempt\n[hiddenAction_bmdResolveAttempt]\nsetUnitMemory: bmdHit=memory.bmdRoll < min(${BMD_MAX_INTERCEPT_CHANCE},select(memory.bmdAssisted and memory.bmdTargetRadar != null and memory.bmdTargetRadar.completed and memory.bmdTargetRadar.readUnitMemory('radarEnabled',type='bool',default=false) and memory.bmdTargetRadar.resource(type='power') >= 0,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(distanceBetween(self,thisActionTarget) < ${BMD_STANDALONE_RANGE},select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})),0)))\n\n[turret_bmdSolo]\nx: 0\ny: 0\nheight: ${BMD_LAUNCH_HEIGHT}\ninvisible: true\ncanShoot: false\nprojectile: bmdMiss\naltProjectile: bmdHit\naltProjectileCondition: if memory.bmdHit\nresourceUsage: bmdAmmo=1,bmdSoloGate=1\ninterceptProjectiles_withTags: bmdTarget\ninterceptProjectiles_andUnderDistance: ${BMD_STANDALONE_RANGE}\ninterceptProjectiles_andTargetingGroundUnderDistance: -1\ninterceptProjectiles_andOverHeight: 0\nonShoot_triggerActions: bmdAttempt\n[turret_bmdRadar]\nx: 0\ny: 0\nheight: ${BMD_LAUNCH_HEIGHT}\ncopyFrom: bmdSolo\n# Native turret copyFrom does not copy onShoot_triggerActions (bn.a(bn)).\n# Both launch paths must invoke the same paid, deterministic attempt action.\nonShoot_triggerActions: bmdAttempt\nresourceUsage: bmdAmmo=1,bmdRadarGate=1\ninterceptProjectiles_andUnderDistance: ${BMD_RADAR_RANGE}\n\n[projectile_bmdMiss]\n# Expiry alone is unsafe: the engine tests collision before deleting life=0.\n# Negative launch height + zero velocity guarantees separation from height>0 targets.\nlife: 0\nspeed: 0\ntargetSpeed: 0\ninitialUnguidedSpeedHeight: 0\ninitialUnguidedSpeedX: 0\ninitialUnguidedSpeedY: 0\ngravity: 0\ninstant: false\nballistic: false\nexplodeOnEndOfLife: false\ndirectDamage: 0\nareaDamage: 0\nareaRadius: 0\ninvisible: true\nexplodeEffect: NONE\nexplodeEffectOnShield: NONE\ndeflectionPower: -1\ninterceptProjectile_removeTargetLifeOnly: false\n[projectile_bmdHit]\n@copyFromSection: projectile_bmdMiss\ninstant: true\nlife: 1\nexplodeEffect: CUSTOM:bmdIntercept\n\n[effect_bmdIntercept]\nlife: 10\npriority: low\ncolor: #c2e9ff\nscaleFrom: 0.4\nscaleTo: 1.2\nalpha: 0.6\ndrawUnderUnits: false\n\n[action_bmdStatus]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled\ntext: Tier ${BMD_TIER}: %{self.resource(type='bmdAmmo')} / %{select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))}\ntext_ru: Эшелон ${BMD_TIER}: %{self.resource(type='bmdAmmo')} / %{select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))}\ndescription: Chance: %{select(memory.bmdAssisted,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})))*100}% per eligible attempt\\nRange: %{select(memory.bmdAssisted,${BMD_RADAR_RANGE},${BMD_STANDALONE_RANGE})}\\nOne interceptor / %{select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))}s; shot interval >= ${BMD_SHOT_INTERVAL}s. Restoration is checked once per game second. Target must be covered by radar for assisted interception.\ndescription_ru: Шанс: %{select(memory.bmdAssisted,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})))*100}% на допустимую попытку\\nРадиус: %{select(memory.bmdAssisted,${BMD_RADAR_RANGE},${BMD_STANDALONE_RANGE})}\\nОдин перехватчик / %{select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))} сек.; интервал пусков >= ${BMD_SHOT_INTERVAL} сек. Восстановление проверяется раз в игровую секунду. Усиленный перехват требует покрытия цели РЛС.\n[action_bmdAutonomous]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and not memory.bmdAssisted\ntext: Autonomous mode\ntext_ru: Автономный режим\n[action_bmdAssisted]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and memory.bmdAssisted\ntext: Radar assisted\ntext_ru: Поддержка РЛС\n[action_bmdEmpty]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') < 1\ntext: Out of interceptors\ntext_ru: Нет перехватчиков\n[action_bmdReloading]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') > 0 and self.resource(type='bmdAmmo') < select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))\ntext: Reloading\ntext_ru: Перезарядка\n[action_bmdReady]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') > 0 and self.timeAlive() >= memory.bmdNextShot\ntext: Operational\ntext_ru: Готов к перехвату\n",
+      "after_text": "# Mechanics only: safe to add to an existing ship without replacing its weapons.\n[core]\ncopyFrom: ROOT:config/missile_defense.template, ROOT:config/unit_limits.template, ROOT:generic/missile_defense_actions.template\n@global BMD_INITIALLY_ENABLED: true\ndefineUnitMemory: bool bmdEnabled, bool bmdAssisted, bool bmdHit, float bmdRoll, float bmdSecond, float bmdNextShot, float bmdNextReload, unit bmdRadar, unit bmdTargetRadar\nautoTriggerCheckRate: every8Frames\nautoTriggerCooldownTime: 0.2s\n\n[resource_bmdAmmo]\ndisplayName: Interceptors\ndisplayName_ru: Перехватчики\ndisplayRoundedDown: true\nhidden: true\n[resource_bmdSoloGate]\nhidden: true\n[resource_bmdRadarGate]\nhidden: true\n\n[hiddenAction_bmdInitialize]\nautoTriggerOnEvent: created\nsetResourcesWithLogic: bmdAmmo=select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})), bmdSoloGate=0, bmdRadarGate=0\nsetUnitMemory: bmdEnabled=${BMD_INITIALLY_ENABLED}, bmdNextReload=self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD})), bmdSecond=-1\n\n# Cheap clock predicate; spatial queries run at most once per game second.\n[hiddenAction_bmdClock]\nautoTrigger: if int(self.timeAlive()/${BMD_STATE_INTERVAL}) > memory.bmdSecond\nsetUnitMemory: bmdSecond=int(self.timeAlive()/${BMD_STATE_INTERVAL})\nalsoTriggerAction: bmdRefreshRadar, bmdReload, bmdArm\n\n[hiddenAction_bmdRefreshRadar]\nsetUnitMemory: bmdRadar=select(memory.bmdEnabled,nearestUnit(withTag='bmdRadarOnline', withinRange=${BMD_RADAR_COVERAGE}, relation='own'),null)\nalsoTriggerAction: bmdSetMode\n[hiddenAction_bmdSetMode]\nsetUnitMemory: bmdAssisted=memory.bmdEnabled and memory.bmdRadar != null and memory.bmdRadar.completed and memory.bmdRadar.readUnitMemory('radarEnabled',type='bool',default=false) and memory.bmdRadar.resource(type='power') >= 0\n\n[hiddenAction_bmdReload]\nrequireConditional: if self.resource(type='bmdAmmo') < select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})) and self.timeAlive() >= memory.bmdNextReload\nsetResourcesWithLogic: bmdAmmo=min(select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO})), self.resource(type='bmdAmmo')+1)\nsetUnitMemory: bmdNextReload=self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))\n[hiddenAction_bmdArm]\nrequireConditional: if memory.bmdEnabled and self.completed and self.timeAlive() >= memory.bmdNextShot\nsetResourcesWithLogic: bmdSoloGate=select(memory.bmdAssisted,0,1), bmdRadarGate=select(memory.bmdAssisted,1,0)\n\n# Called by native interception only AFTER one round and a gate have been spent.\n# No random expression in autoTrigger or altProjectileCondition.\n[hiddenAction_bmdAttempt]\nsetResourcesWithLogic: bmdSoloGate=0, bmdRadarGate=0\nsetUnitMemory: bmdRoll=rnd(0,1), bmdNextShot=self.timeAlive()+${BMD_SHOT_INTERVAL}, bmdNextReload=select(self.resource(type='bmdAmmo') == (select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))-1),self.timeAlive()+select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD})),memory.bmdNextReload), bmdTargetRadar=createMarker(thisActionTarget.x,thisActionTarget.y,teamId=self.teamId).nearestUnit(withTag='bmdRadarOnline',withinRange=${BMD_RADAR_COVERAGE},relation='own')\nalsoTriggerAction: bmdRefreshRadar, bmdResolveAttempt\n[hiddenAction_bmdResolveAttempt]\nsetUnitMemory: bmdHit=memory.bmdRoll < min(${BMD_MAX_INTERCEPT_CHANCE},select(memory.bmdAssisted and memory.bmdTargetRadar != null and memory.bmdTargetRadar.completed and memory.bmdTargetRadar.readUnitMemory('radarEnabled',type='bool',default=false) and memory.bmdTargetRadar.resource(type='power') >= 0,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(distanceBetween(self,thisActionTarget) < ${BMD_STANDALONE_RANGE},select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})),0)))\n\n[turret_bmdSolo]\nx: 0\ny: 0\nheight: ${BMD_LAUNCH_HEIGHT}\ninvisible: true\ncanShoot: false\nprojectile: bmdMiss\naltProjectile: bmdHit\naltProjectileCondition: if memory.bmdHit\nresourceUsage: bmdAmmo=1,bmdSoloGate=1\nshoot_flame: smoke\nshoot_light: #ffcc00\ninterceptProjectiles_withTags: bmdTarget\ninterceptProjectiles_andUnderDistance: ${BMD_STANDALONE_RANGE}\ninterceptProjectiles_andTargetingGroundUnderDistance: -1\ninterceptProjectiles_andOverHeight: 0\nonShoot_triggerActions: bmdAttempt\n[turret_bmdRadar]\nx: 0\ny: 0\nheight: ${BMD_LAUNCH_HEIGHT}\ncopyFrom: bmdSolo\n# Native turret copyFrom does not copy onShoot_triggerActions (bn.a(bn)).\n# Both launch paths must invoke the same paid, deterministic attempt action.\nonShoot_triggerActions: bmdAttempt\nresourceUsage: bmdAmmo=1,bmdRadarGate=1\ninterceptProjectiles_andUnderDistance: ${BMD_RADAR_RANGE}\n\n[projectile_bmdMiss]\n# Expiry alone is unsafe: the engine tests collision before deleting life=0.\n# Negative launch height + zero velocity guarantees separation from height>0 targets.\nlife: 0\nspeed: 0\ntargetSpeed: 0\ninitialUnguidedSpeedHeight: 0\ninitialUnguidedSpeedX: 0\ninitialUnguidedSpeedY: 0\ngravity: 0\ninstant: false\nballistic: false\nexplodeOnEndOfLife: false\ndirectDamage: 0\nareaDamage: 0\nareaRadius: 0\ninvisible: false\nexplodeEffect: NONE\nexplodeEffectOnShield: NONE\ndeflectionPower: -1\ninterceptProjectile_removeTargetLifeOnly: false\nimage: ROOT:common/bmd_interceptor_missile.png\ndrawSize: 0.8\ntrailEffect: true\ntrailEffectRate: 2\nspawnProjectilesOnCreate: bmdVisual(offsetHeight=16)\n[projectile_bmdHit]\n@copyFromSection: projectile_bmdMiss\ninstant: true\nlife: 1\nexplodeEffect: CUSTOM:bmdIntercept\ninvisible: false\nimage: ROOT:common/bmd_interceptor_missile.png\ndrawSize: 0.8\ntrailEffect: true\ntrailEffectRate: 2\nspawnProjectilesOnCreate: bmdVisual(offsetHeight=16)\n\n[projectile_bmdVisual]\n# Display-only interceptor flight: the logic projectile resolves the native roll\n# immediately, while this standard projectile carries the visible sprite.\n# Texture nose points up; the engine rotates custom projectile images along\n# the flight direction automatically. offsetHeight=16 cancels BMD_LAUNCH_HEIGHT.\nlife: 100\nspeed: 8\ntargetSpeed: 0\ninitialUnguidedSpeedHeight: 0\ninitialUnguidedSpeedX: 0\ninitialUnguidedSpeedY: 0\ngravity: 0\ninstant: false\nballistic: false\nexplodeOnEndOfLife: false\ndirectDamage: 0\nareaDamage: 0\nareaRadius: 0\ninvisible: false\nturnSpeed: -1\nimage: ROOT:common/bmd_interceptor_missile.png\ndrawSize: 0.8\ntrailEffect: true\ntrailEffectRate: 2\nexplodeEffect: NONE\nexplodeEffectOnShield: NONE\ndeflectionPower: -1\n\n[effect_bmdIntercept]\nlife: 10\npriority: low\ncolor: #c2e9ff\nscaleFrom: 0.4\nscaleTo: 1.2\nalpha: 0.6\ndrawUnderUnits: false\n\n[action_bmdStatus]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled\ntext: Tier ${BMD_TIER}: %{self.resource(type='bmdAmmo')} / %{select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))}\ntext_ru: Эшелон ${BMD_TIER}: %{self.resource(type='bmdAmmo')} / %{select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))}\ndescription: Chance: %{select(memory.bmdAssisted,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})))*100}% per eligible attempt\\nRange: %{select(memory.bmdAssisted,${BMD_RADAR_RANGE},${BMD_STANDALONE_RANGE})}\\nOne interceptor / %{select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))}s; shot interval >= ${BMD_SHOT_INTERVAL}s. Restoration is checked once per game second. Target must be covered by radar for assisted interception.\ndescription_ru: Шанс: %{select(memory.bmdAssisted,select(${BMD_TIER} == 1,${BMD_TIER1_RADAR_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_RADAR_CHANCE},${BMD_TIER3_RADAR_CHANCE})),select(${BMD_TIER} == 1,${BMD_TIER1_STANDALONE_CHANCE},select(${BMD_TIER} == 2,${BMD_TIER2_STANDALONE_CHANCE},${BMD_TIER3_STANDALONE_CHANCE})))*100}% на допустимую попытку\\nРадиус: %{select(memory.bmdAssisted,${BMD_RADAR_RANGE},${BMD_STANDALONE_RANGE})}\\nОдин перехватчик / %{select(${BMD_TIER} == 1,${BMD_TIER1_RELOAD},select(${BMD_TIER} == 2,${BMD_TIER2_RELOAD},${BMD_TIER3_RELOAD}))} сек.; интервал пусков >= ${BMD_SHOT_INTERVAL} сек. Восстановление проверяется раз в игровую секунду. Усиленный перехват требует покрытия цели РЛС.\n[action_bmdAutonomous]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and not memory.bmdAssisted\ntext: Autonomous mode\ntext_ru: Автономный режим\n[action_bmdAssisted]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and memory.bmdAssisted\ntext: Radar assisted\ntext_ru: Поддержка РЛС\n[action_bmdEmpty]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') < 1\ntext: Out of interceptors\ntext_ru: Нет перехватчиков\n[action_bmdReloading]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') > 0 and self.resource(type='bmdAmmo') < select(${BMD_TIER} == 1,${BMD_TIER1_AMMO},select(${BMD_TIER} == 2,${BMD_TIER2_AMMO},${BMD_TIER3_AMMO}))\ntext: Reloading\ntext_ru: Перезарядка\n[action_bmdReady]\ndisplayType: infoOnly\nisVisible: if memory.bmdEnabled and self.resource(type='bmdAmmo') > 0 and self.timeAlive() >= memory.bmdNextShot\ntext: Operational\ntext_ru: Готов к перехвату\n"
     }
   ],
   "original_sha256": {
@@ -127,7 +384,8 @@
     "Factions/0_Units Navy/2a_frigate_destroyer_cruiser_role/ticonderoga/ticonderoga.ini": "426e740863c5fb570e87e7e18c1e90f21615b8261b79d0200cc959fffc33f504",
     "Factions/0_Units Navy/2a_frigate_destroyer_cruiser_role/KongoClass/Horizonclass frigate.ini": "a36dd1d2fc561de4ffd29a27c3027759951758353e2f136d071b8ade5cc5dc6b",
     "Factions/0_Units Navy/2a_frigate_destroyer_cruiser_role/f100_SP/f100_SP.ini": "6678dad998b3f31d539269dbcd6b73cd09348eac1b1ebbf01ece43aaf82b7dc3",
-    "Factions/0_Units Land/5c_spaa/Patriot_US/patriot.ini": "8b63ca71e718f5a37913a5c55c337042313ac09efebbc64dae274d19f736f6e5"
+    "Factions/0_Units Land/5c_spaa/Patriot_US/patriot.ini": "8b63ca71e718f5a37913a5c55c337042313ac09efebbc64dae274d19f736f6e5",
+    "generic/missile_defense.template": "ffc40428450f67696c6a03383d773087ab2d80c62dbe53b10fa71241881e95b8"
   },
   "new_configs": [
     "Factions/0_Builds/0d_base_defenses/missile_defense_radars/chn.ini",
@@ -331,7 +589,8 @@
     "Factions/0_Units Land/missile_defense/RU/bmdS500/body.png",
     "Factions/0_Units Land/missile_defense/RU/bmdS500/deployed.png",
     "Factions/0_Units Land/missile_defense/RU/bmdS500/deployed_wreck.png",
-    "Factions/0_Units Land/missile_defense/RU/bmdS500/wreck.png"
+    "Factions/0_Units Land/missile_defense/RU/bmdS500/wreck.png",
+    "common/bmd_interceptor_missile.png"
   ],
   "new_localization_configs": [
     "Factions/0_Builds/0d_base_defenses/missile_defense_radars/chn.ini",

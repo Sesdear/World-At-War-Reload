@@ -60,6 +60,8 @@ projectile: bmdMiss
 altProjectile: bmdHit
 altProjectileCondition: if memory.bmdHit
 resourceUsage: bmdAmmo=1,bmdSoloGate=1
+shoot_flame: smoke
+shoot_light: #ffcc00
 interceptProjectiles_withTags: bmdTarget
 interceptProjectiles_andUnderDistance: ${BMD_STANDALONE_RANGE}
 interceptProjectiles_andTargetingGroundUnderDistance: -1
@@ -92,16 +94,55 @@ explodeOnEndOfLife: false
 directDamage: 0
 areaDamage: 0
 areaRadius: 0
-invisible: true
+invisible: false
 explodeEffect: NONE
 explodeEffectOnShield: NONE
 deflectionPower: -1
 interceptProjectile_removeTargetLifeOnly: false
+image: ROOT:common/bmd_interceptor_missile.png
+drawSize: 0.8
+trailEffect: true
+trailEffectRate: 2
+spawnProjectilesOnCreate: bmdVisual(offsetHeight=16)
 [projectile_bmdHit]
 @copyFromSection: projectile_bmdMiss
 instant: true
 life: 1
 explodeEffect: CUSTOM:bmdIntercept
+invisible: false
+image: ROOT:common/bmd_interceptor_missile.png
+drawSize: 0.8
+trailEffect: true
+trailEffectRate: 2
+spawnProjectilesOnCreate: bmdVisual(offsetHeight=16)
+
+[projectile_bmdVisual]
+# Display-only interceptor flight: the logic projectile resolves the native roll
+# immediately, while this standard projectile carries the visible sprite.
+# Texture nose points up; the engine rotates custom projectile images along
+# the flight direction automatically. offsetHeight=16 cancels BMD_LAUNCH_HEIGHT.
+life: 100
+speed: 8
+targetSpeed: 0
+initialUnguidedSpeedHeight: 0
+initialUnguidedSpeedX: 0
+initialUnguidedSpeedY: 0
+gravity: 0
+instant: false
+ballistic: false
+explodeOnEndOfLife: false
+directDamage: 0
+areaDamage: 0
+areaRadius: 0
+invisible: false
+turnSpeed: -1
+image: ROOT:common/bmd_interceptor_missile.png
+drawSize: 0.8
+trailEffect: true
+trailEffectRate: 2
+explodeEffect: NONE
+explodeEffectOnShield: NONE
+deflectionPower: -1
 
 [effect_bmdIntercept]
 life: 10
