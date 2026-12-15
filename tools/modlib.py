@@ -459,12 +459,99 @@ def aircraft_price_manifest(root=ROOT):
     return manifest
 
 
+@lru_cache(None)
+def aviation_price_manifest(root=ROOT):
+    fixture = root / 'docs/balance/aviation-price-changes.json'
+    if not fixture.is_file():
+        return {'files': [], 'effective_prices': []}
+    manifest = json.loads(fixture.read_text(encoding='utf-8'))
+    if manifest.get('schema') != 1:
+        raise ValueError('Unsupported aviation price preservation schema')
+    seen_files = set()
+    for row in manifest['files']:
+        rel = row.get('file')
+        if (not isinstance(rel, str) or rel in seen_files or '\\' in rel or '..' in Path(rel).parts
+                or Path(rel).as_posix() != rel or not rel.startswith('Factions/0_Units Air/')):
+            raise ValueError(f'Invalid aviation price configuration path: {rel}')
+        seen_files.add(rel)
+        if not (isinstance(row.get('before_sha256'), str) and re.fullmatch(r'[0-9a-f]{64}', row['before_sha256'])
+                and isinstance(row.get('after_sha256'), str) and re.fullmatch(r'[0-9a-f]{64}', row['after_sha256'])):
+            raise ValueError(f'{rel}: invalid aviation price SHA256')
+        if not isinstance(row.get('fields'), list) or not row['fields']:
+            raise ValueError(f'{rel}: empty aviation price fields')
+        for field in row['fields']:
+            if (field.get('section') != 'core' or field.get('key') != 'price'
+                    or not isinstance(field.get('before'), str) or not isinstance(field.get('after'), str)
+                    or field['before'] == field['after']
+                    or not isinstance(field.get('line'), int) or field['line'] < 1
+                    or not isinstance(field.get('before_line'), str)
+                    or not isinstance(field.get('after_line'), str)
+                    or not re.search(r'\bprice\s*[:=]', field['before_line'])
+                    or not re.search(r'\bprice\s*[:=]', field['after_line'])):
+                raise ValueError(f'{rel}: aviation price update contains a non-core-price field')
+    seen_effective = set()
+    for row in manifest['effective_prices']:
+        if (not isinstance(row.get('id'), str) or row['id'] != row['id'].lower()
+                or row['id'] in seen_effective
+                or row.get('section') != 'core' or row.get('key') != 'price'
+                or not isinstance(row.get('before'), str) or not isinstance(row.get('after'), str)
+                or row['before'] == row['after']):
+            raise ValueError('Invalid aviation effective price record')
+        seen_effective.add(row['id'])
+    return manifest
+
+
+def aviation_price_original_bytes(path, root=ROOT, content=None):
+    """Undo the exact reviewed aircraft/UAV price lines from the latest update."""
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    row = next((r for r in aviation_price_manifest(root)['files'] if r['file'] == rel), None)
+    if row is None:
+        return content
+    if hashlib.sha256(content).hexdigest() != row['after_sha256']:
+        raise ValueError(f'{rel}: differs from reviewed aviation price bytes')
+    bom = b'\xef\xbb\xbf' if content.startswith(b'\xef\xbb\xbf') else b''
+    lines = content.decode('utf-8-sig').splitlines(keepends=True)
+    for field in reversed(row['fields']):
+        position = field['line'] - 1
+        if position >= len(lines) or lines[position] != field['after_line']:
+            raise ValueError(f'{rel}: reviewed aviation price line differs')
+        lines[position] = field['before_line']
+    original = bom + ''.join(lines).encode('utf-8')
+    if hashlib.sha256(original).hexdigest() != row['before_sha256']:
+        raise ValueError(f'{rel}: aviation price before SHA256 differs')
+    changed = {(f['section'], f['key']) for f in row['fields']}
+    old_entries = entries(path, original)[0]
+    new_entries = entries(path, content)[0]
+    if ([(s, k, v) for s, k, v, _ in old_entries if (s, k) not in changed] !=
+            [(s, k, v) for s, k, v, _ in new_entries if (s, k) not in changed]):
+        raise ValueError(f'{rel}: aviation manifest hides a non-price change')
+    return original
+
+
+def aviation_price_original_effective(data, root=ROOT):
+    """Restore exact pre-update effective credits before older preservation layers."""
+    name = data.get('core', {}).get('name', '').lower()
+    result = data
+    for row in aviation_price_manifest(root)['effective_prices']:
+        if row['id'] != name:
+            continue
+        section, key = row['section'], row['key']
+        if data.get(section, {}).get(key) != row['after']:
+            raise ValueError(f'{name}: effective aviation price differs: {section}.{key}')
+        if result is data:
+            result = {s: dict(v) for s, v in data.items()}
+        result[section][key] = row['before']
+    return result
+
+
 def aircraft_original_bytes(path, root=ROOT, content=None):
     """Undo reviewed balance/price lines, retaining historical fixtures.
 
     Both complete-file hashes are checked. Any other edit (including a changed
     price outside this manifest) still fails the original preservation tests.
     """
+    content = aviation_price_original_bytes(path, root, content)
     content = aircraft_balance_original_bytes(path, root, content)
     content = unit_update_original_bytes(path, root, content)
     rel = path.relative_to(root).as_posix()
@@ -497,6 +584,7 @@ def aircraft_original_bytes(path, root=ROOT, content=None):
 
 def aircraft_original_effective(data, root=ROOT):
     """Normalize exact reviewed aircraft changes for historical preservation checks."""
+    data = aviation_price_original_effective(data, root)
     data = aircraft_balance_original_effective(data, root)
     name = data.get('core', {}).get('name', '').lower()
     update = unit_update_manifest(root)

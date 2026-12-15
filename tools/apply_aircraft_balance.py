@@ -22,7 +22,7 @@ from decimal import Decimal, InvalidOperation
 from fractions import Fraction
 from pathlib import Path
 
-from modlib import ROOT, entries
+from modlib import ROOT, entries, aviation_price_manifest
 from update_aircraft_prices import Index, excluded, patch_field, sha
 
 WORKBOOK = Path('Tables/World_At_War_Reload_Aircraft_Balance_600.xlsx')
@@ -550,8 +550,17 @@ def verify_values(plan):
 
 
 def preservation(root,manifest):
+    updated=aviation_price_manifest(root)
     idx=BalanceIndex(root,full=False)
     current=prices(idx)
+    # Allow only the exact reviewed aviation price update, restoring its old
+    # values before enforcing the historical zero-cost-change contract.
+    for row in updated['effective_prices']:
+        name=row['id']; key=row['section']+'.'+row['key']
+        actual=current.get(name,{}).get(key)
+        if actual!=row['after']:
+            raise ValueError(f'Aviation price preservation failed: {name} {key}: {actual!r} != {row["after"]!r}')
+        current[name][key]=row['before']
     before=manifest['prices']
     changed=[n for n in before if current.get(n)!=before[n]]
     extra=set(current)-set(before)
@@ -560,9 +569,15 @@ def preservation(root,manifest):
         raise ValueError(f'Cost/unit preservation failed: changed={changed[:10]} missing={sorted(missing)} extra={sorted(extra)}')
     current_files=game_files(root)
     edited={r['file']:r for r in manifest['files']}
+    revised={r['file']:r for r in updated['files']}
     errors=[]
     for path,before_sha in manifest['game_files'].items():
         expected=edited[path]['after_sha256'] if path in edited else before_sha
+        if path in revised:
+            previous=edited[path]['after_sha256'] if path in edited else before_sha
+            if previous!=revised[path]['before_sha256']:
+                raise ValueError(f'Aviation price before SHA differs from previous state: {path}')
+            expected=revised[path]['after_sha256']
         if current_files.get(path)!=expected:
             errors.append(path)
     extra_files=set(current_files)-set(manifest['game_files'])
@@ -570,10 +585,14 @@ def preservation(root,manifest):
         raise ValueError(f'Scope preservation failed: changed/missing={errors[:10]}, new={sorted(extra_files)}')
     # This proves that every non-aircraft inherits identical original files:
     # no modified file may be an ancestor of an unrelated pre-existing unit.
+    revised_units={r['id'] for r in updated['effective_prices']}
     for name,path in idx.units.items():
         if name in manifest['matches'] or name in HELPERS: continue
-        touched={p.relative_to(root).as_posix() for p in idx.ancestors(path)} & edited.keys()
-        if touched: raise ValueError(f'Unrelated unit inherits modified aircraft: {name}: {touched}')
+        touched={p.relative_to(root).as_posix() for p in idx.ancestors(path)} & (edited.keys() | revised.keys())
+        old_touched=touched & edited.keys()
+        new_touched=touched & revised.keys()
+        if old_touched or (new_touched and name not in revised_units):
+            raise ValueError(f'Unrelated unit inherits modified aircraft: {name}: {touched}')
     return len(before)
 
 
