@@ -14,6 +14,17 @@ public class ArsenalAcceptance extends BmdAcceptance {
   }
   throw new AssertionError("Missing production button "+producer.x.i()+" -> "+id);
  }
+ static void iskanderMenu(j factory,boolean russian) throws Exception {
+  int count=0;
+  for(Object object:factory.N()){
+   Object target=Class.forName("com.corrodinggames.rts.game.units.a.s").getMethod("i").invoke(object);
+   if(target instanceof com.corrodinggames.rts.game.units.custom.l){
+    String id=((com.corrodinggames.rts.game.units.custom.l)target).i().toLowerCase(Locale.ROOT);
+    if(id.equals("9k720")||id.equals("9k72030dep")||id.matches("ars_.*_9k720(?:30dep)?"))count++;
+   }
+  }
+  check(russian ? count==1 : count==0,"iskander_russia_only_"+factory.x.i());
+ }
  static void remove(j u){u.ci();l.B().cc.a(u);}
  static void fund(j u){
   u.bX.o=100000000;
@@ -76,11 +87,14 @@ public class ArsenalAcceptance extends BmdAcceptance {
    }
   }
   System.out.println("CHECK variants_loaded_and_runtime_stats="+variants+" buttons="+buttons+" factory_queue_completions="+queued+" nationalGuards="+guards);
+  j venezuelaFactory=make("VN_ModernFactory",1100,1100,0);
+  iskanderMenu(venezuelaFactory,false);remove(venezuelaFactory);
   for(String line:Files.readAllLines(Paths.get("engine-defenses.tsv"))){
    String[] r=line.split("\t");
    // Reset native building footprints and pathing between independent nations.
    ScriptEngine.getInstance().getRoot().startNew("maps/skirmish/[p2]Big Island (2p).tmx");
    j hq=make(r[1],1100,1100,0),factory=make(r[2],1000,1000,0),builder=make(r[4],1000,900,0);
+   iskanderMenu(factory,r[0].equals("RU"));
    hq.x.j("power").a(hq,10000);hq.bX.o=100000000;
    button(builder,r[3]);
    j radar=construct(builder,r[3]);check(bool(radar,"self.completed"),"radar_built_"+r[0]);

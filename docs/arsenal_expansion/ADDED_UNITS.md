@@ -1,6 +1,6 @@
 # Добавленные национальные варианты
 
-Всего 976 производимых вариантов / 1615 конфигураций с альтернативными состояниями.
+Всего 969 производимых вариантов / 1615 конфигураций с альтернативными состояниями.
 
 Число юнитов — доступные через дерево производства конфигурации юнитов, не являющихся зданиями, включая альтернативные состояния, общий арсенал ООН/наёмников и подфракции. Это не число уникальных моделей. ПРО и РЛС учтены отдельно, включая развёрнутые здания. Фактическое появление кнопок проверено движком; не все динамические ограничения сценария моделируются статическим обходом.
 
@@ -115,8 +115,8 @@
 | [ars_CH_2s19RUdep](<../../Factions/arsenal_expansion/CH/ars_CH_2s19RUdep.ini>) | [2s19RUdep](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
 | [ars_CH_2s1RU](<../../Factions/arsenal_expansion/CH/ars_CH_2s1RU.ini>) | [2s1RU](<../../Factions/0_Units Land/5a_spa/2s1 RU/2s1.ini>) | ch_modernfactory | P1 Modern Factory |
 | [ars_CH_2s1RUdep](<../../Factions/arsenal_expansion/CH/ars_CH_2s1RUdep.ini>) | [2s1RUdep](<../../Factions/0_Units Land/5a_spa/2s1 RU/2s1deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
-| [ars_CH_9K720](<../../Factions/arsenal_expansion/CH/ars_CH_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | ch_modernfactory | P1 Modern Factory |
-| [ars_CH_9K72030dep](<../../Factions/arsenal_expansion/CH/ars_CH_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
+| [ars_CH_9K720](<../../Factions/arsenal_expansion/CH/ars_CH_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
+| [ars_CH_9K72030dep](<../../Factions/arsenal_expansion/CH/ars_CH_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
 | [ars_CH_an12RU](<../../Factions/arsenal_expansion/CH/ars_CH_an12RU.ini>) | [an12RU](<../../Factions/0_Units Air/Air transports/an12 RU/an12RU.ini>) | ch_airstrip, ch_airstripext | P2 авиация/флот |
 | [ars_CH_artilleryGreen](<../../Factions/arsenal_expansion/CH/ars_CH_artilleryGreen.ini>) | [artilleryGreen](<../../Factions/0_Units Land/2b_ordnance/arty_green/artillery.ini>) | ch_lightfactory | P3 лёгкая техника/поддержка |
 | [ars_CH_artilleryGreendep](<../../Factions/arsenal_expansion/CH/ars_CH_artilleryGreendep.ini>) | [artilleryGreendep](<../../Factions/0_Units Land/2b_ordnance/arty_green/artillerydeployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
@@ -606,8 +606,8 @@
 | [ars_IRN_2s19RUdep](<../../Factions/arsenal_expansion/IRN/ars_IRN_2s19RUdep.ini>) | [2s19RUdep](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
 | [ars_IRN_2s1RU](<../../Factions/arsenal_expansion/IRN/ars_IRN_2s1RU.ini>) | [2s1RU](<../../Factions/0_Units Land/5a_spa/2s1 RU/2s1.ini>) | irn_modernfactory | P1 Modern Factory |
 | [ars_IRN_2s1RUdep](<../../Factions/arsenal_expansion/IRN/ars_IRN_2s1RUdep.ini>) | [2s1RUdep](<../../Factions/0_Units Land/5a_spa/2s1 RU/2s1deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
-| [ars_IRN_9K720](<../../Factions/arsenal_expansion/IRN/ars_IRN_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | irn_modernfactory | P1 Modern Factory |
-| [ars_IRN_9K72030dep](<../../Factions/arsenal_expansion/IRN/ars_IRN_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
+| [ars_IRN_9K720](<../../Factions/arsenal_expansion/IRN/ars_IRN_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
+| [ars_IRN_9K72030dep](<../../Factions/arsenal_expansion/IRN/ars_IRN_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
 | [ars_IRN_an12RU](<../../Factions/arsenal_expansion/IRN/ars_IRN_an12RU.ini>) | [an12RU](<../../Factions/0_Units Air/Air transports/an12 RU/an12RU.ini>) | irn_airstrip | P2 авиация/флот |
 | [ars_IRN_ATRU](<../../Factions/arsenal_expansion/IRN/ars_IRN_ATRU.ini>) | [ATRU](<../../Factions/0_Units Land/2b_ordnance/AT_RU/AT.ini>) | irn_lightfactory | P3 лёгкая техника/поддержка |
 | [ars_IRN_ATRUdep](<../../Factions/arsenal_expansion/IRN/ars_IRN_ATRUdep.ini>) | [ATRUdep](<../../Factions/0_Units Land/2b_ordnance/AT_RU/deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
@@ -663,8 +663,8 @@
 | --- | --- | --- | --- |
 | [ars_VN_2s19RU](<../../Factions/arsenal_expansion/VN/ars_VN_2s19RU.ini>) | [2s19RU](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 .ini>) | vn_modernfactory | P1 Modern Factory |
 | [ars_VN_2s19RUdep](<../../Factions/arsenal_expansion/VN/ars_VN_2s19RUdep.ini>) | [2s19RUdep](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
-| [ars_VN_9K720](<../../Factions/arsenal_expansion/VN/ars_VN_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | vn_modernfactory | P1 Modern Factory |
-| [ars_VN_9K72030dep](<../../Factions/arsenal_expansion/VN/ars_VN_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
+| [ars_VN_9K720](<../../Factions/arsenal_expansion/VN/ars_VN_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
+| [ars_VN_9K72030dep](<../../Factions/arsenal_expansion/VN/ars_VN_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
 | [ars_VN_an12RU](<../../Factions/arsenal_expansion/VN/ars_VN_an12RU.ini>) | [an12RU](<../../Factions/0_Units Air/Air transports/an12 RU/an12RU.ini>) | vn_airstrip | P2 авиация/флот |
 | [ars_VN_ATRU](<../../Factions/arsenal_expansion/VN/ars_VN_ATRU.ini>) | [ATRU](<../../Factions/0_Units Land/2b_ordnance/AT_RU/AT.ini>) | vn_lightfactory | P3 лёгкая техника/поддержка |
 | [ars_VN_ATRUdep](<../../Factions/arsenal_expansion/VN/ars_VN_ATRUdep.ini>) | [ATRUdep](<../../Factions/0_Units Land/2b_ordnance/AT_RU/deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
@@ -724,8 +724,8 @@
 | --- | --- | --- | --- |
 | [ars_SY_2s19RU](<../../Factions/arsenal_expansion/SY/ars_SY_2s19RU.ini>) | [2s19RU](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 .ini>) | sy_modernfactory | P1 Modern Factory |
 | [ars_SY_2s19RUdep](<../../Factions/arsenal_expansion/SY/ars_SY_2s19RUdep.ini>) | [2s19RUdep](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
-| [ars_SY_9K720](<../../Factions/arsenal_expansion/SY/ars_SY_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | sy_modernfactory | P1 Modern Factory |
-| [ars_SY_9K72030dep](<../../Factions/arsenal_expansion/SY/ars_SY_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
+| [ars_SY_9K720](<../../Factions/arsenal_expansion/SY/ars_SY_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
+| [ars_SY_9K72030dep](<../../Factions/arsenal_expansion/SY/ars_SY_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
 | [ars_SY_an12RU](<../../Factions/arsenal_expansion/SY/ars_SY_an12RU.ini>) | [an12RU](<../../Factions/0_Units Air/Air transports/an12 RU/an12RU.ini>) | sy_airstrip | P2 авиация/флот |
 | [ars_SY_ATRU](<../../Factions/arsenal_expansion/SY/ars_SY_ATRU.ini>) | [ATRU](<../../Factions/0_Units Land/2b_ordnance/AT_RU/AT.ini>) | sy_lightfactory | P3 лёгкая техника/поддержка |
 | [ars_SY_ATRUdep](<../../Factions/arsenal_expansion/SY/ars_SY_ATRUdep.ini>) | [ATRUdep](<../../Factions/0_Units Land/2b_ordnance/AT_RU/deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
@@ -872,8 +872,8 @@
 
 | Новый вариант | Исходный юнит | Производство | Назначение |
 | --- | --- | --- | --- |
-| [ars_UKR_9K720](<../../Factions/arsenal_expansion/UKR/ars_UKR_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | ukr_modernfactory | P1 Modern Factory |
-| [ars_UKR_9K72030dep](<../../Factions/arsenal_expansion/UKR/ars_UKR_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
+| [ars_UKR_9K720](<../../Factions/arsenal_expansion/UKR/ars_UKR_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
+| [ars_UKR_9K72030dep](<../../Factions/arsenal_expansion/UKR/ars_UKR_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
 | [ars_UKR_ATRU](<../../Factions/arsenal_expansion/UKR/ars_UKR_ATRU.ini>) | [ATRU](<../../Factions/0_Units Land/2b_ordnance/AT_RU/AT.ini>) | ukr_lightfactory | P3 лёгкая техника/поддержка |
 | [ars_UKR_ATRUdep](<../../Factions/arsenal_expansion/UKR/ars_UKR_ATRUdep.ini>) | [ATRUdep](<../../Factions/0_Units Land/2b_ordnance/AT_RU/deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
 | [ars_UKR_bmd4](<../../Factions/arsenal_expansion/UKR/ars_UKR_bmd4.ini>) | [bmd4](<../../Factions/0_Units Land/4a_apc_ifv_mcv/RU_bmd4/bmd4.ini>) | ukr_modernfactory | P1 Modern Factory |
@@ -1278,8 +1278,8 @@
 | [ars_IND_2s19RUdep](<../../Factions/arsenal_expansion/IND/ars_IND_2s19RUdep.ini>) | [2s19RUdep](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
 | [ars_IND_2s1RU](<../../Factions/arsenal_expansion/IND/ars_IND_2s1RU.ini>) | [2s1RU](<../../Factions/0_Units Land/5a_spa/2s1 RU/2s1.ini>) | ind_modernfactory | P1 Modern Factory |
 | [ars_IND_2s1RUdep](<../../Factions/arsenal_expansion/IND/ars_IND_2s1RUdep.ini>) | [2s1RUdep](<../../Factions/0_Units Land/5a_spa/2s1 RU/2s1deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
-| [ars_IND_9K720](<../../Factions/arsenal_expansion/IND/ars_IND_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | ind_modernfactory | P1 Modern Factory |
-| [ars_IND_9K72030dep](<../../Factions/arsenal_expansion/IND/ars_IND_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
+| [ars_IND_9K720](<../../Factions/arsenal_expansion/IND/ars_IND_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
+| [ars_IND_9K72030dep](<../../Factions/arsenal_expansion/IND/ars_IND_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
 | [ars_IND_an12RU](<../../Factions/arsenal_expansion/IND/ars_IND_an12RU.ini>) | [an12RU](<../../Factions/0_Units Air/Air transports/an12 RU/an12RU.ini>) | ind_airstrip | P2 авиация/флот |
 | [ars_IND_ATRU](<../../Factions/arsenal_expansion/IND/ars_IND_ATRU.ini>) | [ATRU](<../../Factions/0_Units Land/2b_ordnance/AT_RU/AT.ini>) | ind_lightfactory | P3 лёгкая техника/поддержка |
 | [ars_IND_ATRUdep](<../../Factions/arsenal_expansion/IND/ars_IND_ATRUdep.ini>) | [ATRUdep](<../../Factions/0_Units Land/2b_ordnance/AT_RU/deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
@@ -1513,8 +1513,8 @@
 | --- | --- | --- | --- |
 | [ars_DPRK_2s19RU](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_2s19RU.ini>) | [2s19RU](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 .ini>) | dprk_modernfactory | P1 Modern Factory |
 | [ars_DPRK_2s19RUdep](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_2s19RUdep.ini>) | [2s19RUdep](<../../Factions/0_Units Land/5a_spa/2s19 RU/2s19 deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
-| [ars_DPRK_9K720](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | dprk_modernfactory | P1 Modern Factory |
-| [ars_DPRK_9K72030dep](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
+| [ars_DPRK_9K720](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_9K720.ini>) | [9K720](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
+| [ars_DPRK_9K72030dep](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_9K72030dep.ini>) | [9K72030dep](<../../Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720deployed.ini>) | недоступен для производства | Искандер разрешён только России; ID сохранён для сохранений |
 | [ars_DPRK_ATRU](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_ATRU.ini>) | [ATRU](<../../Factions/0_Units Land/2b_ordnance/AT_RU/AT.ini>) | dprk_lightfactory | P3 лёгкая техника/поддержка |
 | [ars_DPRK_ATRUdep](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_ATRUdep.ini>) | [ATRUdep](<../../Factions/0_Units Land/2b_ordnance/AT_RU/deployed.ini>) | состояние / зависимость | национальный переход исходного юнита |
 | [ars_DPRK_bm30](<../../Factions/arsenal_expansion/DPRK/ars_DPRK_bm30.ini>) | [bm30](<../../Factions/0_Units Land/5b_mlrs/bm30 RU/bm30.ini>) | dprk_modernfactory | P1 Modern Factory |

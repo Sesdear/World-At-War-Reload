@@ -3666,15 +3666,7 @@
       "source": "9K720",
       "source_file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
       "file": "Factions/arsenal_expansion/CH/ars_CH_9K720.ini",
-      "production": {
-        "source": "9k720",
-        "producers": [
-          "ch_modernfactory"
-        ],
-        "donor_producer": "ru_modernfactory",
-        "reason": "P1 Modern Factory",
-        "nation": "CH"
-      },
+      "production": null,
       "graphics": [
         {
           "section": "graphics",
@@ -3726,7 +3718,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/turret2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "CH",
@@ -3796,7 +3789,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/arm2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "CH",
@@ -20878,15 +20872,7 @@
       "source": "9K720",
       "source_file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
       "file": "Factions/arsenal_expansion/IRN/ars_IRN_9K720.ini",
-      "production": {
-        "source": "9k720",
-        "producers": [
-          "irn_modernfactory"
-        ],
-        "donor_producer": "ru_modernfactory",
-        "reason": "P1 Modern Factory",
-        "nation": "IRN"
-      },
+      "production": null,
       "graphics": [
         {
           "section": "graphics",
@@ -20938,7 +20924,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/turret2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "IRN",
@@ -21008,7 +20995,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/arm2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "IRN",
@@ -22956,15 +22944,7 @@
       "source": "9K720",
       "source_file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
       "file": "Factions/arsenal_expansion/VN/ars_VN_9K720.ini",
-      "production": {
-        "source": "9k720",
-        "producers": [
-          "vn_modernfactory"
-        ],
-        "donor_producer": "ru_modernfactory",
-        "reason": "P1 Modern Factory",
-        "nation": "VN"
-      },
+      "production": null,
       "graphics": [
         {
           "section": "graphics",
@@ -23016,7 +22996,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/turret2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "VN",
@@ -23086,7 +23067,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/arm2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "VN",
@@ -25160,15 +25142,7 @@
       "source": "9K720",
       "source_file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
       "file": "Factions/arsenal_expansion/SY/ars_SY_9K720.ini",
-      "production": {
-        "source": "9k720",
-        "producers": [
-          "sy_modernfactory"
-        ],
-        "donor_producer": "ru_modernfactory",
-        "reason": "P1 Modern Factory",
-        "nation": "SY"
-      },
+      "production": null,
       "graphics": [
         {
           "section": "graphics",
@@ -25220,7 +25194,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/turret2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "SY",
@@ -25290,7 +25265,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/arm2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "SY",
@@ -30305,15 +30281,7 @@
       "source": "9K720",
       "source_file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
       "file": "Factions/arsenal_expansion/UKR/ars_UKR_9K720.ini",
-      "production": {
-        "source": "9k720",
-        "producers": [
-          "ukr_modernfactory"
-        ],
-        "donor_producer": "ru_modernfactory",
-        "reason": "P1 Modern Factory",
-        "nation": "UKR"
-      },
+      "production": null,
       "graphics": [
         {
           "section": "graphics",
@@ -30365,7 +30333,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/turret2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "UKR",
@@ -30435,7 +30404,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/arm2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "UKR",
@@ -44376,15 +44346,7 @@
       "source": "9K720",
       "source_file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
       "file": "Factions/arsenal_expansion/IND/ars_IND_9K720.ini",
-      "production": {
-        "source": "9k720",
-        "producers": [
-          "ind_modernfactory"
-        ],
-        "donor_producer": "ru_modernfactory",
-        "reason": "P1 Modern Factory",
-        "nation": "IND"
-      },
+      "production": null,
       "graphics": [
         {
           "section": "graphics",
@@ -44436,7 +44398,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/turret2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "IND",
@@ -44506,7 +44469,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/arm2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "IND",
@@ -52458,15 +52422,7 @@
       "source": "9K720",
       "source_file": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/9K720.ini",
       "file": "Factions/arsenal_expansion/DPRK/ars_DPRK_9K720.ini",
-      "production": {
-        "source": "9k720",
-        "producers": [
-          "dprk_modernfactory"
-        ],
-        "donor_producer": "ru_modernfactory",
-        "reason": "P1 Modern Factory",
-        "nation": "DPRK"
-      },
+      "production": null,
       "graphics": [
         {
           "section": "graphics",
@@ -52518,7 +52474,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/turret2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "DPRK",
@@ -52588,7 +52545,8 @@
           "key": "image_end",
           "source": "Factions/0_Units Land/5b_mlrs/RU_9K720 Iskander/arm2.png"
         }
-      ]
+      ],
+      "availability": "Russia only; retained for saved units"
     },
     {
       "nation": "DPRK",

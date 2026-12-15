@@ -90,7 +90,7 @@ ars_CH_2s19RU	2s19RU	CH_ModernFactory	hqCH	-
 ars_CH_2s19RUdep	2s19RUdep	-	hqCH	-
 ars_CH_2s1RU	2s1RU	CH_ModernFactory	hqCH	-
 ars_CH_2s1RUdep	2s1RUdep	-	hqCH	-
-ars_CH_9K720	9K720	CH_ModernFactory	hqCH	-
+ars_CH_9K720	9K720	-	hqCH	-
 ars_CH_9K72030dep	9K72030dep	-	hqCH	-
 ars_CH_an12RU	an12RU	CH_airstrip,CH_airstripEXT	hqCH	-
 ars_CH_artilleryGreen	artilleryGreen	CH_lightfactory	hqCH	-
@@ -551,7 +551,7 @@ ars_IRN_2s19RU	2s19RU	IRN_ModernFactory	hqIRN	-
 ars_IRN_2s19RUdep	2s19RUdep	-	hqIRN	-
 ars_IRN_2s1RU	2s1RU	IRN_ModernFactory	hqIRN	-
 ars_IRN_2s1RUdep	2s1RUdep	-	hqIRN	-
-ars_IRN_9K720	9K720	IRN_ModernFactory	hqIRN	-
+ars_IRN_9K720	9K720	-	hqIRN	-
 ars_IRN_9K72030dep	9K72030dep	-	hqIRN	-
 ars_IRN_an12RU	an12RU	IRN_airstrip	hqIRN	-
 ars_IRN_ATRU	ATRU	IRN_lightfactory	hqIRN	-
@@ -603,7 +603,7 @@ ars_IRN_udaloy_ii_RU	udaloy_ii_RU	IRN_dock	hqIRN	-
 ars_IRN_vodnikRU	vodnikRU	IRN_lightfactory	hqIRN	-
 ars_VN_2s19RU	2s19RU	VN_ModernFactory	hqVN	-
 ars_VN_2s19RUdep	2s19RUdep	-	hqVN	-
-ars_VN_9K720	9K720	VN_ModernFactory	hqVN	-
+ars_VN_9K720	9K720	-	hqVN	-
 ars_VN_9K72030dep	9K72030dep	-	hqVN	-
 ars_VN_an12RU	an12RU	VN_airstrip	hqVN	-
 ars_VN_ATRU	ATRU	VN_lightfactory	hqVN	-
@@ -659,7 +659,7 @@ ars_VN_udaloy_ii_RU	udaloy_ii_RU	VN_dock	hqVN	-
 ars_VN_vodnikRU	vodnikRU	VN_lightfactory	hqVN	-
 ars_SY_2s19RU	2s19RU	SY_ModernFactory	hqSY	-
 ars_SY_2s19RUdep	2s19RUdep	-	hqSY	-
-ars_SY_9K720	9K720	SY_ModernFactory	hqSY	-
+ars_SY_9K720	9K720	-	hqSY	-
 ars_SY_9K72030dep	9K72030dep	-	hqSY	-
 ars_SY_an12RU	an12RU	SY_airstrip	hqSY	-
 ars_SY_ATRU	ATRU	SY_lightfactory	hqSY	-
@@ -797,7 +797,7 @@ ars_TK_stryker	stryker	TK_ModernFactory	hqTK	-
 ars_TK_strykera1	strykera1	-	hqTK	-
 ars_TK_uh60US	uh60US	helipadTK	hqTK	-
 ars_TK_xb_47	xb_47	TK_droneairstrip	hqTK	guard
-ars_UKR_9K720	9K720	UKR_ModernFactory	hqUKR	-
+ars_UKR_9K720	9K720	-	hqUKR	-
 ars_UKR_9K72030dep	9K72030dep	-	hqUKR	-
 ars_UKR_ATRU	ATRU	UKR_lightfactory	hqUKR	-
 ars_UKR_ATRUdep	ATRUdep	-	hqUKR	-
@@ -1178,7 +1178,7 @@ ars_IND_2s19RU	2s19RU	IND_ModernFactory	hqIND	-
 ars_IND_2s19RUdep	2s19RUdep	-	hqIND	-
 ars_IND_2s1RU	2s1RU	IND_ModernFactory	hqIND	-
 ars_IND_2s1RUdep	2s1RUdep	-	hqIND	-
-ars_IND_9K720	9K720	IND_ModernFactory	hqIND	-
+ars_IND_9K720	9K720	-	hqIND	-
 ars_IND_9K72030dep	9K72030dep	-	hqIND	-
 ars_IND_an12RU	an12RU	IND_airstrip	hqIND	-
 ars_IND_ATRU	ATRU	IND_lightfactory	hqIND	-
@@ -1398,7 +1398,7 @@ ars_ROK_strykera1	strykera1	-	hqROK	-
 ars_ROK_xb_47	xb_47	US_droneairstripGreen	hqROK	guard
 ars_DPRK_2s19RU	2s19RU	DPRK_ModernFactory	hqDPRK	-
 ars_DPRK_2s19RUdep	2s19RUdep	-	hqDPRK	-
-ars_DPRK_9K720	9K720	DPRK_ModernFactory	hqDPRK	-
+ars_DPRK_9K720	9K720	-	hqDPRK	-
 ars_DPRK_9K72030dep	9K72030dep	-	hqDPRK	-
 ars_DPRK_ATRU	ATRU	DPRK_lightfactory	hqDPRK	-
 ars_DPRK_ATRUdep	ATRUdep	-	hqDPRK	-

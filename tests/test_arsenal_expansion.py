@@ -95,6 +95,20 @@ class ArsenalExpansion(unittest.TestCase):
             if row['production'] and row['nation'] != 'EUAF':
                 self.assertIn(row['id'].lower(), reports[owners[row['nation'].lower()]]['reachable'])
 
+    def test_iskander_is_available_only_to_russia(self):
+        iskanders = {name for name, path in self.inv.paths.items()
+                     if '/RU_9K720 Iskander/' in path
+                     or '/RU_9K720 Iskander/' in self.inv.data[name]['core'].get('copyFrom', '')}
+        self.assertTrue(iskanders)
+        producers = {p for p, menu in self.inv.menus.items() if iskanders.intersection(menu)}
+        self.assertEqual(producers, {'ru_modernfactory'})
+        for nation in self.inv.report():
+            available = iskanders.intersection(nation['reachable'])
+            if nation['hq'] == 'hqru':
+                self.assertEqual(available, {'9k720', '9k72030dep'})
+            else:
+                self.assertFalse(available, nation['hq'])
+
     def test_masked_pixels_alpha_geometry_and_teamcolor(self):
         from arsenal_textures import paint
         for row in self.textures['files']:

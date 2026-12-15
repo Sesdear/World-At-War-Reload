@@ -232,6 +232,12 @@ def main():
                 if re.fullmatch(r'builtFrom_\d+_name', key):
                     new['core'][key] = 'NONE'
             root = roots[code].get(source)
+            # User restriction: retain saved-unit/state IDs, but only Russia
+            # may produce Iskander. Regeneration must preserve this restriction.
+            restricted = source in {'9k720', '9k72030dep'} and code not in {'RU', 'RUVDV'}
+            if restricted:
+                root = None
+                new['core']['builtFrom_1_name'] = 'NONE'
             if root:
                 new['core']['builtFrom_1_name'] = ', '.join(data[p]['core']['name'] for p in root['producers'])
                 new['core']['builtFrom_1_pos'] = '8'
@@ -283,6 +289,8 @@ def main():
             plans.append({'nation': code, 'id': mapping[source], 'source': core['name'],
                           'source_file': b['unit_paths'][source], 'file': path.relative_to(ROOT).as_posix(),
                           'production': root, 'graphics': graphics})
+            if restricted:
+                plans[-1]['availability'] = 'Russia only; retained for saved units'
     result = {'schema': 1, 'baseline_commit': b['commit'],
               'nations': [{k: n[k] for k in ['code', 'hq', 'name', 'name_ru', 'block', 'donor', 'tag']}
                           for n in nations if not n.get('subfaction')], 'units': plans}
@@ -293,7 +301,7 @@ def main():
         # Only this generator's untracked output; never a baseline file.
         assert obsolete not in b['files'] and obsolete.startswith('Factions/arsenal_expansion/')
         (ROOT / obsolete).unlink()
-    print(f'Generated {len(plans)} state-safe configs, {sum(len(v) for v in roots.values())} production roots')
+    print(f'Generated {len(plans)} state-safe configs, {sum(bool(r["production"]) for r in plans)} production roots')
     for n in nations:
         print(n['code'], 'roots', len(roots[n['code']]), 'states', len(all_states[n['code']]))
 
