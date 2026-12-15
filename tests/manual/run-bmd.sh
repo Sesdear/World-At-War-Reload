@@ -23,9 +23,9 @@ numIncompleteLoadAttempts:0
 numLoadsSinceRunningGameOrNormalExit:0
 INI
 suite="${2:-BmdLive}"
-[[ "$suite" == BmdLive || "$suite" == BmdAcceptance ]]
-cp -- "$repo/tests/manual/BmdLive.java" "$repo/tests/manual/BmdAcceptance.java" .
-javac --release 8 -cp 'game-lib.jar:libs/*' BmdLive.java BmdAcceptance.java
+[[ "$suite" == BmdLive || "$suite" == BmdAcceptance || "$suite" == LimitsElephantAcceptance ]]
+cp -- "$repo/tests/manual/BmdLive.java" "$repo/tests/manual/BmdAcceptance.java" "$repo/tests/manual/ArsenalAcceptance.java" "$repo/tests/manual/LimitsElephantAcceptance.java" .
+javac --release 8 -cp 'game-lib.jar:libs/*' BmdLive.java BmdAcceptance.java ArsenalAcceptance.java LimitsElephantAcceptance.java
 status=0
 timeout 90s env LD_LIBRARY_PATH="$game" "$game/jvm-linux/bin/java" -Duser.home="$d/home" \
     "-Djava.library.path=$game" -cp '.:game-lib.jar:libs/*' "$suite" \
@@ -36,4 +36,5 @@ if [[ "$status" != 0 ]]; then
     exit "$status"
 fi
 if [[ "$suite" == BmdLive ]]; then grep -q 'PROBE SUMMARY nativeShots=100 ' probe.log
+elif [[ "$suite" == LimitsElephantAcceptance ]]; then grep -q 'LIMITS ELEPHANT COMPLETE' probe.log
 else grep -q 'ACCEPTANCE COMPLETE normalUnitUpdateAttempts=12000' probe.log; fi

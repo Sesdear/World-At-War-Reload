@@ -8,7 +8,7 @@ from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from modlib import ROOT, configs, fields, globals_for
+from modlib import ROOT, configs, fields, globals_for, unit_update_original_bytes
 
 MANIFEST = json.loads((ROOT / 'tests/fixtures/modern-factory-changes.json').read_text())
 MODERN = ROOT / 'Factions/0_Builds/2c_modern_factory'
@@ -114,7 +114,7 @@ class ModernFactory(unittest.TestCase):
         self.assertEqual(modern['hiddenAction_points']['addResources'], 'power=16')
         self.assertEqual(set(modern['core']['tags'].split(',')), {'building', 'factory', 'modernFactory'})
 
-    def test_same_national_engineers_keep_construction_dependencies_and_cap(self):
+    def test_same_national_engineers_keep_dependencies_without_individual_cap(self):
         for factory in MANIFEST['factories']:
             new_id = factory['id'].replace('Factory', 'ModernFactory')
             core = fields(MODERN / f'{new_id}.ini')['core']
@@ -135,9 +135,8 @@ class ModernFactory(unittest.TestCase):
                     for key, value in source.items():
                         if re.fullmatch(re.escape(prefix) + r'isLocked(?:Alt2|Alt)?', key):
                             self.assertIn(value.removeprefix('if ').strip(), lock)
-                    self.assertIn("withTag='modernFactory'", lock)
-                    self.assertIn('incompleteBuildings=true', lock)
-                    self.assertIn('${MODERN_FACTORY_LIMIT-1}', lock)
+                    self.assertNotIn("withTag='modernFactory'", lock)
+                    self.assertNotIn('MODERN_FACTORY_LIMIT', lock)
                     self.assertIn(target + 'isLockedMessage_ru', core)
         common = fields(ROOT / 'generic/modern_factory.template')
         self.assertEqual(common['ai']['maxGlobal'], '${AI_MODERN_FACTORY_MAXGLOBAL}')
@@ -187,7 +186,7 @@ class ModernFactory(unittest.TestCase):
         for row in MANIFEST['file_texts']:
             path = ROOT / row['file']
             with self.subTest(path=row['file']):
-                self.assertEqual(path.read_bytes(), row['after_text'].encode('utf-8'))
+                self.assertEqual(unit_update_original_bytes(path), row['after_text'].encode('utf-8'))
                 before = fields(path, row['before_text'].encode('utf-8'))
                 after = fields(path, row['after_text'].encode('utf-8'))
                 for section in sorted(set(before) | set(after)):

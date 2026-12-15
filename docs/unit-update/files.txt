@@ -1,0 +1,204 @@
+Factions/0_Builds/0b_resource_structures/supplypost/supplypostCH/supplypostCH.ini
+Factions/0_Builds/0b_resource_structures/supplypost/supplypostRU/supplypostRU.ini
+Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/dropzonegreenReds.ini
+Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/supplypostGreenReds.ini
+Factions/0_Builds/0b_resource_structures/supplypost/supplypostUS/supplypostUS.ini
+Factions/0_Builds/0b_resource_structures/supplypost/supplypostkaki/supplypostkaki.ini
+Factions/0_Builds/0c_hq/hq ARG/hq.ini
+Factions/0_Builds/0c_hq/hq AUS/hq.ini
+Factions/0_Builds/0c_hq/hq BR/hq_BR.ini
+Factions/0_Builds/0c_hq/hq CH/hq.ini
+Factions/0_Builds/0c_hq/hq CN/hq.ini
+Factions/0_Builds/0c_hq/hq DPRK/hq.ini
+Factions/0_Builds/0c_hq/hq FR/hq.ini
+Factions/0_Builds/0c_hq/hq GR/hq.ini
+Factions/0_Builds/0c_hq/hq IND/hq.ini
+Factions/0_Builds/0c_hq/hq IRN/hq.ini
+Factions/0_Builds/0c_hq/hq IS/hq.ini
+Factions/0_Builds/0c_hq/hq ITA/hq.ini
+Factions/0_Builds/0c_hq/hq JPN/hq.ini
+Factions/0_Builds/0c_hq/hq PH/hq.ini
+Factions/0_Builds/0c_hq/hq PK/hq.ini
+Factions/0_Builds/0c_hq/hq PN/hq.ini
+Factions/0_Builds/0c_hq/hq ROK/hq.ini
+Factions/0_Builds/0c_hq/hq RU/hq.ini
+Factions/0_Builds/0c_hq/hq SP/hq.ini
+Factions/0_Builds/0c_hq/hq SY/hq.ini
+Factions/0_Builds/0c_hq/hq TK/hq.ini
+Factions/0_Builds/0c_hq/hq UK/hq.ini
+Factions/0_Builds/0c_hq/hq UKR/hq.ini
+Factions/0_Builds/0c_hq/hq US/hq.ini
+Factions/0_Builds/0c_hq/hq VN/hq.ini
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/chn.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/chn_wreck.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/dprk.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/dprk_wreck.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/irn.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/irn_wreck.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/isr.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/isr_wreck.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/nato.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/nato_wreck.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/ru.png
+Factions/0_Builds/0d_base_defenses/missile_defense_radars/ru_wreck.png
+Factions/0_Builds/2b_factory/factory_EUAF/Factory_mobile.ini
+Factions/0_Builds/2c_modern_factory/ARG_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/AUS_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/BR_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/CH_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/CN_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/DPRK_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/FR_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/GR_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/IND_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/IRN_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/IS_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/ITA_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/JPN_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/MarinesUS_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/PH_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/PN_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/ROK_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/RU_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/RU_vdv_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/SP_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/SY_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/TK_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/UKR_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/UK_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/US_ModernFactory.ini
+Factions/0_Builds/2c_modern_factory/VN_ModernFactory.ini
+Factions/0_Units Land/0c_logistic_vehicle/hemtt.ini
+Factions/0_Units Land/5c_spaa/Patriot_US/patriot.ini
+Factions/0_Units Land/missile_defense/ISR/bmdArrow2/body.png
+Factions/0_Units Land/missile_defense/ISR/bmdArrow2/deployed.png
+Factions/0_Units Land/missile_defense/ISR/bmdArrow2/deployed_wreck.png
+Factions/0_Units Land/missile_defense/ISR/bmdArrow2/wreck.png
+Factions/0_Units Land/missile_defense/ISR/bmdArrow3/body.png
+Factions/0_Units Land/missile_defense/ISR/bmdArrow3/deployed.png
+Factions/0_Units Land/missile_defense/ISR/bmdArrow3/deployed_wreck.png
+Factions/0_Units Land/missile_defense/ISR/bmdArrow3/wreck.png
+Factions/0_Units Land/war_elephant/body.png
+Factions/0_Units Land/war_elephant/ear_left.png
+Factions/0_Units Land/war_elephant/ear_right.png
+Factions/0_Units Land/war_elephant/head.png
+Factions/0_Units Land/war_elephant/leg.png
+Factions/0_Units Land/war_elephant/platform.png
+Factions/0_Units Land/war_elephant/riders.png
+Factions/0_Units Land/war_elephant/shadow.png
+Factions/0_Units Land/war_elephant/tail.png
+Factions/0_Units Land/war_elephant/trunk.png
+Factions/0_Units Land/war_elephant/war_elephant.ini
+Factions/0_Units Land/war_elephant/wreck.png
+Factions/arsenal_expansion/ARG/ars_ARG_PatriotUS.ini
+Factions/arsenal_expansion/ARG/ars_ARG_PatriotUSDep.ini
+Factions/arsenal_expansion/ARG/ars_ARG_bmdAegisAshoreKit.ini
+Factions/arsenal_expansion/ARG/ars_ARG_bmdPatriotPAC3.ini
+Factions/arsenal_expansion/ARG/ars_ARG_bmdTHAAD.ini
+Factions/arsenal_expansion/ARG/sprites/bc2059f6dc745348.png
+Factions/arsenal_expansion/ARG/sprites/bcafdc981a50fb69.png
+Factions/arsenal_expansion/AUS/ars_AUS_PatriotUS.ini
+Factions/arsenal_expansion/AUS/ars_AUS_PatriotUSDep.ini
+Factions/arsenal_expansion/AUS/ars_AUS_bmdAegisAshoreKit.ini
+Factions/arsenal_expansion/AUS/ars_AUS_bmdPatriotPAC3.ini
+Factions/arsenal_expansion/AUS/ars_AUS_bmdTHAAD.ini
+Factions/arsenal_expansion/AUS/sprites/bc2059f6dc745348.png
+Factions/arsenal_expansion/AUS/sprites/bcafdc981a50fb69.png
+Factions/arsenal_expansion/BR/ars_BR_PatriotUS.ini
+Factions/arsenal_expansion/BR/ars_BR_PatriotUSDep.ini
+Factions/arsenal_expansion/BR/ars_BR_bmdAegisAshoreKit.ini
+Factions/arsenal_expansion/BR/ars_BR_bmdPatriotPAC3.ini
+Factions/arsenal_expansion/BR/ars_BR_bmdTHAAD.ini
+Factions/arsenal_expansion/BR/sprites/bc2059f6dc745348.png
+Factions/arsenal_expansion/BR/sprites/bcafdc981a50fb69.png
+Factions/arsenal_expansion/CN/ars_CN_PatriotUS.ini
+Factions/arsenal_expansion/CN/ars_CN_PatriotUSDep.ini
+Factions/arsenal_expansion/FR/ars_FR_PatriotUS.ini
+Factions/arsenal_expansion/FR/ars_FR_PatriotUSDep.ini
+Factions/arsenal_expansion/GR/ars_GR_PatriotUS.ini
+Factions/arsenal_expansion/GR/ars_GR_PatriotUSDep.ini
+Factions/arsenal_expansion/IND/ars_IND_bmdA135Kit.ini
+Factions/arsenal_expansion/IND/ars_IND_bmdS300V4.ini
+Factions/arsenal_expansion/IND/ars_IND_bmdS400.ini
+Factions/arsenal_expansion/IND/ars_IND_bmdS500.ini
+Factions/arsenal_expansion/IND/sprites/0818a4306b5258fd.png
+Factions/arsenal_expansion/IND/sprites/c9aed6db19fafd8a.png
+Factions/arsenal_expansion/IS/ars_IS_PatriotUS.ini
+Factions/arsenal_expansion/IS/ars_IS_PatriotUSDep.ini
+Factions/arsenal_expansion/ITA/ars_ITA_PatriotUS.ini
+Factions/arsenal_expansion/ITA/ars_ITA_PatriotUSDep.ini
+Factions/arsenal_expansion/JPN/ars_JPN_PatriotUS.ini
+Factions/arsenal_expansion/JPN/ars_JPN_PatriotUSDep.ini
+Factions/arsenal_expansion/JPN/ars_JPN_bmdAegisAshoreKit.ini
+Factions/arsenal_expansion/JPN/ars_JPN_bmdPatriotPAC3.ini
+Factions/arsenal_expansion/JPN/ars_JPN_bmdTHAAD.ini
+Factions/arsenal_expansion/JPN/sprites/bc2059f6dc745348.png
+Factions/arsenal_expansion/JPN/sprites/bcafdc981a50fb69.png
+Factions/arsenal_expansion/PH/ars_PH_PatriotUS.ini
+Factions/arsenal_expansion/PH/ars_PH_PatriotUSDep.ini
+Factions/arsenal_expansion/PH/ars_PH_bmdAegisAshoreKit.ini
+Factions/arsenal_expansion/PH/ars_PH_bmdPatriotPAC3.ini
+Factions/arsenal_expansion/PH/ars_PH_bmdTHAAD.ini
+Factions/arsenal_expansion/PH/sprites/bc2059f6dc745348.png
+Factions/arsenal_expansion/PH/sprites/bcafdc981a50fb69.png
+Factions/arsenal_expansion/PN/ars_PN_PatriotUS.ini
+Factions/arsenal_expansion/PN/ars_PN_PatriotUSDep.ini
+Factions/arsenal_expansion/ROK/ars_ROK_PatriotUS.ini
+Factions/arsenal_expansion/ROK/ars_ROK_PatriotUSDep.ini
+Factions/arsenal_expansion/ROK/ars_ROK_bmdAegisAshoreKit.ini
+Factions/arsenal_expansion/ROK/ars_ROK_bmdPatriotPAC3.ini
+Factions/arsenal_expansion/ROK/ars_ROK_bmdTHAAD.ini
+Factions/arsenal_expansion/ROK/sprites/bc2059f6dc745348.png
+Factions/arsenal_expansion/ROK/sprites/bcafdc981a50fb69.png
+Factions/arsenal_expansion/SP/ars_SP_PatriotUS.ini
+Factions/arsenal_expansion/SP/ars_SP_PatriotUSDep.ini
+Factions/arsenal_expansion/SY/ars_SY_bmdA135Kit.ini
+Factions/arsenal_expansion/SY/ars_SY_bmdS300V4.ini
+Factions/arsenal_expansion/SY/ars_SY_bmdS400.ini
+Factions/arsenal_expansion/SY/ars_SY_bmdS500.ini
+Factions/arsenal_expansion/SY/sprites/0818a4306b5258fd.png
+Factions/arsenal_expansion/SY/sprites/c9aed6db19fafd8a.png
+Factions/arsenal_expansion/TK/ars_TK_PatriotUS.ini
+Factions/arsenal_expansion/TK/ars_TK_PatriotUSDep.ini
+Factions/arsenal_expansion/UK/ars_UK_PatriotUS.ini
+Factions/arsenal_expansion/UK/ars_UK_PatriotUSDep.ini
+Factions/arsenal_expansion/UKR/sprites/0818a4306b5258fd.png
+Factions/arsenal_expansion/UKR/sprites/c9aed6db19fafd8a.png
+config/unit_limits.template
+docs/MISSILE_DEFENSE.md
+docs/MODERN_FACTORY.md
+docs/UNIT_LIMITS.md
+docs/arsenal_expansion/masks/ARG/bc2059f6dc745348.png
+docs/arsenal_expansion/masks/ARG/bcafdc981a50fb69.png
+docs/arsenal_expansion/masks/AUS/bc2059f6dc745348.png
+docs/arsenal_expansion/masks/AUS/bcafdc981a50fb69.png
+docs/arsenal_expansion/masks/BR/bc2059f6dc745348.png
+docs/arsenal_expansion/masks/BR/bcafdc981a50fb69.png
+docs/arsenal_expansion/masks/IND/0818a4306b5258fd.png
+docs/arsenal_expansion/masks/IND/c9aed6db19fafd8a.png
+docs/arsenal_expansion/masks/JPN/bc2059f6dc745348.png
+docs/arsenal_expansion/masks/JPN/bcafdc981a50fb69.png
+docs/arsenal_expansion/masks/PH/bc2059f6dc745348.png
+docs/arsenal_expansion/masks/PH/bcafdc981a50fb69.png
+docs/arsenal_expansion/masks/ROK/bc2059f6dc745348.png
+docs/arsenal_expansion/masks/ROK/bcafdc981a50fb69.png
+docs/arsenal_expansion/masks/SY/0818a4306b5258fd.png
+docs/arsenal_expansion/masks/SY/c9aed6db19fafd8a.png
+docs/arsenal_expansion/masks/UKR/0818a4306b5258fd.png
+docs/arsenal_expansion/masks/UKR/c9aed6db19fafd8a.png
+docs/arsenal_expansion/texture-manifest.json
+docs/unit-update/README.md
+docs/unit-update/art-preview.png
+docs/unit-update/art-provenance.json
+docs/unit-update/changes.json
+docs/unit-update/engine-results.json
+docs/unit-update/files.txt
+docs/unit-update/validation.json
+tests/manual/LimitsElephantAcceptance.java
+tests/manual/run-bmd.sh
+tests/test_arsenal_expansion.py
+tests/test_mod.py
+tests/test_modern_factory.py
+tests/test_unit_update.py
+tools/arsenal_audit.py
+tools/modlib.py

@@ -1,0 +1,58 @@
+{
+  "regression": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "total": 140,
+    "passed": 139,
+    "failures": 1,
+    "known_preexisting_failure": "test_mod.ModRegression.test_assets_and_author_history_unchanged: changelog.txt differs from historical fixture; identical failure before implementation",
+    "historical_sha256": "968bfb0e33a4e7e61c77406af087efff873340dc72e62a4ca8928058caa71c56",
+    "current_sha256": "48eef4f41593b3ff793575bcba26d2c367f1d74be8c4c99d0378774f1d6da7d4",
+    "fixtures_modified": false
+  },
+  "check_mod": {
+    "configuration_files": 3359,
+    "unit_files": 3232,
+    "unique_unit_ids": 3232,
+    "errors": [],
+    "duplicate_unit_ids": {},
+    "legacy_warnings": 17,
+    "protected_configuration_changes": 0,
+    "assets_and_history_findings": [
+      "preexisting changelog.txt hash mismatch"
+    ],
+    "exit_code": 1
+  },
+  "localization": {
+    "ru": 6103,
+    "total": 6103,
+    "percent": 100,
+    "errors": 0,
+    "legacy_warnings": 17,
+    "exit_code": 0
+  },
+  "python_syntax": {
+    "command": "python3 -m compileall -q tools tests",
+    "exit_code": 0
+  },
+  "whitespace": {
+    "command": "git -c core.whitespace=cr-at-eol diff --check",
+    "exit_code": 0,
+    "note": "INI/template CRLF preserved"
+  },
+  "package": {
+    "command": "python3 tools/package_mod.py",
+    "path": "dist/World_At_War_Reload_by_HLNikNiky.zip",
+    "status": "ZIP integrity OK; package command verifies CRC and exclusions"
+  },
+  "manual_gaps": [
+    "Full visible-camera visual acceptance: all rotations, shadows, team colors",
+    "Long AI game",
+    "Two-client multiplayer lockstep and large-army FPS",
+    "Save/load during animation and captured units"
+  ],
+  "native_engine": {
+    "passed": true,
+    "checks": 186,
+    "evidence": "engine-results.json"
+  }
+}

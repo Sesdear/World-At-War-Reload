@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import base64
 import json
 import re
 from collections import Counter
@@ -131,6 +132,33 @@ def spotted_equivalence():
 
 
 @lru_cache(maxsize=None)
+def unit_update_manifest(root=ROOT):
+    """Individually reviewed limits/art additions, layered over historical fixtures."""
+    path = root / 'docs/unit-update/changes.json'
+    if not path.exists():
+        return {'files': [], 'effective': {}, 'globals': {}, 'new_configs': [], 'new_assets': []}
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if data.get('schema') != 1:
+        raise ValueError('Unsupported unit update review schema')
+    for row in data['files']:
+        original = base64.b64decode(row['before_base64'], validate=True)
+        if hashlib.sha256(original).hexdigest() != row['before_sha256']:
+            raise ValueError(f"{row['file']}: unit update original SHA256 mismatch")
+    return data
+
+
+def unit_update_original_bytes(path, root=ROOT, content=None):
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    row = next((r for r in unit_update_manifest(root)['files'] if r['file'] == rel), None)
+    if row is None:
+        return content
+    if hashlib.sha256(content).hexdigest() != row['after_sha256']:
+        raise ValueError(f'{rel}: differs from reviewed limits/art update bytes')
+    return base64.b64decode(row['before_base64'], validate=True)
+
+
+@lru_cache(maxsize=None)
 def modernization_manifest(root=ROOT):
     """Exact feature changes; the historical optimization baseline stays immutable.
 
@@ -165,6 +193,10 @@ def modernization_manifest(root=ROOT):
                 if not path.startswith('Factions/arsenal_expansion/') or '..' in Path(path).parts:
                     raise ValueError(f'Invalid arsenal addition: {path}')
                 result[key].append(path)
+    update = unit_update_manifest(root)
+    for key in ('new_configs', 'new_assets'):
+        result[key].extend(update[key])
+    result['new_localization_configs'].extend(update['new_configs'])
     for key in ('new_configs', 'new_assets', 'new_localization_configs'):
         if len(result[key]) != len(set(result[key])):
             raise ValueError(f'Duplicate modernization {key}')
@@ -238,7 +270,7 @@ def aircraft_original_bytes(path, root=ROOT, content=None):
     Both complete-file hashes are checked. Any other edit (including a changed
     price outside this manifest) still fails the original preservation tests.
     """
-    content = path.read_bytes() if content is None else content
+    content = unit_update_original_bytes(path, root, content)
     rel = path.relative_to(root).as_posix()
     row = next((r for r in aircraft_price_manifest(root)['files'] if r['file'] == rel), None)
     if row is None:
@@ -270,6 +302,18 @@ def aircraft_original_bytes(path, root=ROOT, content=None):
 def aircraft_original_effective(data, root=ROOT):
     """Normalize exact reviewed prices only for pre-update preservation checks."""
     name = data.get('core', {}).get('name', '').lower()
+    update = unit_update_manifest(root)
+    if name != 'warelephantind':
+        data = {s: dict(v) for s, v in data.items()}
+        changes = [('core', k, v) for k, v in update['globals'].items()]
+        changes.extend((r['section'], r['key'], r) for r in update['effective'].get(name, []))
+        for section, key, row in changes:
+            if data.get(section, {}).get(key) != row['after']:
+                raise ValueError(f'{name}: effective unit update differs: {section}.{key}')
+            if row['before'] is None:
+                data.get(section, {}).pop(key, None)
+            else:
+                data.setdefault(section, {})[key] = row['before']
     result = data
     for row in aircraft_price_manifest(root)['effective_prices']:
         if row['id'] != name:
@@ -372,7 +416,7 @@ def asset_hashes(root):
     for prefix in prefixes:
         for p in (root / prefix).rglob('*'):
             if p.is_file() and p.suffix.lower() not in {'.ini', '.template'}:
-                result[p.relative_to(root).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+                result[p.relative_to(root).as_posix()] = hashlib.sha256(unit_update_original_bytes(p, root)).hexdigest()
     for name in ('mod-thumbnail.png', 'changelog.txt'):
         p = root / name
         if p.exists():

@@ -92,10 +92,11 @@
 @global AI_TACTICALELECTRICPOWER_TEP_RECOMMENDEDINEACHBASENUM_2: 2
 
 # Modern production and strategic missile defense (owner counts include construction).
-@global MODERN_FACTORY_LIMIT: 2
+@global SUPPLY_TRUCK_LIMIT: 20
+@global SUPPLY_HELICOPTER_LIMIT: 20
 @global AI_MODERN_FACTORY_MAXGLOBAL: 2
 @global AI_MODERN_FACTORY_MAXEACHBASE: 1
-@global BMD_TOTAL_LIMIT: 6
+@global BMD_TOTAL_LIMIT: 10
 @global AI_BMD_MAXGLOBAL: 2
 @global AI_BMD_MAXEACHBASE: 1
 @global BMD_RADAR_LIMIT: 3

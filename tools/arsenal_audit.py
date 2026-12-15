@@ -17,7 +17,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from modlib import (ROOT, entries, fields, reference_path, arsenal_original_bytes,
-                    aircraft_original_effective)
+                    aircraft_original_effective, unit_update_manifest)
 
 DOCS = ROOT / 'docs/arsenal_expansion'
 BASE = DOCS / 'baseline.json.gz'
@@ -108,6 +108,12 @@ def unit_defaults():
 
 def effective_overrides(data):
     defaults = unit_defaults()
+    # Historical comparisons pass a normalized unit. Match its reviewed global
+    # constants when omitting defaults, without changing ordinary current reports.
+    reviewed_globals = unit_update_manifest()['globals']
+    if reviewed_globals and all(data.get('core', {}).get(key) == row['before']
+                                for key, row in reviewed_globals.items()):
+        defaults = aircraft_original_effective(defaults)
     return {s: {k: v for k, v in values.items() if defaults.get(s, {}).get(k) != v}
             for s, values in data.items() if not s.startswith('canBuild_arsenal_')
             and any(defaults.get(s, {}).get(k) != v for k, v in values.items())}
