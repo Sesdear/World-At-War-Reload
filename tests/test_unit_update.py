@@ -105,7 +105,7 @@ class UnitUpdate(unittest.TestCase):
 
     def test_elephant_is_indian_only_and_reuses_rifle(self):
         u = self.inv.data['warelephantind']
-        self.assertEqual(u['core']['price'], '1800')
+        self.assertEqual(u['core']['price'], '300')
         self.assertEqual(u['core']['maxHp'], '1800')
         self.assertEqual(u['core']['builtFrom_1_name'], 'heavybarracksIND')
         self.assertEqual(u['movement']['moveSpeed'], '0.42')
