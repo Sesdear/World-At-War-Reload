@@ -88,7 +88,14 @@ public class BmdLive {
    com.corrodinggames.rts.game.units.custom.b.k.a(u,u.x.e("bmdSolo"));
    boolean hit=bool(u,"memory.bmdHit");if(hit)rolls++;
    // The int overload a(1) selects a sprite; the float overload advances simulation.
-   Object[] arr=com.corrodinggames.rts.game.f.a.toArray();for(Object o:arr){com.corrodinggames.rts.game.f q=(com.corrodinggames.rts.game.f)o;if(q!=p)q.a(1.0f);}
+   if(hit){
+    for(int flight=0;flight<100 && !p.ej;flight++){
+     Object[] arr=com.corrodinggames.rts.game.f.a.toArray();for(Object o:arr){com.corrodinggames.rts.game.f q=(com.corrodinggames.rts.game.f)o;if(q!=p)q.a(1.0f);}
+    }
+    if(!p.ej)throw new AssertionError("Hit interceptor did not reach target at shot " + z);
+   }else{
+    Object[] arr=com.corrodinggames.rts.game.f.a.toArray();for(Object o:arr){com.corrodinggames.rts.game.f q=(com.corrodinggames.rts.game.f)o;if(q!=p)q.a(1.0f);}
+   }
    if(p.ej)hits++;
    if (p.ej != hit || num(u,"self.resource(type='bmdAmmo')") != 3)
     throw new AssertionError("Unexpected removal or ammunition at shot " + z);

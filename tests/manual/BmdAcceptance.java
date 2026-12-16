@@ -23,7 +23,21 @@ public class BmdAcceptance extends BmdLive {
    throw new AssertionError("No automatic shot: "+u.x.i+" enabled="+bool(u,"memory.bmdEnabled")+" gate="+num(u,"self.resource(type='bmdSoloGate')")+" radarGate="+num(u,"self.resource(type='bmdRadarGate')")+" ammo="+num(u,"self.resource(type='bmdAmmo')")+" assisted="+bool(u,"memory.bmdAssisted")+" dead="+u.bV+" hp="+u.cu+" targetDead="+p.ej+" time="+num(u,"self.timeAlive()"));
   }
   boolean hit=bool(u,"memory.bmdHit");
-  for(Object o:f.a.toArray()){f q=(f)o;if(q!=p)q.a(1.0f);}
+  if(hit){
+   int flight=0;
+   while(!p.ej && flight++<100){
+    for(Object o:f.a.toArray()){f q=(f)o;if(q!=p)q.a(1.0f);}
+   }
+   if(!p.ej)throw new AssertionError("Hit interceptor did not reach target");
+   for(Object o:f.a.toArray()){
+    f q=(f)o;
+    if(q.g instanceof bh && "bmdHit".equals(((bh)q.g).bh))throw new AssertionError("Hit interceptor remained after impact");
+   }
+  }else{
+   // Remove the harmless expired miss logic projectile and spawn its display
+   // projectile; the target must stay alive and untouched.
+   for(Object o:f.a.toArray()){f q=(f)o;if(q!=p)q.a(1.0f);}
+  }
   if(p.ej!=hit)throw new AssertionError("Hit/removal mismatch");
   return hit?1:0;
  }

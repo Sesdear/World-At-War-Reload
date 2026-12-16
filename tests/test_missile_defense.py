@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from modlib import ROOT, fields, globals_for
 from check_localization import supported, tokens
 from test_bmd_actions import inherited
+from test_bmd_assets import pixels
 
 
 COMMON = ROOT / 'generic/missile_defense.template'
@@ -38,6 +39,18 @@ ROSTER = {
 def definitions(data):
     return [(section, key, value) for section, values in data.items()
             for key, value in values.items()]
+
+
+def resolve_section(data, name, chain=()):
+    if name in chain:
+        raise AssertionError(f'Section inheritance cycle: {name}')
+    values = dict(data[name])
+    for reference in values.get('@copyFromSection', '').split(','):
+        reference = reference.strip()
+        if reference:
+            for key, value in resolve_section(data, reference, (*chain, name)).items():
+                values.setdefault(key, value)
+    return values
 
 
 def tier_selection(suffix):
@@ -222,12 +235,86 @@ class MissileDefense(unittest.TestCase):
     def test_success_uses_native_target_removal_and_cannot_be_a_bmd_target(self):
         miss, hit = self.data['projectile_bmdMiss'], self.data['projectile_bmdHit']
         self.assertEqual(hit['@copyFromSection'], 'projectile_bmdMiss')
-        self.assertEqual(hit['instant'], 'true')
+        self.assertEqual(hit['instant'], 'false')
         self.assertEqual(hit['explodeEffect'], 'CUSTOM:bmdIntercept')
         self.assertEqual(miss['interceptProjectile_removeTargetLifeOnly'], 'false')
         self.assertNotIn('bmdTarget', ','.join(miss.values()) + ','.join(hit.values()))
         self.assertNotIn('tags', miss)
         self.assertNotIn('tags', hit)
+
+    def test_shared_projectiles_use_the_transparent_nose_up_interceptor_texture(self):
+        texture = ROOT / 'common/bmd_interceptor_missile.png'
+        self.assertTrue(texture.is_file())
+        width, height, rgba = pixels(texture)
+        self.assertEqual((width, height), (15, 35))
+        self.assertTrue(any(pixel[3] == 0 for pixel in rgba))
+        self.assertTrue(any(pixel[3] == 255 for pixel in rgba))
+        # Nose points up: the first painted row is narrower than the fin row near the bottom.
+        rows = {y: sum(1 for x in range(width) if rgba[y * width + x][3] > 128)
+                for y in range(height)}
+        first_painted = min(y for y, count in rows.items() if count)
+        last_painted = max(y for y, count in rows.items() if count)
+        self.assertLess(first_painted, height // 4)
+        self.assertGreater(last_painted, height * 3 // 4)
+        self.assertLess(rows[first_painted], max(rows.values()))
+
+    def test_all_shared_projectiles_use_visible_bmd_sprite_and_native_flight(self):
+        expected_image = 'ROOT:common/bmd_interceptor_missile.png'
+        for name in ('projectile_bmdMiss', 'projectile_bmdHit', 'projectile_bmdVisual'):
+            with self.subTest(section=name):
+                project = resolve_section(self.data, name)
+                self.assertEqual(project['image'], expected_image)
+                self.assertGreater(float(project['drawSize']), 0.4)
+                self.assertLess(float(project['drawSize']), 1.2)
+                self.assertNotEqual(project.get('invisible', 'false').lower(), 'true')
+                self.assertEqual(project.get('trailEffect', '').lower(), 'true')
+                self.assertEqual(project.get('directDamage'), '0')
+                self.assertEqual(project.get('areaDamage'), '0')
+                self.assertNotIn('bmdtarget', project.get('tags', '').casefold())
+        miss = resolve_section(self.data, 'projectile_bmdMiss')
+        self.assertEqual(miss['spawnProjectilesOnCreate'], 'bmdVisual(offsetHeight=16)')
+        hit = resolve_section(self.data, 'projectile_bmdHit')
+        self.assertEqual(hit['instant'], 'false')
+        self.assertEqual(hit.get('spawnProjectilesOnCreate', 'NONE').upper(), 'NONE')
+        # Native interception removes the target projectile on any interceptor
+        # collision, so the successful path must use the visible native homing
+        # projectile itself; the fastest bmdTarget targetSpeed is 16.
+        self.assertGreater(float(hit['speed']), 16)
+        self.assertGreaterEqual(float(hit['speed']) * float(hit['life']),
+                                float(self.variables['BMD_RADAR_RANGE']))
+        visual = resolve_section(self.data, 'projectile_bmdVisual')
+        self.assertEqual(visual['targetSpeed'], '0')
+        self.assertFalse(visual.get('tags'))
+        self.assertEqual(visual['explodeEffect'], 'NONE')
+        self.assertGreater(float(visual['speed']), 16)
+        self.assertEqual(visual['speed'], hit['speed'])
+        self.assertGreater(float(visual['life']), 0)
+        self.assertGreaterEqual(float(visual['speed']) * float(visual['life']),
+                                float(self.variables['BMD_RADAR_RANGE']))
+        self.assertEqual(self.data['turret_bmdSolo']['shoot_flame'], 'smoke')
+        self.assertEqual(self.data['turret_bmdSolo']['shoot_light'], '#ffcc00')
+
+    def test_every_tier_and_national_definition_inherits_the_shared_interceptor_projectile(self):
+        for family, tiers in ROSTER.items():
+            for tier, names in tiers.items():
+                for name in names:
+                    template = inherited((FOLDER / family / (name + '.template')).resolve())
+                    for section in ('projectile_bmdMiss', 'projectile_bmdHit', 'projectile_bmdVisual'):
+                        with self.subTest(system=name, section=section):
+                            project = resolve_section(template, section)
+                            self.assertEqual(project['image'],
+                                             'ROOT:common/bmd_interceptor_missile.png')
+                            self.assertEqual(project['drawSize'], '0.8')
+                    hit = resolve_section(template, 'projectile_bmdHit')
+                    self.assertEqual(hit['instant'], 'false')
+                    self.assertEqual(hit.get('spawnProjectilesOnCreate', 'NONE').upper(), 'NONE')
+                    self.assertGreater(float(hit['speed']), 16)
+                    self.assertEqual(resolve_section(template, 'projectile_bmdMiss')
+                                     ['spawnProjectilesOnCreate'], 'bmdVisual(offsetHeight=16)')
+                    self.assertEqual(template['turret_bmdSolo']['projectile'], 'bmdMiss')
+                    self.assertEqual(template['turret_bmdSolo']['altProjectile'], 'bmdHit')
+                    self.assertEqual(template['turret_bmdSolo']['altProjectileCondition'],
+                                     'if memory.bmdHit')
 
     def test_periodic_work_is_a_bounded_clock_and_has_no_custom_projectile_scan(self):
         self.assertEqual(self.data['core']['autoTriggerCheckRate'], 'every8Frames')
