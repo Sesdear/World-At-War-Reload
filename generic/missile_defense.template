@@ -105,24 +105,35 @@ trailEffect: true
 trailEffectRate: 2
 spawnProjectilesOnCreate: bmdVisual(offsetHeight=16)
 [projectile_bmdHit]
+# Successful roll: the native interceptor itself carries the visible sprite.
+# The engine homes it onto the live target projectile (f990q) and removes the
+# target and interceptor together on collision, so the explosion and deletion
+# happen at the visual impact instead of at launch. Speed exceeds the fastest
+# bmdTarget projectile (targetSpeed 16), keeping the roll outcome unchanged.
 @copyFromSection: projectile_bmdMiss
-instant: true
-life: 1
+instant: false
+life: 100
+speed: 24
+targetSpeed: 0
 explodeEffect: CUSTOM:bmdIntercept
 invisible: false
 image: ROOT:common/bmd_interceptor_missile.png
 drawSize: 0.8
 trailEffect: true
 trailEffectRate: 2
-spawnProjectilesOnCreate: bmdVisual(offsetHeight=16)
+spawnProjectilesOnCreate: NONE
 
 [projectile_bmdVisual]
-# Display-only interceptor flight: the logic projectile resolves the native roll
-# immediately, while this standard projectile carries the visible sprite.
+# Display-only interceptor flight for a failed roll. The engine always removes
+# the intercepted projectile when a native interceptor projectile collides, even
+# when the roll failed, so bmdMiss expires harmlessly and only spawns this
+# standard display projectile. It flies to the launch-time target point recorded
+# by native interception and removes itself there; successful rolls use the
+# visible, homing projectile_bmdHit instead.
 # Texture nose points up; the engine rotates custom projectile images along
 # the flight direction automatically. offsetHeight=16 cancels BMD_LAUNCH_HEIGHT.
 life: 100
-speed: 8
+speed: 24
 targetSpeed: 0
 initialUnguidedSpeedHeight: 0
 initialUnguidedSpeedX: 0

@@ -235,7 +235,7 @@ class MissileDefense(unittest.TestCase):
     def test_success_uses_native_target_removal_and_cannot_be_a_bmd_target(self):
         miss, hit = self.data['projectile_bmdMiss'], self.data['projectile_bmdHit']
         self.assertEqual(hit['@copyFromSection'], 'projectile_bmdMiss')
-        self.assertEqual(hit['instant'], 'true')
+        self.assertEqual(hit['instant'], 'false')
         self.assertEqual(hit['explodeEffect'], 'CUSTOM:bmdIntercept')
         self.assertEqual(miss['interceptProjectile_removeTargetLifeOnly'], 'false')
         self.assertNotIn('bmdTarget', ','.join(miss.values()) + ','.join(hit.values()))
@@ -271,17 +271,26 @@ class MissileDefense(unittest.TestCase):
                 self.assertEqual(project.get('directDamage'), '0')
                 self.assertEqual(project.get('areaDamage'), '0')
                 self.assertNotIn('bmdtarget', project.get('tags', '').casefold())
+        miss = resolve_section(self.data, 'projectile_bmdMiss')
+        self.assertEqual(miss['spawnProjectilesOnCreate'], 'bmdVisual(offsetHeight=16)')
+        hit = resolve_section(self.data, 'projectile_bmdHit')
+        self.assertEqual(hit['instant'], 'false')
+        self.assertEqual(hit.get('spawnProjectilesOnCreate', 'NONE').upper(), 'NONE')
+        # Native interception removes the target projectile on any interceptor
+        # collision, so the successful path must use the visible native homing
+        # projectile itself; the fastest bmdTarget targetSpeed is 16.
+        self.assertGreater(float(hit['speed']), 16)
+        self.assertGreaterEqual(float(hit['speed']) * float(hit['life']),
+                                float(self.variables['BMD_RADAR_RANGE']))
         visual = resolve_section(self.data, 'projectile_bmdVisual')
         self.assertEqual(visual['targetSpeed'], '0')
         self.assertFalse(visual.get('tags'))
         self.assertEqual(visual['explodeEffect'], 'NONE')
-        self.assertGreater(float(visual['speed']), 0)
+        self.assertGreater(float(visual['speed']), 16)
+        self.assertEqual(visual['speed'], hit['speed'])
         self.assertGreater(float(visual['life']), 0)
         self.assertGreaterEqual(float(visual['speed']) * float(visual['life']),
                                 float(self.variables['BMD_RADAR_RANGE']))
-        for name in ('projectile_bmdMiss', 'projectile_bmdHit'):
-            self.assertIn('bmdVisual(offsetHeight=16)',
-                          resolve_section(self.data, name)['spawnProjectilesOnCreate'])
         self.assertEqual(self.data['turret_bmdSolo']['shoot_flame'], 'smoke')
         self.assertEqual(self.data['turret_bmdSolo']['shoot_light'], '#ffcc00')
 
@@ -296,6 +305,12 @@ class MissileDefense(unittest.TestCase):
                             self.assertEqual(project['image'],
                                              'ROOT:common/bmd_interceptor_missile.png')
                             self.assertEqual(project['drawSize'], '0.8')
+                    hit = resolve_section(template, 'projectile_bmdHit')
+                    self.assertEqual(hit['instant'], 'false')
+                    self.assertEqual(hit.get('spawnProjectilesOnCreate', 'NONE').upper(), 'NONE')
+                    self.assertGreater(float(hit['speed']), 16)
+                    self.assertEqual(resolve_section(template, 'projectile_bmdMiss')
+                                     ['spawnProjectilesOnCreate'], 'bmdVisual(offsetHeight=16)')
                     self.assertEqual(template['turret_bmdSolo']['projectile'], 'bmdMiss')
                     self.assertEqual(template['turret_bmdSolo']['altProjectile'], 'bmdHit')
                     self.assertEqual(template['turret_bmdSolo']['altProjectileCondition'],
