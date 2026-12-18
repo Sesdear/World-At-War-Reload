@@ -554,6 +554,111 @@
       "key": "showRangeUIGuide",
       "before": null,
       "after": "true"
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "targetGround",
+      "before": "true",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "spawnUnit",
+      "before": "terroristhideout(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.3)",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "hiddenAction_hideout",
+      "key": "fireTurretXAtGround_withOffset",
+      "before": "-50,-50",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "explodeEffect",
+      "before": "NONE",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "life",
+      "before": "1",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "hiddenAction_hideout",
+      "key": "autoTriggerOnEvent",
+      "before": "created",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "targetGroundSpread",
+      "before": "80",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "hiddenAction_hideout",
+      "key": "fireTurretXAtGround_withProjectile",
+      "before": "terrorist",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "hiddenAction_hideout",
+      "key": "fireTurretXAtGround_onlyOverPassableTileOf",
+      "before": "land",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "instant",
+      "before": "true",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "largeHitEffect",
+      "before": "false",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "hiddenAction_hideout",
+      "key": "fireTurretXAtGround_count",
+      "before": "1",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "directDamage",
+      "before": "0",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "projectile_terrorist",
+      "key": "hitSound",
+      "before": "false",
+      "after": null
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "section": "hiddenAction_hideout",
+      "key": "fireTurretXAtGround",
+      "before": "spawner",
+      "after": null
     }
   ],
   "file_texts": [
@@ -586,6 +691,11 @@
       "file": "generic/hq.template",
       "before_text": "[core]\r\ncopyFrom: ROOT:generic/0_common_builds.template\r\n\r\n[core]\r\nradius:50\r\n\r\n[hiddenAction_ai2]\r\nautoTrigger: if self.isControlledByAI()\r\nrequireConditional: if self.isControlledByAI()\r\naddResources:  oil=10,10\r\n#30\r\n[action_buy350oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:500\r\naddResources:oil=350\r\ntext_ru: Купить 350 баррелей нефти\r\ntext:Buy 350 barrels of oil\r\ndescription_ru: -Купить 350 баррелей нефти за 500$ \\n -30% теряется на налогах\r\ndescription: -Pay 500$ in exchange of 350 oil barrels \\n -A 30% it is lost in taxes\r\niconImage:ROOT:\\common\\fuel.png\r\npos:0.1\r\n\r\n\r\n[action_sell400oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:oil=500\r\naddResources:350\r\ntext_ru: Продать 500 баррелей нефти\r\ntext:Sell 500 barrels of oil\r\ndescription_ru: -Продать 500 баррелей нефти за 350$ \\n -30% теряется на налогах\r\ndescription: -Sell 500 oil barrels in exchange of 350$ \\n -A 30% it is lost in taxes\r\niconImage:ROOT:\\common\\money.png\r\npos:0.1\r\n\r\n#20\r\n[action_buy800oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:1000\r\naddResources:oil=800\r\ntext_ru: Купить 800 баррелей нефти\r\ntext:Buy 800 barrels of oil\r\ndescription_ru: -Купить 800 баррелей нефти за 1000$ \\n -20% теряется на налогах\r\ndescription: -Pay 1000$ in exchange of 800 oil barrels \\n -A 20% it is lost in taxes\r\niconImage:ROOT:\\common\\fuel.png\r\npos:0.1\r\n\r\n[action_sell800oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:oil=800\r\naddResources:640\r\ntext_ru: Продать 800 баррелей нефти\r\ntext:Sell 800 barrels of oil\r\ndescription_ru: -Продать 800 баррелей нефти за 640$  \\n -20% теряется на налогах\r\ndescription: -Sell 800 oil barrels in exchange of 640$  \\n -A 20% it is lost in taxes\r\niconImage:ROOT:\\common\\money.png\r\npos:0.1\r\n\r\n#10\r\n[action_buy1800oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:2000\r\naddResources:oil=1800\r\ntext_ru: Купить 1800 баррелей нефти\r\ntext:Buy 1800 barrels of oil\r\ndescription_ru: -Купить 1800 баррелей нефти за 2000$ \\n -10% теряется на налогах\r\ndescription: -Pay 2000$ in exchange of 1800 oil barrels \\n -A 10% it is lost in taxes\r\niconImage:ROOT:\\common\\fuel.png\r\npos:0.1\r\n\r\n[action_sell1600oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:oil=1600\r\naddResources:1440\r\ntext_ru: Продать 1600 баррелей нефти\r\ntext:Sell 1600 barrels of oil\r\ndescription_ru: -Продать 1600 баррелей нефти за 1440$ \\n -10% теряется на налогах\r\ndescription: -Sell 1600 oil barrels in exchange of 1440$ \\n -A 10% it is lost in taxes\r\niconImage:ROOT:\\common\\money.png\r\npos:0.1\r\n#-----------SUPLYRESET------\r\n",
       "after_text": "[core]\r\ncopyFrom: ROOT:generic/0_common_builds.template\r\n\r\n[core]\r\nradius:50\r\n\r\n[hiddenAction_ai2]\r\nautoTrigger: if self.isControlledByAI()\r\nrequireConditional: if self.isControlledByAI()\r\naddResources:  oil=10,10\r\n#30\r\n[action_buy350oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:500\r\naddResources:oil=350\r\ntext_ru: Купить 350 баррелей нефти\r\ntext:Buy 350 barrels of oil\r\ndescription_ru: -Купить 350 баррелей нефти за 500$ \\n -30% теряется на налогах\r\ndescription: -Pay 500$ in exchange of 350 oil barrels \\n -A 30% it is lost in taxes\r\niconImage:ROOT:\\common\\fuel.png\r\npos:0.1\r\n\r\n\r\n[action_sell400oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:oil=500\r\naddResources:350\r\ntext_ru: Продать 500 баррелей нефти\r\ntext:Sell 500 barrels of oil\r\ndescription_ru: -Продать 500 баррелей нефти за 350$ \\n -30% теряется на налогах\r\ndescription: -Sell 500 oil barrels in exchange of 350$ \\n -A 30% it is lost in taxes\r\niconImage:ROOT:\\common\\money.png\r\npos:0.1\r\n\r\n#20\r\n[action_buy800oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:1000\r\naddResources:oil=800\r\ntext_ru: Купить 800 баррелей нефти\r\ntext:Buy 800 barrels of oil\r\ndescription_ru: -Купить 800 баррелей нефти за 1000$ \\n -20% теряется на налогах\r\ndescription: -Pay 1000$ in exchange of 800 oil barrels \\n -A 20% it is lost in taxes\r\niconImage:ROOT:\\common\\fuel.png\r\npos:0.1\r\n\r\n[action_sell800oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:oil=800\r\naddResources:640\r\ntext_ru: Продать 800 баррелей нефти\r\ntext:Sell 800 barrels of oil\r\ndescription_ru: -Продать 800 баррелей нефти за 640$  \\n -20% теряется на налогах\r\ndescription: -Sell 800 oil barrels in exchange of 640$  \\n -A 20% it is lost in taxes\r\niconImage:ROOT:\\common\\money.png\r\npos:0.1\r\n\r\n#10\r\n[action_buy1800oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:2000\r\naddResources:oil=1800\r\ntext_ru: Купить 1800 баррелей нефти\r\ntext:Buy 1800 barrels of oil\r\ndescription_ru: -Купить 1800 баррелей нефти за 2000$ \\n -10% теряется на налогах\r\ndescription: -Pay 2000$ in exchange of 1800 oil barrels \\n -A 10% it is lost in taxes\r\niconImage:ROOT:\\common\\fuel.png\r\npos:0.1\r\n\r\n[action_sell1600oil]\r\n#ai_isDisabled:true\r\nbuildSpeed:0s\r\nprice:oil=1600\r\naddResources:1440\r\ntext_ru: Продать 1600 баррелей нефти\r\ntext:Sell 1600 barrels of oil\r\ndescription_ru: -Продать 1600 баррелей нефти за 1440$ \\n -10% теряется на налогах\r\ndescription: -Sell 1600 oil barrels in exchange of 1440$ \\n -A 10% it is lost in taxes\r\niconImage:ROOT:\\common\\money.png\r\npos:0.1\r\n\r\n[action_sellAllOil]\r\nprice:0\r\nbuildSpeed:0s\r\nai_isDisabled:true\r\nallowMultipleInQueue:false\r\nrequireConditional: if self.resource(type='oil') > 0\r\nisLocked: if self.resource(type='oil') <= 0\r\naddResourcesWithLogic: credits=self.resource(type='oil') * 7 / 10, oil=-self.resource(type='oil')\r\ntext: Sell All Oil\r\ntext_ru: Продать всю нефть\r\ndescription: Sell your entire oil reserve at the current exchange rate.\r\ndescription_ru: Продать весь запас нефти по текущему обменному курсу.\r\niconImage:ROOT:\\common\\money.png\r\npos:0.1\r\n#-----------SUPLYRESET------\r\n"
+    },
+    {
+      "file": "Factions/0_Neutral/supplies/resourceSpawn.ini",
+      "before_text": "\r\n[core]\r\ndisplayText: resourceSpawn.ini\r\ndisplayText_ru: Создание запасов снабжения\r\ndisplayDescription: resourceSpawn.ini\r\ndisplayDescription_ru: Служебный объект размещения запасов снабжения.\r\n#dont_load:true\r\nshowInEditor: false\r\nshowOnMinimap: false\r\nname: resourceSpawn.ini\r\nonNewMapSpawn: emptyOrOccupiedResourcePools_asNeutral\r\nprice:0\r\nclass: CustomUnitMetadata\r\nstayNeutral: true\r\ncreateNeutral: true\r\nenergyMax: 30\r\nenergyRegen: -0.1\r\ndieOnZeroEnergy:true\r\nmaxHp: 99999\r\narmour:99999\r\narmourMinDamageToKeep:0\r\nmass: 10000\r\ntechLevel: 1\r\nbuildSpeed: 0s\r\nradius: 1\r\nisBio: true\r\nisBug: false\r\nisBuilding: true\r\nsoftCollisionOnAll: 3\r\nresourceRate: 0.01\r\nexplodeOnDeath: false\r\nhideScorchMark: true\r\nisUnselectable:true\r\ndisableAllUnitCollisions:true\r\ncanNotBeDirectlyAttacked:true\r\ntags:spawnermerc\r\n[graphics]\r\nshowHealthBar:false\r\nshowEnergyBar:false\r\nicon_zoomed_out_neverShow:true\r\ntotal_frames: 1\r\nimageScale: 1\r\nimage: ROOT:\\common\\null.png\r\nimage_shadow: NONE\r\nshadowOffsetX:0\r\nshadowOffsetY:0\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nmaxAttackRange: 0\r\n\r\n#[hiddenAction_die]\r\n#autoTriggerOnEvent:destroyed\r\n#showMessageToAllPlayers: Environment ready\r\n\r\n[hiddenAction_supply]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 25,-25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\n[hiddenAction_supply2]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: -25,-25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\n\r\n[hiddenAction_supply3]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: -25,25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\n\r\n[hiddenAction_supply4]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 25,25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[hiddenAction_factory]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 50,-50\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: factory\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[hiddenAction_hideout]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: -50,-50\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: terrorist\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[hiddenAction_airstripsovietera]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: -150,150\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: airfield\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[hiddenAction_city]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 50,50\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: city\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[turret_spawner]\r\nx: 0\r\ny: 0\r\ncanShoot: false\r\ninvisible: true\r\nsize:0\r\n\r\n\r\n\r\n\r\n[projectile_supply]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: supplies(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[projectile_factory]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: sovieterafactory(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[projectile_terrorist]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: terroristhideout(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.3)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[projectile_airfield]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: airstripsovietera(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[projectile_city]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: city(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[movement]\r\nmovementType: AIR\r\nmoveSpeed: 0\r\nmoveAccelerationSpeed: 0\r\nmoveDecelerationSpeed: 0\r\nmaxTurnSpeed: 0\r\nturnAcceleration: 0",
+      "after_text": "\r\n[core]\r\ndisplayText: resourceSpawn.ini\r\ndisplayText_ru: Создание запасов снабжения\r\ndisplayDescription: resourceSpawn.ini\r\ndisplayDescription_ru: Служебный объект размещения запасов снабжения.\r\n#dont_load:true\r\nshowInEditor: false\r\nshowOnMinimap: false\r\nname: resourceSpawn.ini\r\nonNewMapSpawn: emptyOrOccupiedResourcePools_asNeutral\r\nprice:0\r\nclass: CustomUnitMetadata\r\nstayNeutral: true\r\ncreateNeutral: true\r\nenergyMax: 30\r\nenergyRegen: -0.1\r\ndieOnZeroEnergy:true\r\nmaxHp: 99999\r\narmour:99999\r\narmourMinDamageToKeep:0\r\nmass: 10000\r\ntechLevel: 1\r\nbuildSpeed: 0s\r\nradius: 1\r\nisBio: true\r\nisBug: false\r\nisBuilding: true\r\nsoftCollisionOnAll: 3\r\nresourceRate: 0.01\r\nexplodeOnDeath: false\r\nhideScorchMark: true\r\nisUnselectable:true\r\ndisableAllUnitCollisions:true\r\ncanNotBeDirectlyAttacked:true\r\ntags:spawnermerc\r\n[graphics]\r\nshowHealthBar:false\r\nshowEnergyBar:false\r\nicon_zoomed_out_neverShow:true\r\ntotal_frames: 1\r\nimageScale: 1\r\nimage: ROOT:\\common\\null.png\r\nimage_shadow: NONE\r\nshadowOffsetX:0\r\nshadowOffsetY:0\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nmaxAttackRange: 0\r\n\r\n#[hiddenAction_die]\r\n#autoTriggerOnEvent:destroyed\r\n#showMessageToAllPlayers: Environment ready\r\n\r\n[hiddenAction_supply]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 25,-25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\n[hiddenAction_supply2]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: -25,-25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\n\r\n[hiddenAction_supply3]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: -25,25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\n\r\n[hiddenAction_supply4]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 25,25\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: supply\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[hiddenAction_factory]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 50,-50\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: factory\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[hiddenAction_airstripsovietera]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: -150,150\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: airfield\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[hiddenAction_city]\r\nautoTriggerOnEvent:created\r\n\r\nfireTurretXAtGround: spawner\r\nfireTurretXAtGround_withOffset: 50,50\r\nfireTurretXAtGround_count: 1\r\nfireTurretXAtGround_withProjectile: city\r\nfireTurretXAtGround_onlyOverPassableTileOf:land\r\n\r\n[turret_spawner]\r\nx: 0\r\ny: 0\r\ncanShoot: false\r\ninvisible: true\r\nsize:0\r\n\r\n\r\n\r\n\r\n[projectile_supply]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: supplies(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[projectile_factory]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: sovieterafactory(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[projectile_airfield]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: airstripsovietera(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[projectile_city]\r\ndirectDamage:0\r\nlife: 1\r\ninstant: true\r\nhitSound: false\r\ntargetGround:true\r\nlargeHitEffect: false\r\nspawnUnit: city(maxSpawnLimit=1, gridAlign=true, skipIfOverlapping=true,spawnChance=0.1)\r\nexplodeEffect: NONE\r\ntargetGroundSpread: 80\r\n\r\n[movement]\r\nmovementType: AIR\r\nmoveSpeed: 0\r\nmoveAccelerationSpeed: 0\r\nmoveDecelerationSpeed: 0\r\nmaxTurnSpeed: 0\r\nturnAcceleration: 0"
     }
   ],
   "original_sha256": {
@@ -628,7 +738,8 @@
     "Factions/0_Units Land/5c_spaa/Patriot_US/patriot.ini": "8b63ca71e718f5a37913a5c55c337042313ac09efebbc64dae274d19f736f6e5",
     "generic/missile_defense.template": "ffc40428450f67696c6a03383d773087ab2d80c62dbe53b10fa71241881e95b8",
     "config/missile_defense.template": "835eb26ab6d41c7b342c3c505555dffc026301a3d2d02d755ae59c7e2ebe9f42",
-    "generic/hq.template": "343ca90288e7c9c6bcc5ec3e21321817c430ecb86b66de6b95f6b08d8b7db033"
+    "generic/hq.template": "343ca90288e7c9c6bcc5ec3e21321817c430ecb86b66de6b95f6b08d8b7db033",
+    "Factions/0_Neutral/supplies/resourceSpawn.ini": "148f4be6edfdeea14a57a58ef27c0d607106fef9e571b09c2b56a1d1e0d16080"
   },
   "new_configs": [
     "Factions/0_Builds/0d_base_defenses/missile_defense_radars/chn.ini",
