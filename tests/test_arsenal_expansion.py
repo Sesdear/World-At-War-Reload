@@ -44,7 +44,7 @@ class ArsenalExpansion(unittest.TestCase):
                 continue
             self.assertTrue(n['radar'], n['hq'])
             prices = {self.inv.data[u]['core']['price'] for u in n['bmd']}
-            self.assertTrue({'15000', '30000', '50000'} <= prices, n['hq'])
+            self.assertTrue({'165000', '330000', '550000'} <= prices, n['hq'])
             for radar in n['radar']:
                 self.assertTrue(any(radar in self.inv.menus[p] for p in n['reachable']), radar)
         japan = next(n for n in after if n['hq'] == 'hqjpn')
