@@ -83,4 +83,19 @@ description_ru: -Продать 1600 баррелей нефти за 1440$ \n -
 description: -Sell 1600 oil barrels in exchange of 1440$ \n -A 10% it is lost in taxes
 iconImage:ROOT:\common\money.png
 pos:0.1
+
+[action_sellAllOil]
+price:0
+buildSpeed:0s
+ai_isDisabled:true
+allowMultipleInQueue:false
+requireConditional: if self.resource(type='oil') > 0
+isLocked: if self.resource(type='oil') <= 0
+addResourcesWithLogic: credits=self.resource(type='oil') * 7 / 10, oil=-self.resource(type='oil')
+text: Sell All Oil
+text_ru: Продать всю нефть
+description: Sell your entire oil reserve at the current exchange rate.
+description_ru: Продать весь запас нефти по текущему обменному курсу.
+iconImage:ROOT:\common\money.png
+pos:0.1
 #-----------SUPLYRESET------

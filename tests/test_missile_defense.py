@@ -19,12 +19,12 @@ COMMON = ROOT / 'generic/missile_defense.template'
 GROUND = ROOT / 'generic/missile_defense_ground.template'
 FOLDER = ROOT / 'Factions/0_Units Land/missile_defense'
 TIERS = {
-    1: {'PRICE': '15000', 'HP': '1200', 'AMMO': '4', 'RELOAD': '15',
-        'STANDALONE_CHANCE': '0.30', 'RADAR_CHANCE': '0.80'},
-    2: {'PRICE': '30000', 'HP': '1800', 'AMMO': '6', 'RELOAD': '12',
-        'STANDALONE_CHANCE': '0.45', 'RADAR_CHANCE': '0.90'},
-    3: {'PRICE': '50000', 'HP': '2500', 'AMMO': '8', 'RELOAD': '10',
-        'STANDALONE_CHANCE': '0.60', 'RADAR_CHANCE': '0.95'},
+    1: {'PRICE': '165000', 'HP': '1200', 'AMMO': '4', 'RELOAD': '15',
+        'STANDALONE_CHANCE': '0.30', 'RADAR_CHANCE': '0.50'},
+    2: {'PRICE': '330000', 'HP': '1800', 'AMMO': '6', 'RELOAD': '12',
+        'STANDALONE_CHANCE': '0.40', 'RADAR_CHANCE': '0.70'},
+    3: {'PRICE': '550000', 'HP': '2500', 'AMMO': '8', 'RELOAD': '10',
+        'STANDALONE_CHANCE': '0.50', 'RADAR_CHANCE': '0.70'},
 }
 ROSTER = {
     'RU': {1: ['bmdS300V4', 'bmdS400'], 2: ['bmdS500'], 3: ['bmdA135', 'bmdA235']},
@@ -100,6 +100,26 @@ class MissileDefense(unittest.TestCase):
         self.assertEqual(self.data['core']['@global BMD_INITIALLY_ENABLED'], 'true')
         for suffix in ('AMMO', 'RELOAD', 'STANDALONE_CHANCE', 'RADAR_CHANCE'):
             self.assertIn(tier_selection(suffix), COMMON.read_text())
+
+    def test_all_missile_defense_states_inherit_central_tier_chances(self):
+        paths = sorted([*FOLDER.glob('*/*.ini'),
+                        *ROOT.glob('Factions/arsenal_expansion/*/ars_*_bmd*.ini')])
+        checked = []
+        for path in paths:
+            data = inherited(path.resolve())
+            tags = {tag.strip() for tag in data.get('core', {}).get('tags', '').split(',')}
+            if 'missileDefense' not in tags:
+                continue
+            checked.append(path)
+            tier = int(data['core']['@global BMD_TIER'])
+            self.assertIn(tier, TIERS, path)
+            for table_tier, values in TIERS.items():
+                for suffix in ('STANDALONE_CHANCE', 'RADAR_CHANCE'):
+                    key = f'@global BMD_TIER{table_tier}_{suffix}'
+                    self.assertEqual(data['core'][key], values[suffix],
+                                     (path, tier, key))
+        self.assertGreaterEqual(len(checked), 40)
+        self.assertTrue(any('arsenal_expansion' in path.parts for path in checked))
 
     def test_national_systems_share_the_corresponding_tier_implementation(self):
         expected = set()

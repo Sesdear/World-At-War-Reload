@@ -27,7 +27,7 @@ def main():
         builder = next(p for p in n['reachable'] if radar in inv.menus[p])
         factory = next(p for p in n['modern_factory'] if not any(x in p for x in ('vdv', 'marines')))
         systems = []
-        for cost in ('15000', '30000', '50000'):
+        for cost in ('165000', '330000', '550000'):
             systems.append(next(u for u in n['bmd'] if inv.data[u]['core']['price'] == cost
                                 and 'action_bmdDeploy' in inv.data[u] and u in inv.menus[factory]))
         cases.append('\t'.join([n['hq'][2:].upper(), *map(engine_name, (n['hq'], factory, radar, builder, *systems))]))

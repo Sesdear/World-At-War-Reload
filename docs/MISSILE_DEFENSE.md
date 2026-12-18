@@ -8,9 +8,9 @@ Work in branch `hlnikniky/abm`; the correction has been exercised in the unmodif
 
 |Tier|Price|HP|Ammo|Seconds per restored interceptor|Autonomous / assisted chance|
 |---|---:|---:|---:|---:|---|
-|1|15000|1200|4|15|30% / 80%|
-|2|30000|1800|6|12|45% / 90%|
-|3|50000|2500|8|10|60% / 95%|
+|1|165000|1200|4|15|30% / 50%|
+|2|330000|1800|6|12|40% / 70%|
+|3|550000|2500|8|10|50% / 70%|
 
 Ranges are 200 and 600 world units, measured from the launcher. The central launch interval is 2 game seconds. Native resource consumption removes one round and a firing gate before the shot action. The action evaluates `rnd(0,1)` exactly once and stores its result; random expressions do not run in periodic triggers. Resource gates prevent the native interceptor from ignoring the intended firing interval. Restoration is independent of radar and clamps at capacity.
 
@@ -76,7 +76,7 @@ The runner copies the mod to a separate temporary directory, uses an isolated pr
 
 `BmdLive` exercises native conversion, occupied/out-of-map deployment rejection, health/owner/ammunition/reload-deadline preservation, both Dispose states, range values and 100 shot outcomes. It calls actions directly and therefore does not measure their queued eight-second duration. `BmdAcceptance` runs normal unit updates and periodic actions, native selection and RNG, then advances the actual interceptor projectiles until collision. Each attempt checks one-round consumption and target removal against the stored result. It additionally checks timing, empty/capped magazines, actual mod projectile definitions (eight conventional and both nuclear silos), owner-only radar support, manual disable/enable and net power thresholds. `BmdVisual` verifies the loaded 15×35 texture, visible native homing interceptor and smoke trail, target intact at launch and destroyed only on impact, fast moving-target tracking, no leftover hit/display projectiles, failed-roll display flight termination, simultaneous launchers, and a real moving nuclear projectile from the mod silo. Conventional weapon projectiles in `BmdAcceptance` are positioned in the test envelope; full match trajectory/impact behavior is a separate match test.
 
-Latest complete run, 2000 attempts per condition, seed **985157731**, Steam 1.15 build 28:
+Previous complete engine run before the current probability rebalance, 2000 attempts per condition, seed **985157731**, Steam 1.15 build 28:
 
 |Tier|Radar|Hits / attempts|Observed|Wilson 95% interval|Target|
 |---|---|---:|---:|---:|---:|
@@ -87,7 +87,7 @@ Latest complete run, 2000 attempts per condition, seed **985157731**, Steam 1.15
 |2|Yes|1806 / 2000|90.30%|88.92–91.52%|90%|
 |3|Yes|1919 / 2000|95.95%|94.99–96.73%|95%|
 
-These are actual native-engine attempts, not a mathematical simulation. Targets are separate and shot times advance; full statistical independence of native RNG samples has not been proven. Previous complete 12000-attempt runs are retained in [test-results/bmd-engine-2026-12-13.json](test-results/bmd-engine-2026-12-13.json); the synchronized-flight run, real moving nuclear projectile trial, simultaneous launchers and smoke checks are recorded in [test-results/bmd-visual-2026-12-16.json](test-results/bmd-visual-2026-12-16.json). An individual 95% interval can miss its true parameter; no balance value was adjusted to fit any run.
+These are actual native-engine attempts, not a mathematical simulation. Targets reflect the pre-rebalance probabilities of that run. Targets are separate and shot times advance; full statistical independence of native RNG samples has not been proven. Previous complete 12000-attempt runs are retained in [test-results/bmd-engine-2026-12-13.json](test-results/bmd-engine-2026-12-13.json); the synchronized-flight run, real moving nuclear projectile trial, simultaneous launchers and smoke checks are recorded in [test-results/bmd-visual-2026-12-16.json](test-results/bmd-visual-2026-12-16.json). An individual 95% interval can miss its true parameter; no balance value was adjusted to fit any run.
 
 ## Remaining match acceptance
 
