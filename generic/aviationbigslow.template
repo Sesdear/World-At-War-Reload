@@ -36,6 +36,7 @@ copyFrom: ROOT:generic/00_flags_decals.template, ROOT:generic/0_sam_detector.tem
 	icon_zoomed_out:ROOT:\NATO_simbols\aviation.png
 
 [attack]
+shootDelayMultiplier: 1.2
 attackMovement:bomber
 	
 [hiddenAction_created]

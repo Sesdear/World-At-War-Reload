@@ -128,10 +128,12 @@ class AppliedAviationPrices(unittest.TestCase):
         index = Index(root)
         categories, paths = aviation.classify(index, root)
         self.assertEqual(sum(c == 'aircraft' for c in categories.values()), 538)
-        self.assertEqual(sum(c == 'uav' for c in categories.values()), 26)
+        # 26 historical UAV configurations + 24 new national recon UAVs.
+        self.assertEqual(sum(c == 'uav' for c in categories.values()), 50)
         changed = {row['id']: row for row in manifest['effective_prices']}
         self.assertEqual({n for n, c in categories.items() if n in changed and c == 'uav'},
-                         {n for n, c in categories.items() if c == 'uav'})
+                         {n for n, c in categories.items()
+                          if c == 'uav' and not n.startswith('recon_uav_')})
         self.assertEqual(aviation.verify_applied(root, manifest), manifest['summary'])
         for row in manifest['effective_prices']:
             name, category = row['id'], row['category']

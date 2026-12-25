@@ -281,3 +281,6 @@ isVisible:if self.resource(type='localfuel',lessThan=2)
 #addResources:setFlag=1
 #setUnitStats:${graphics.imageScale=2}
 #-----size------
+
+[attack]
+shootDelayMultiplier: 1.2

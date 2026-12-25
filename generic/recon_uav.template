@@ -1,0 +1,42 @@
+[core]
+	class: CustomUnitMetadata
+	price: 800,oil=1000
+	maxHp: 250
+	mass: 500
+	radius: 12
+	techLevel: 1
+	experimental: false
+	buildSpeed: 6s
+	isBio: false
+	isBug: false
+	numBitsOnDeath: 5
+	hideScorchMark: true
+	disableAllUnitCollisions: true
+	tags: air,reconUAV
+	fogOfWarSightRange: 25
+
+[graphics]
+	imageScale: 0.5
+	total_frames: 1
+	image_wreak: NONE
+	image_turret: NONE
+	image_shadow: AUTO
+	icon_zoomed_out: ROOT:\NATO_simbols\uav.png
+
+[attack]
+	canAttack: false
+	canAttackFlyingUnits: false
+	canAttackLandUnits: false
+	canAttackUnderwaterUnits: false
+	maxAttackRange: 0
+
+[movement]
+	movementType: AIR
+	moveSpeed: 4
+	moveAccelerationSpeed: 0.5
+	moveDecelerationSpeed: 0.2
+	joinsGroupFormations: true
+	targetHeight: 120
+	maxTurnSpeed: 2.5
+	turnAcceleration: 0.8
+	slowDeathFall: true
