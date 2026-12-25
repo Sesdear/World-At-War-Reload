@@ -1,147 +1,7 @@
 {
   "schema": 1,
-  "description": "Reconnaissance UAVs for all 24 nations with airstrip production, manned aircraft weakening (HP/damage/bomb radius/reload), and Indian War Elephant player limit.",
+  "description": "Reconnaissance UAVs for all 24 nations with Drone Airstrip production, manned aircraft weakening (HP/damage/bomb radius/reload), and Indian War Elephant player limit.",
   "file_texts": [
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip ARG/ARG_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: ARG_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,a4ar,ia58,c130CN,kc130ARG,p3arg\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: ARG_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,a4ar,ia58,c130CN,kc130ARG,p3arg,recon_uav_ARG\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip AUS/AUS_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: AUS_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f18AUS,EA18GGrowler,c130AUS\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: AUS_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f18AUS,EA18GGrowler,c130AUS,recon_uav_AUS\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip BR/BR_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: BR_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,supertucanoBR,a4br,amxBR,F5BR,jas39,c130CN,p3br\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: BR_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,supertucanoBR,a4br,amxBR,F5BR,jas39,c130CN,p3br,recon_uav_BR\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip CH/CH_airstrip EXT.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=90\r\n[core]\r\n\r\n\tname: CH_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,j10,j11CH,XianJH7,j16,an12CH,kj500ch\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: j20\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n\tmaxTransportingUnits: 10\r\n\ttransportUnitsRequireTag: air,bomber\t\r\n\t\r\n[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldCHExt.png\r\n\timage_wreak: airfieldCHExtWreck.png\r\n[ai]\r\nupgradedFrom:CH_airstrip\r\n\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=90\r\n[core]\r\n\r\n\tname: CH_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,j10,j11CH,XianJH7,j16,an12CH,kj500ch,recon_uav_CH\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: j20\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n\tmaxTransportingUnits: 10\r\n\ttransportUnitsRequireTag: air,bomber\t\r\n\t\r\n[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldCHExt.png\r\n\timage_wreak: airfieldCHExtWreck.png\r\n[ai]\r\nupgradedFrom:CH_airstrip\r\n\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip CH/CH_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=66\r\n[core]\r\n\r\n\tname: CH_airstrip\r\n\r\n\tprice: 4000,power=66\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,j10,j11CH,XianJH7,an12CH,\r\n\tcanBuild_1_pos:  1\r\n\t\r\n[action_convertTo]\r\ntext_ru: Удлинить взлётную полосу\r\ntext:Runway Extension\r\ndescription_ru: -Позволяет производить стратегические бомбардировщики\r\ndescription: -Allows the production of strategic bombers\r\nconvertTo: CH_airstripEXT\r\nprice:1000,power=24\r\nbuildSpeed: 20s",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=66\r\n[core]\r\n\r\n\tname: CH_airstrip\r\n\r\n\tprice: 4000,power=66\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,j10,j11CH,XianJH7,an12CH,recon_uav_CH\r\n\tcanBuild_1_pos:  1\r\n\t\r\n[action_convertTo]\r\ntext_ru: Удлинить взлётную полосу\r\ntext:Runway Extension\r\ndescription_ru: -Позволяет производить стратегические бомбардировщики\r\ndescription: -Allows the production of strategic bombers\r\nconvertTo: CH_airstripEXT\r\nprice:1000,power=24\r\nbuildSpeed: 20s"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip CN/CN_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: CN_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f18CN,c130CN,p3cn\r\n\tcanBuild_1_pos:  1\r\n",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: CN_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f18CN,c130CN,p3cn,recon_uav_CN\r\n\tcanBuild_1_pos:  1\r\n"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip DPRK/DPRK_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: DPRK_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig21DPRK,mig29DPRK,an12RU\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: DPRK_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig21DPRK,mig29DPRK,an12RU,recon_uav_DPRK\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip FR/FR_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: FR_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mirage2000cFR,rafale,c130FR,kc130FR,a400fr\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: FR_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mirage2000cFR,rafale,c130FR,kc130FR,a400fr,recon_uav_FR\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip GR/GR_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: GR_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterGR,tornadoGR,c130GR,kc130GR,a400gr,p3gr\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: GR_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterGR,tornadoGR,c130GR,kc130GR,a400gr,p3gr,recon_uav_GR\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip IND/IND_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: IND_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,rafaleIND,Sukhoi30IND,c130FR,il76grey,il78ind\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: IND_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,rafaleIND,Sukhoi30IND,c130FR,il76grey,il78ind,recon_uav_IND\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip IRN/IRN_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: IRN_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f4IRN,mig29IRN,f14IRN,c130IRN,p3irn\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: IRN_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f4IRN,mig29IRN,f14IRN,c130IRN,p3irn,recon_uav_IRN\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip IS/IS_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: IS_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16IS,f35IS,f15IS,f15ISe,c130IS\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: IS_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16IS,f35IS,f15IS,f15ISe,c130IS,recon_uav_IS\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip ITA/ITA_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: ITA_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterITA,tornadoITA,c130FR\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: ITA_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterITA,tornadoITA,c130FR,recon_uav_ITA\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip JPN/JPN_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: JPN_airstrip\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f4JPN,f16JPN,f15JPN,v22US,c130JPN,kc130JPN,p3jpn\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: JPN_airstrip\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f4JPN,f16JPN,f15JPN,v22US,c130JPN,kc130JPN,p3jpn,recon_uav_JPN\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip PH/PH_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: PH_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,supertucanoPH,FA50PH,c130FR\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: PH_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,supertucanoPH,FA50PH,c130FR,recon_uav_PH\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip PN/PN_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: PN_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,FA50PH,mig29PN,f16US,c130PN,f35aUS\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: PN_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,FA50PH,mig29PN,f16US,c130PN,f35aUS,recon_uav_PN\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip ROK/ROK_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: ROK_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16ROK,f15ROK,c130ROK,p3rok\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: ROK_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16ROK,f15ROK,c130ROK,p3rok,recon_uav_ROK\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip RU/RU_airstrip EXT.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=90\r\n[core]\r\n\r\n\tname: RU_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\tbuildSpeed: 60s\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig29RU,su25aRU,su25RU,Sukhoi35AirToAirRU,su34mRU,su24RU,an12RU,\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: m55,Sukhoi37RU,mig31k,su75,su57RU\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n\t\r\n\t\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldRUExt.png\r\n\timage_wreak: airfieldRUExtWreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n\r\n\r\n[ai]\r\nupgradedFrom:RU_airstrip\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=90\r\n[core]\r\n\r\n\tname: RU_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\tbuildSpeed: 60s\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig29RU,su25aRU,su25RU,Sukhoi35AirToAirRU,su34mRU,su24RU,an12RU,recon_uav_RU\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: m55,Sukhoi37RU,mig31k,su75,su57RU\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n\t\r\n\t\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldRUExt.png\r\n\timage_wreak: airfieldRUExtWreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n\r\n\r\n[ai]\r\nupgradedFrom:RU_airstrip\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip RU/RU_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=66\r\n[core]\r\n\r\n\tname: RU_airstrip\r\n\r\n\tprice: 4000,power=66\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig29RU,su25aRU,Sukhoi27RU,Sukhoi35AirToAirRU,su34RU,an12RU\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: Sukhoi47RU,pak_faRU\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n[action_convertTo]\r\n\ttext_ru: Удлинить взлётную полосу\r\n\ttext:Runway Extension\r\n\tdescription_ru: -Позволяет производить современные самолёты \\n -Некоторые самолёты устареют\r\n\tdescription: -Allows the production of advanced aircrafts \\n -Some aircraft will become obsolete\r\n\tconvertTo: RU_airstripEXT\r\n\tprice:5900,power=24\r\n\tbuildSpeed: 20s",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=66\r\n[core]\r\n\r\n\tname: RU_airstrip\r\n\r\n\tprice: 4000,power=66\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig29RU,su25aRU,Sukhoi27RU,Sukhoi35AirToAirRU,su34RU,an12RU,recon_uav_RU\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: Sukhoi47RU,pak_faRU\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n[action_convertTo]\r\n\ttext_ru: Удлинить взлётную полосу\r\n\ttext:Runway Extension\r\n\tdescription_ru: -Позволяет производить современные самолёты \\n -Некоторые самолёты устареют\r\n\tdescription: -Allows the production of advanced aircrafts \\n -Some aircraft will become obsolete\r\n\tconvertTo: RU_airstripEXT\r\n\tprice:5900,power=24\r\n\tbuildSpeed: 20s"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip SP/SP_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: SP_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f18SP,eurofighterSP,c130SP,a400sp,p3sp\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: SP_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f18SP,eurofighterSP,c130SP,a400sp,p3sp,recon_uav_SP\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip SY/SY_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: SY_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig21SY,mig29SY,\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: SY_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig21SY,mig29SY,recon_uav_SY\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip TK/TK_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: TK_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f4TK,f16US,c130FR,a400tk\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: TK_airstrip\r\n\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f4TK,f16US,c130FR,a400tk,recon_uav_TK\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip UK/UK_airstrip EXT.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=100\r\n[core]\r\n\r\n\tname: UK_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\tbuildSpeed: 60s\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterUK,tornadoADV,c130UK,kc130UK,p3uk,c17uk,p8,e7a\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: f35US\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n\tmaxTransportingUnits: 10\r\n\ttransportUnitsRequireTag: air,bomber\t\r\n\t\r\n\t\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldUSExt.png\r\n\timage_wreak: airfieldUSExtwreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\t\r\n[ai]\r\n\r\nupgradedFrom:UK_airstrip\r\n\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=100\r\n[core]\r\n\r\n\tname: UK_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\tbuildSpeed: 60s\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterUK,tornadoADV,c130UK,kc130UK,p3uk,c17uk,p8,e7a,recon_uav_UK\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: f35US\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\r\n\t\r\n\tmaxTransportingUnits: 10\r\n\ttransportUnitsRequireTag: air,bomber\t\r\n\t\r\n\t\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldUSExt.png\r\n\timage_wreak: airfieldUSExtwreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\t\r\n[ai]\r\n\r\nupgradedFrom:UK_airstrip\r\n\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip UK/UK_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: UK_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterUK,c130UK,a400uk,p3uk\r\n\tcanBuild_1_pos:  1\r\n#----Actions----\r\n[action_convertTo]\r\ntext_ru: Удлинить взлётную полосу\r\ntext:Runway Extension\r\ndescription_ru: -Позволяет производить стратегические бомбардировщики и самолёты ДРЛО\r\ndescription: -Allows the production of strategic bombers and AWACS\r\nconvertTo: UK_airstripEXT\r\nprice:3500,power=34\r\nbuildSpeed: 20s",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=33\r\n[core]\r\n\r\n\tname: UK_airstrip\r\n\tprice: 2000,power=33\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurofighterUK,c130UK,a400uk,p3uk,recon_uav_UK\r\n\tcanBuild_1_pos:  1\r\n#----Actions----\r\n[action_convertTo]\r\ntext_ru: Удлинить взлётную полосу\r\ntext:Runway Extension\r\ndescription_ru: -Позволяет производить стратегические бомбардировщики и самолёты ДРЛО\r\ndescription: -Allows the production of strategic bombers and AWACS\r\nconvertTo: UK_airstripEXT\r\nprice:3500,power=34\r\nbuildSpeed: 20s"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip UKR/UKR_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: UKR_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig29UKR,su25UKR,f16UKR,Sukhoi27UKR,su24UKR,an12RU\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: UKR_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mig29UKR,su25UKR,f16UKR,Sukhoi27UKR,su24UKR,an12RU,recon_uav_UKR\r\n\tcanBuild_1_pos:  1"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip US/US_airstrip EXT.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=100\r\n[core]\r\n\r\n\tname: US_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\tbuildSpeed: 60s\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16US,a10aUS,a10US,f15US,f15USe,f111,v22US,c130US,p3us,\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\tcanBuild_2_name: U2US,sr71US,f35aUS,f22US,\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\t\r\n\r\n\tmaxTransportingUnits: 10\r\n\ttransportUnitsRequireTag: air,bomber\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldUSExt.png\r\n\timage_wreak: airfieldUSExtwreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[ai]\r\nupgradedFrom:US_airstrip\r\n\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=100\r\n[core]\r\n\r\n\tname: US_airstripEXT\r\n\r\n\tprice: 3000\r\n\tmaxHp: 5000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\tbuildSpeed: 60s\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16US,a10aUS,a10US,f15US,f15USe,f111,v22US,c130US,p3us,recon_uav_US\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\tcanBuild_2_name: U2US,sr71US,f35aUS,f22US,\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\t\r\n\r\n\tmaxTransportingUnits: 10\r\n\ttransportUnitsRequireTag: air,bomber\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfieldext.png\r\n\timage_back: airfieldUSExt.png\r\n\timage_wreak: airfieldUSExtwreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[ai]\r\nupgradedFrom:US_airstrip\r\n\r\n\r\n[attachment_9]\r\nx: -90\r\ny:-10\r\nidleDir: 90\r\n@copyFromSection:attachment_1\r\n[attachment_10]\r\nx: 70\r\ny:30\r\nidleDir: 135\r\n@copyFromSection:attachment_1\t"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip US/US_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=66\r\n[core]\r\n\r\n\tname: US_airstrip\r\n\r\n\tprice: 4000,power=66\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16US,a10aUS,f15US,f111,v22US,c130US,p3us\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\tcanBuild_2_name: U2US,f16xlUS,F15stolmtd_US,f117US,yf22us,\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\t\r\n\r\n[action_convertTo]\r\ntext_ru: Удлинить взлётную полосу\r\ntext:Runway Extension\r\ndescription_ru: -Позволяет производить современные самолёты и самолёты ДРЛО \\n -Некоторые старые самолёты устареют\r\ndescription: -Allows the production of advanced aircraft and AWACS \\n -Some old aircraft will become obsolete\r\nconvertTo: US_airstripEXT\r\nprice:6500,power=34\r\nbuildSpeed: 20s\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfieldUS.png\r\n\timage_wreak: airfieldUSWreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=66\r\n[core]\r\n\r\n\tname: US_airstrip\r\n\r\n\tprice: 4000,power=66\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -6,-2,5,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -6,-2,5,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16US,a10aUS,f15US,f111,v22US,c130US,p3us,recon_uav_US\r\n\tcanBuild_1_pos:  1\r\n\r\n\r\n\tcanBuild_2_name: U2US,f16xlUS,F15stolmtd_US,f117US,yf22us,\r\n\tcanBuild_2_pos:  2\t\r\n\tcanBuild_2_isLocked:if numberOfUnitsInTeam(withTag='opscenter',lessThan=1)\t\r\n\tcanBuild_2_isLockedMessage_ru: Требуется оперативный центр\r\n\tcanBuild_2_isLockedMessage: Operations Center needed\t\r\n\r\n[action_convertTo]\r\ntext_ru: Удлинить взлётную полосу\r\ntext:Runway Extension\r\ndescription_ru: -Позволяет производить современные самолёты и самолёты ДРЛО \\n -Некоторые старые самолёты устареют\r\ndescription: -Allows the production of advanced aircraft and AWACS \\n -Some old aircraft will become obsolete\r\nconvertTo: US_airstripEXT\r\nprice:6500,power=34\r\nbuildSpeed: 20s\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfieldUS.png\r\n\timage_wreak: airfieldUSWreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip VN/VN_airstrip.ini",
-      "before_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: VN_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16VN,Sukhoi30VN,c130VN\r\n\tcanBuild_1_pos:  1",
-      "after_text": "[core]\r\ncopyFrom: ROOT:generic/airstrip.template\r\n[hiddenAction_points]\t\r\nautoTriggerOnEvent: destroyed\r\naddResources: power=50\r\n[core]\r\n\r\n\tname: VN_airstrip\r\n\r\n\tprice: 3000,power=50\r\n\tmaxHp: 3000\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,4,2\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,4,2\r\n\r\n\tbuildingToFootprintOffsetX:0\r\n\tbuildingToFootprintOffsetY:5\r\n\ttechLevel: 1\r\n\r\n\tradius: 40\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,f16VN,Sukhoi30VN,c130VN,recon_uav_VN\r\n\tcanBuild_1_pos:  1"
-    },
     {
       "file": "Factions/0_Neutral/harpoon/harpoon_air_attacker_600.ini",
       "before_text": "[core]\ncopyFrom: harpoon.ini\nname: harpoon_air_attacker_600\n\n[attack]\nshootDamageMultiplier: 1\n\n[projectile_harpoondamage]\ndirectDamage: 60\nareaDamage: 50\nareaRadius: 20\n",
@@ -1526,205 +1386,39 @@
       "file": "generic/seadnavy.template",
       "before_text": "[hiddenAction_parent]\r\nautoTrigger:if self.hasParent(withTag='carrier')\r\nplayAnimation:carrier\r\n\r\n[animation_carrier]\r\nbody_0s:{scale: 0.2}\r\nbody_1s:{scale: 0.2}\r\nbody_2s:{scale: 0.2}\r\nbody_3s:{scale:  0.2}\r\nbody_4s:{scale:  0.2}\r\nbody_5s:{scale:  0.2}\r\nbody_6s:{scale:  0.2}\r\npingPong:false\r\n\r\n[hiddenAction_grow]\r\nautoTrigger:if not self.hasParent()\r\nstopLastAnimation:true\r\n\r\n#------SOUNDS------\r\n[core]\r\nsoundOnMoveOrder: ROOT:/sounds/jetenigne.ogg\r\n#------SOUNDS------\r\n\r\n[graphics]\r\n\ticon_zoomed_out:ROOT:\\NATO_simbols\\sead.png\r\n\t\r\n[hiddenAction_created]\r\nautoTriggerOnEvent: created\r\naddWaypoint_type: attackMove\r\naddWaypoint_prepend: true\r\naddWaypoint_position_offsetFromSelf:50,50\r\n\r\n\r\n\r\n[hiddenAction_circle]\r\nautoTrigger: if  not self.hasActiveWaypoint() and not self.hasFlag(id=1) \r\n\r\nclearAllWaypoints: true\r\naddWaypoint_type: attackMove\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: carrier,airstrip,hq,gastankerair\r\naddWaypoint_target_nearestUnit_team: own\r\nrequireConditional:if not self.hasParent()\r\n\r\n\r\n[hiddenAction_circle2]\r\nautoTrigger:if self.hasParent()\r\naddResources:setFlag=1,unsetFlag=2\r\n\r\n\r\n[hiddenAction_circle3]\r\nautoTrigger:if not self.hasParent()\r\naddResources:unsetFlag=1\r\nrequireConditional:if not self.hasFlag(id=2)\r\n\r\n[action_rtbactioncarrier]\r\ntext_ru: Вернуться на авианосец\r\ntext: Return To Carrier\r\ndescription_ru: -Приказать вернуться на авианосец. \\n -По возможности попытается сесть на ближайшем авианосце.\r\ndescription: -Order the vehicle to return to the carrier. \\n -It will try to land at the nearest carrier if possible.\r\n\r\nbuildSpeed: 0s\r\nprice:0 \r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: carrier\r\naddWaypoint_target_nearestUnit_team: own\r\nai_isDisabled:true\r\niconImage:ROOT:/common/carrierButton.png\r\nclearAllWaypoints: true\r\naddResources:setFlag=2\r\n\r\n[action_rtbaction]\r\ntext_ru: Вернуться на аэродром\r\ntext: Return To Airstrip\r\ndescription_ru: -Приказать вернуться на базу. \\n -По возможности попытается сесть на ближайшем аэродроме.\r\ndescription: -Order the vehicle to return to base. \\n -It will try to land at the nearest airfield if possible.\r\n\r\nbuildSpeed: 0s\r\nprice:0 \r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: airstrip\r\naddWaypoint_target_nearestUnit_team: own\r\nai_isDisabled:true\r\niconImage:ROOT:/common/runway.png\r\nclearAllWaypoints: true\r\naddResources:setFlag=2\r\n\r\n\r\n\r\n\r\n[hiddenAction_rtb]\r\nautoTrigger: if self.hp(lessThan=300)\r\nclearAllWaypoints: true\r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: carrier\r\naddWaypoint_target_nearestUnit_team: own\r\n\r\n[hiddenAction_takeoff]\r\nautoTrigger: if self.isControlledByAI() and self.hp(full=true)\r\ndisconnectFromParent:true\r\n\r\n\r\n#-----fuel------\r\n\r\n\r\n\r\n[hiddenAction_fuelcreated]\r\nautoTriggerOnEvent:created\r\naddResources: localfuel=100\r\n\r\n[hiddenAction_fuelcomp]\r\nautoTrigger: if self.isFlying()\r\naddResources: localfuel=-1\r\nrequireConditional:if self.resource(type='localfuel',greaterThan=0)\r\n\r\n[hiddenAction_fuelempty]\r\nautoTrigger:if self.resource(type='localfuel',lessThan=2)\r\nclearAllWaypoints: true\r\naddWaypoint_type: touchTarget\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: airstrip,gastankerair\r\naddWaypoint_target_nearestUnit_team: own\r\nrequireConditional:if not self.hasParent()\r\n\r\n[hiddenAction_fuelbingo]\r\nautoTrigger:if self.resource(type='localfuel',lessThan=1)\r\ntemporarilyAddTags:fuelairneeded\r\naddResources: localfuel=1\r\nrequireConditional:if not self.resource(type='localfuel',greaterThan=0)\r\n\r\n[hiddenAction_land]\r\nautoTriggerOnEvent: touchTargetSuccess\r\nclearAllWaypoints: true\r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: airstrip,hq,gastankerair\r\naddWaypoint_target_nearestUnit_team: own\r\nrequireConditional:if not self.hasParent()\r\n\r\n\r\n[hiddenAction_fuelhalf]\r\nautoTrigger:if self.resource(type='localfuel',greaterThan=96)\r\nresetToDefaultTags:true\r\n\r\n[hiddenAction_refuelairstrip]\r\nautoTrigger:if self.hasParent()\r\naddResources: localfuel=5\r\nrequireConditional:if self.resource(type='localfuel',lessThan=96)\r\nspawnEffects:refuel\r\n\r\n\r\n[hiddenAction_tankerdisconnect]\r\nautoTrigger: if self.hasParent(withTag='gastankerair') and self.resource(type='localfuel',greaterThan=95)\r\ndisconnectFromParent:true\r\n\r\n[decal_fuel100]\r\nlayer:onTop\r\nonlyWhenSelectedByOwnPlayer:true \r\nonlyWhileActive:true\r\nonlyWhileAlive:true\r\nimage:ROOT:\\common/fuel100.png\r\nimageScale:0.4\r\nalpha:1\r\nalwaysStartDirAtZero:true\r\nxOffsetAbsolute:20\r\nyOffsetAbsolute:10\r\nisVisible:if self.resource(type='localfuel',lessThan=101) or  self.resource(type='localfuel',greaterThan=99) \r\n\r\n[decal_fuel95]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel95.png\r\nisVisible:if self.resource(type='localfuel',lessThan=95)\r\n\r\n[decal_fuel90]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel90.png\r\nisVisible:if self.resource(type='localfuel',lessThan=90)\r\n\r\n[decal_fuel85]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel85.png\r\nisVisible:if self.resource(type='localfuel',lessThan=85)\r\n\r\n[decal_fuel80]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel80.png\r\nisVisible:if self.resource(type='localfuel',lessThan=80)\r\n\r\n[decal_fuel75]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel75.png\r\nisVisible:if self.resource(type='localfuel',lessThan=75)\r\n\r\n[decal_fuel70]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel70.png\r\nisVisible:if self.resource(type='localfuel',lessThan=70)\r\n\r\n[decal_fuel65]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel65.png\r\nisVisible:if self.resource(type='localfuel',lessThan=65)\r\n\r\n[decal_fuel60]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel60.png\r\nisVisible:if self.resource(type='localfuel',lessThan=60)\r\n\r\n[decal_fuel55]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel55.png\r\nisVisible:if self.resource(type='localfuel',lessThan=55)\r\n\r\n[decal_fuel50]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel50.png\r\nisVisible:if self.resource(type='localfuel',lessThan=50)\r\n\r\n[decal_fuel45]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel45.png\r\nisVisible:if self.resource(type='localfuel',lessThan=45)\r\n\r\n[decal_fuel40]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel40.png\r\nisVisible:if self.resource(type='localfuel',lessThan=40)\r\n\r\n[decal_fuel35]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel35.png\r\nisVisible:if self.resource(type='localfuel',lessThan=35)\r\n\r\n[decal_fuel30]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel30.png\r\nisVisible:if self.resource(type='localfuel',lessThan=30)\r\n\r\n[decal_fuel25]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel25.png\r\nisVisible:if self.resource(type='localfuel',lessThan=25)\r\n\r\n[decal_fuel20]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel20.png\r\nisVisible:if self.resource(type='localfuel',lessThan=20)\r\n\r\n[decal_fuel15]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel15.png\r\nisVisible:if self.resource(type='localfuel',lessThan=15)\r\n\r\n[decal_fuel10]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel10.png\r\nisVisible:if self.resource(type='localfuel',lessThan=10)\r\n\r\n[decal_fuel5]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel5.png\r\nisVisible:if self.resource(type='localfuel',lessThan=5)\r\n\r\n[decal_fuel0]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel0.png\r\nisVisible:if self.resource(type='localfuel',lessThan=2)\r\n\r\n#-----fuel------\r\n\r\n[core]\r\ncopyFrom: ROOT:generic/00_flags_decals.template\r\n",
       "after_text": "[hiddenAction_parent]\r\nautoTrigger:if self.hasParent(withTag='carrier')\r\nplayAnimation:carrier\r\n\r\n[animation_carrier]\r\nbody_0s:{scale: 0.2}\r\nbody_1s:{scale: 0.2}\r\nbody_2s:{scale: 0.2}\r\nbody_3s:{scale:  0.2}\r\nbody_4s:{scale:  0.2}\r\nbody_5s:{scale:  0.2}\r\nbody_6s:{scale:  0.2}\r\npingPong:false\r\n\r\n[hiddenAction_grow]\r\nautoTrigger:if not self.hasParent()\r\nstopLastAnimation:true\r\n\r\n#------SOUNDS------\r\n[core]\r\nsoundOnMoveOrder: ROOT:/sounds/jetenigne.ogg\r\n#------SOUNDS------\r\n\r\n[graphics]\r\n\ticon_zoomed_out:ROOT:\\NATO_simbols\\sead.png\r\n\t\r\n[hiddenAction_created]\r\nautoTriggerOnEvent: created\r\naddWaypoint_type: attackMove\r\naddWaypoint_prepend: true\r\naddWaypoint_position_offsetFromSelf:50,50\r\n\r\n\r\n\r\n[hiddenAction_circle]\r\nautoTrigger: if  not self.hasActiveWaypoint() and not self.hasFlag(id=1) \r\n\r\nclearAllWaypoints: true\r\naddWaypoint_type: attackMove\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: carrier,airstrip,hq,gastankerair\r\naddWaypoint_target_nearestUnit_team: own\r\nrequireConditional:if not self.hasParent()\r\n\r\n\r\n[hiddenAction_circle2]\r\nautoTrigger:if self.hasParent()\r\naddResources:setFlag=1,unsetFlag=2\r\n\r\n\r\n[hiddenAction_circle3]\r\nautoTrigger:if not self.hasParent()\r\naddResources:unsetFlag=1\r\nrequireConditional:if not self.hasFlag(id=2)\r\n\r\n[action_rtbactioncarrier]\r\ntext_ru: Вернуться на авианосец\r\ntext: Return To Carrier\r\ndescription_ru: -Приказать вернуться на авианосец. \\n -По возможности попытается сесть на ближайшем авианосце.\r\ndescription: -Order the vehicle to return to the carrier. \\n -It will try to land at the nearest carrier if possible.\r\n\r\nbuildSpeed: 0s\r\nprice:0 \r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: carrier\r\naddWaypoint_target_nearestUnit_team: own\r\nai_isDisabled:true\r\niconImage:ROOT:/common/carrierButton.png\r\nclearAllWaypoints: true\r\naddResources:setFlag=2\r\n\r\n[action_rtbaction]\r\ntext_ru: Вернуться на аэродром\r\ntext: Return To Airstrip\r\ndescription_ru: -Приказать вернуться на базу. \\n -По возможности попытается сесть на ближайшем аэродроме.\r\ndescription: -Order the vehicle to return to base. \\n -It will try to land at the nearest airfield if possible.\r\n\r\nbuildSpeed: 0s\r\nprice:0 \r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: airstrip\r\naddWaypoint_target_nearestUnit_team: own\r\nai_isDisabled:true\r\niconImage:ROOT:/common/runway.png\r\nclearAllWaypoints: true\r\naddResources:setFlag=2\r\n\r\n\r\n\r\n\r\n[hiddenAction_rtb]\r\nautoTrigger: if self.hp(lessThan=300)\r\nclearAllWaypoints: true\r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: carrier\r\naddWaypoint_target_nearestUnit_team: own\r\n\r\n[hiddenAction_takeoff]\r\nautoTrigger: if self.isControlledByAI() and self.hp(full=true)\r\ndisconnectFromParent:true\r\n\r\n\r\n#-----fuel------\r\n\r\n\r\n\r\n[hiddenAction_fuelcreated]\r\nautoTriggerOnEvent:created\r\naddResources: localfuel=100\r\n\r\n[hiddenAction_fuelcomp]\r\nautoTrigger: if self.isFlying()\r\naddResources: localfuel=-1\r\nrequireConditional:if self.resource(type='localfuel',greaterThan=0)\r\n\r\n[hiddenAction_fuelempty]\r\nautoTrigger:if self.resource(type='localfuel',lessThan=2)\r\nclearAllWaypoints: true\r\naddWaypoint_type: touchTarget\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: airstrip,gastankerair\r\naddWaypoint_target_nearestUnit_team: own\r\nrequireConditional:if not self.hasParent()\r\n\r\n[hiddenAction_fuelbingo]\r\nautoTrigger:if self.resource(type='localfuel',lessThan=1)\r\ntemporarilyAddTags:fuelairneeded\r\naddResources: localfuel=1\r\nrequireConditional:if not self.resource(type='localfuel',greaterThan=0)\r\n\r\n[hiddenAction_land]\r\nautoTriggerOnEvent: touchTargetSuccess\r\nclearAllWaypoints: true\r\naddWaypoint_type: loadInto\r\naddWaypoint_prepend: true\r\naddWaypoint_target_nearestUnit_tagged: airstrip,hq,gastankerair\r\naddWaypoint_target_nearestUnit_team: own\r\nrequireConditional:if not self.hasParent()\r\n\r\n\r\n[hiddenAction_fuelhalf]\r\nautoTrigger:if self.resource(type='localfuel',greaterThan=96)\r\nresetToDefaultTags:true\r\n\r\n[hiddenAction_refuelairstrip]\r\nautoTrigger:if self.hasParent()\r\naddResources: localfuel=5\r\nrequireConditional:if self.resource(type='localfuel',lessThan=96)\r\nspawnEffects:refuel\r\n\r\n\r\n[hiddenAction_tankerdisconnect]\r\nautoTrigger: if self.hasParent(withTag='gastankerair') and self.resource(type='localfuel',greaterThan=95)\r\ndisconnectFromParent:true\r\n\r\n[decal_fuel100]\r\nlayer:onTop\r\nonlyWhenSelectedByOwnPlayer:true \r\nonlyWhileActive:true\r\nonlyWhileAlive:true\r\nimage:ROOT:\\common/fuel100.png\r\nimageScale:0.4\r\nalpha:1\r\nalwaysStartDirAtZero:true\r\nxOffsetAbsolute:20\r\nyOffsetAbsolute:10\r\nisVisible:if self.resource(type='localfuel',lessThan=101) or  self.resource(type='localfuel',greaterThan=99) \r\n\r\n[decal_fuel95]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel95.png\r\nisVisible:if self.resource(type='localfuel',lessThan=95)\r\n\r\n[decal_fuel90]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel90.png\r\nisVisible:if self.resource(type='localfuel',lessThan=90)\r\n\r\n[decal_fuel85]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel85.png\r\nisVisible:if self.resource(type='localfuel',lessThan=85)\r\n\r\n[decal_fuel80]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel80.png\r\nisVisible:if self.resource(type='localfuel',lessThan=80)\r\n\r\n[decal_fuel75]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel75.png\r\nisVisible:if self.resource(type='localfuel',lessThan=75)\r\n\r\n[decal_fuel70]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel70.png\r\nisVisible:if self.resource(type='localfuel',lessThan=70)\r\n\r\n[decal_fuel65]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel65.png\r\nisVisible:if self.resource(type='localfuel',lessThan=65)\r\n\r\n[decal_fuel60]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel60.png\r\nisVisible:if self.resource(type='localfuel',lessThan=60)\r\n\r\n[decal_fuel55]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel55.png\r\nisVisible:if self.resource(type='localfuel',lessThan=55)\r\n\r\n[decal_fuel50]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel50.png\r\nisVisible:if self.resource(type='localfuel',lessThan=50)\r\n\r\n[decal_fuel45]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel45.png\r\nisVisible:if self.resource(type='localfuel',lessThan=45)\r\n\r\n[decal_fuel40]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel40.png\r\nisVisible:if self.resource(type='localfuel',lessThan=40)\r\n\r\n[decal_fuel35]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel35.png\r\nisVisible:if self.resource(type='localfuel',lessThan=35)\r\n\r\n[decal_fuel30]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel30.png\r\nisVisible:if self.resource(type='localfuel',lessThan=30)\r\n\r\n[decal_fuel25]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel25.png\r\nisVisible:if self.resource(type='localfuel',lessThan=25)\r\n\r\n[decal_fuel20]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel20.png\r\nisVisible:if self.resource(type='localfuel',lessThan=20)\r\n\r\n[decal_fuel15]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel15.png\r\nisVisible:if self.resource(type='localfuel',lessThan=15)\r\n\r\n[decal_fuel10]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel10.png\r\nisVisible:if self.resource(type='localfuel',lessThan=10)\r\n\r\n[decal_fuel5]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel5.png\r\nisVisible:if self.resource(type='localfuel',lessThan=5)\r\n\r\n[decal_fuel0]\r\n@copyFromSection:decal_fuel100\r\nimage:ROOT:\\common/fuel0.png\r\nisVisible:if self.resource(type='localfuel',lessThan=2)\r\n\r\n#-----fuel------\r\n\r\n[core]\r\ncopyFrom: ROOT:generic/00_flags_decals.template\r\n\r\n[attack]\r\nshootDelayMultiplier: 1.2\r\n"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: CH_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,chenwz10\r\n\tcanBuild_1_pos:  1\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-20\r\ny:30\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: false\r\n\r\n[attachment_2]\r\nx:-70\r\ny:30\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: false",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: CH_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,chenwz10\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: recon_uav_CH\r\n\tcanBuild_2_pos:  2\r\n\tcanBuild_2_isLocked: if numberOfUnitsInTeam(withTag='china',lessThan=1)\r\n\tcanBuild_2_isLockedMessage: Requires People's Republic of China units\r\n\tcanBuild_2_isLockedMessage_ru: Требуется техника нации: Китайская Народная Республика\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-20\r\ny:30\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: false\r\n\r\n[attachment_2]\r\nx:-70\r\ny:30\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: false"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: EU_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurodrone\r\n\tcanBuild_1_pos:  1\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: EU_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,eurodrone\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: recon_uav_FR\r\n\tcanBuild_2_pos:  2\r\n\tcanBuild_2_isLocked: if numberOfUnitsInTeam(withTag='france',lessThan=1)\r\n\tcanBuild_2_isLockedMessage: Requires French Republic units\r\n\tcanBuild_2_isLockedMessage_ru: Требуется техника нации: Французская Республика\r\n\tcanBuild_3_name: recon_uav_GR\r\n\tcanBuild_3_pos:  3\r\n\tcanBuild_3_isLocked: if numberOfUnitsInTeam(withTag='germany',lessThan=1)\r\n\tcanBuild_3_isLockedMessage: Requires Federal Republic of Germany units\r\n\tcanBuild_3_isLockedMessage_ru: Требуется техника нации: Федеративная Республика Германия\r\n\tcanBuild_4_name: recon_uav_SP\r\n\tcanBuild_4_pos:  4\r\n\tcanBuild_4_isLocked: if numberOfUnitsInTeam(withTag='spain',lessThan=1)\r\n\tcanBuild_4_isLockedMessage: Requires Kingdom of Spain units\r\n\tcanBuild_4_isLockedMessage_ru: Требуется техника нации: Королевство Испания\r\n\tcanBuild_5_name: recon_uav_ITA\r\n\tcanBuild_5_pos:  5\r\n\tcanBuild_5_isLocked: if numberOfUnitsInTeam(withTag='italy',lessThan=1)\r\n\tcanBuild_5_isLockedMessage: Requires Italian Republic units\r\n\tcanBuild_5_isLockedMessage_ru: Требуется техника нации: Итальянская Республика\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: RU_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,forpost,su70\r\n\tcanBuild_1_pos:  1\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: RU_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,forpost,su70\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_1_isLocked: if numberOfUnitsInTeam(withTag='russia',lessThan=1)\r\n\tcanBuild_1_isLockedMessage: Requires Russian Federation units\r\n\tcanBuild_1_isLockedMessage_ru: Требуется техника нации: Российская Федерация\r\n\tbuiltFrom_1_name: uazENG, SafirENG, jeepENG, TiunaENG\r\n\tbuiltFrom_1_pos: 3\r\n\r\n\tcanBuild_2_name: recon_uav_RU\r\n\tcanBuild_2_pos:  2\r\n\tcanBuild_2_isLocked: if numberOfUnitsInTeam(withTag='russia',lessThan=1)\r\n\tcanBuild_2_isLockedMessage: Requires Russian Federation units\r\n\tcanBuild_2_isLockedMessage_ru: Требуется техника нации: Российская Федерация\r\n\tcanBuild_3_name: recon_uav_DPRK\r\n\tcanBuild_3_pos:  3\r\n\tcanBuild_3_isLocked: if numberOfUnitsInTeam(withTag='dprk',lessThan=1)\r\n\tcanBuild_3_isLockedMessage: Requires Democratic Peoples Republic of Korea units\r\n\tcanBuild_3_isLockedMessage_ru: Требуется техника нации: Корейская Народно-Демократическая Республика\r\n\tcanBuild_4_name: recon_uav_IRN\r\n\tcanBuild_4_pos:  4\r\n\tcanBuild_4_isLocked: if numberOfUnitsInTeam(withTag='iran',lessThan=1)\r\n\tcanBuild_4_isLockedMessage: Requires Islamic Republic of Iran units\r\n\tcanBuild_4_isLockedMessage_ru: Требуется техника нации: Исламская Республика Иран\r\n\tcanBuild_5_name: recon_uav_SY\r\n\tcanBuild_5_pos:  5\r\n\tcanBuild_5_isLocked: if numberOfUnitsInTeam(withTag='syria',lessThan=1)\r\n\tcanBuild_5_isLockedMessage: Requires Syrian Arab Republic units\r\n\tcanBuild_5_isLockedMessage_ru: Требуется техника нации: Сирийская Арабская Республика\r\n\tcanBuild_6_name: recon_uav_VN\r\n\tcanBuild_6_pos:  6\r\n\tcanBuild_6_isLocked: if numberOfUnitsInTeam(withTag='venezuela',lessThan=1)\r\n\tcanBuild_6_isLockedMessage: Requires Bolivarian Republic of Venezuela units\r\n\tcanBuild_6_isLockedMessage_ru: Требуется техника нации: Боливарианская Республика Венесуэла\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: TK_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,DR_bayraktartb2\r\n\tcanBuild_1_pos:  1\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: TK_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,DR_bayraktartb2\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: recon_uav_TK\r\n\tcanBuild_2_pos:  2\r\n\tcanBuild_2_isLocked: if numberOfUnitsInTeam(withTag='turkey',lessThan=1)\r\n\tcanBuild_2_isLockedMessage: Requires Republic of Turkey units\r\n\tcanBuild_2_isLockedMessage_ru: Требуется техника нации: Турецкая Республика\r\n\tcanBuild_3_name: recon_uav_UKR\r\n\tcanBuild_3_pos:  3\r\n\tcanBuild_3_isLocked: if numberOfUnitsInTeam(withTag='ukr',lessThan=1)\r\n\tcanBuild_3_isLockedMessage: Requires Ukraine units\r\n\tcanBuild_3_isLockedMessage_ru: Требуется техника нации: Украина\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: US_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mq9reaper,xb_47\r\n\tcanBuild_1_pos:  1\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true",
+      "after_text": "\r\n[core]\r\ncopyFrom: ROOT:generic/aiistripdrone.template, ROOT:config/unit_limits.template\r\n\tname: US_droneairstrip\r\n\tdisplayText_ru: Аэродром БПЛА\r\n\tdisplayText: Drone airstrip\r\n\tdisplayDescription_ru: -Производство беспилотников \\n -Ремонтирует приземлившиеся беспилотники\r\n\tdisplayDescription: -Create drone units \\n -Repair landed drones\r\n\t\r\n\t#showInEditor:false\r\n\tclass: CustomUnitMetadata\r\n\r\n\r\n\tmass: 9000\r\n\r\n\tenergyMax: 800\r\n\tenergyRegen: 0.5\r\n\tenergyNeedsToRechargeToFull: true\r\n\t\r\n\t#footprint used for collisions with units (left, up, right, down)\r\n\tfootprint: -5,-2,2,1\r\n\t#used for placement, and placement of other buildings\r\n\tconstructionFootprint: -5,-2,2,1\r\n\r\n\tbuildingToFootprintOffsetX:-20\r\n\tbuildingToFootprintOffsetY:0\r\n\ttechLevel: 1\r\n\r\n\tradius: 30\r\n\r\n\tbuildingSelectionOffset: -4\r\n\r\n\tisBuilding: true\r\n\tisBio: false\r\n\tnumBitsOnDeath: 12\r\n\r\n\tcanBuild_1_name: setRally,mq9reaper,xb_47\r\n\tcanBuild_1_pos:  1\r\n\r\n\tcanBuild_2_name: recon_uav_US\r\n\tcanBuild_2_pos:  2\r\n\tcanBuild_2_isLocked: if numberOfUnitsInTeam(withTag='usa',lessThan=1)\r\n\tcanBuild_2_isLockedMessage: Requires USA units\r\n\tcanBuild_2_isLockedMessage_ru: Требуется техника нации: США\r\n\tcanBuild_3_name: recon_uav_IND\r\n\tcanBuild_3_pos:  3\r\n\tcanBuild_3_isLocked: if numberOfUnitsInTeam(withTag='india',lessThan=1)\r\n\tcanBuild_3_isLockedMessage: Requires Republic of India units\r\n\tcanBuild_3_isLockedMessage_ru: Требуется техника нации: Республика Индия\r\n\r\n\t\r\n\tfogOfWarSightRange:10\r\n\t\t\t\t\t\t\r\n\ttags: building,factory,droneairstrip\r\n\r\n\texit_x: 10\r\n\texit_y: -50\r\n\texit_moveAwayAmount:140\r\n\texit_dirOffset:90\r\n\r\n\r\n\tmaxTransportingUnits: 2\r\n\ttransportUnitsBlockOtherTransports:false\r\n\ttransportUnitsBlockAirAndWaterUnits:false\t\r\n\ttransportUnitsRequireTag: airdrone\t\r\n\ttransportUnitsHealBy: 0.5\r\n\ttransportUnitsUnloadDelayBetweenEachUnit:2s\r\n\t#transportUnitsKeepBuiltUnits:true\r\n#----Actions----\r\n\r\n#----/Actions----\r\n\r\n#----BUILDS----\r\n\t\r\n#----/BUILDS----\r\n\r\n#----ARMS----\r\n\r\n\r\n#----/ARMS----\r\n\r\n\r\n\r\n\t[graphics]\r\n\ttotal_frames: 1\r\n\timageScale:1\r\n\timage: Nullairfield.png\r\n\timage_back: airfielddrone.png\r\n\timage_wreak: wreck.png\r\n\timage_turret: NONE\r\n\timage_shadow: NONE\r\n\r\n[attack]\r\ncanAttack: false\r\ncanAttackFlyingUnits: false\r\ncanAttackLandUnits:   false\r\ncanAttackUnderwaterUnits: false\r\nturretSize: 1\r\nturretTurnSpeed: 1\r\nmaxAttackRange: 0\r\nshootDelay: 1s\r\n\r\n\t\r\n[movement]\r\n\tmovementType: LAND\r\n\tmoveSpeed: 0\r\n\tmoveAccelerationSpeed: 0\r\n\tmoveDecelerationSpeed: 0\r\n\tmaxTurnSpeed: 0\r\n\tturnAcceleration: 0\r\n\r\n\r\n[ai]\r\nbuildPriority: 0.2\r\nnoneGlobalExtraPriority: 0.3\r\nmaxEachBase: ${AI_3D_DRONE_AIRSTRIPS_MAXEACHBASE_1}\r\nnoneInBaseExtraPriority: 0.3\r\nmaxGlobal: ${AI_3D_DRONE_AIRSTRIPS_MAXGLOBAL_3}\r\n\r\n\r\n[attachment_1]\r\nx:-10\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true\r\n\r\n[attachment_2]\r\nx:-50\r\ny:22\r\nidleDir: 145\r\nisUnselectable: false\r\ncanAttack: false\r\nresetRotationWhenNotAttacking: true\r\naddTransportedUnits: true\r\ndeattachIfWantingToMove: true"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "before_text": "\r\n[core]\r\ncopyFrom:US_droneairstrip.ini\r\n\tname: US_droneairstripGreen\r\n\t[graphics]\r\n\timage_back: airfielddrone2.png\r\n[core]\r\n\tcanBuild_1_name: setRally,mq9reaper\r\n\tcanBuild_1_pos:  1\t",
+      "after_text": "\r\n[core]\r\ncopyFrom:US_droneairstrip.ini\r\n\tname: US_droneairstripGreen\r\n\t[graphics]\r\n\timage_back: airfielddrone2.png\r\n[core]\r\n\tcanBuild_1_name: setRally,mq9reaper\r\n\tcanBuild_1_pos:  1\r\n\tcanBuild_1_isLocked: if numberOfUnitsInTeam(withTag='uk',lessThan=1) and numberOfUnitsInTeam(withTag='rok',lessThan=1) and numberOfUnitsInTeam(withTag='poland',lessThan=1)\r\n\tcanBuild_1_isLockedMessage: Requires UK, ROK or Poland units\r\n\tcanBuild_1_isLockedMessage_ru: Требуется техника нации: Великобритания, Республика Корея или Республика Польша\r\n\tbuiltFrom_1_name: HumveeENGARG, RoverENGAUS, Iveco_LMV_ENG_BR, m88_ENG_BR, HumveeENGCN, HumveeENGIS, komatsuENG, KIAENGPH\r\n\tbuiltFrom_1_pos: 3\r\n\r\n\tcanBuild_2_name: recon_uav_ROK\r\n\tcanBuild_2_pos:  2\r\n\tcanBuild_2_isLocked: if numberOfUnitsInTeam(withTag='rok',lessThan=1)\r\n\tcanBuild_2_isLockedMessage: Requires Republic of Korea units\r\n\tcanBuild_2_isLockedMessage_ru: Требуется техника нации: Республика Корея\r\n\tcanBuild_3_name: recon_uav_UK\r\n\tcanBuild_3_pos:  3\r\n\tcanBuild_3_isLocked: if numberOfUnitsInTeam(withTag='uk',lessThan=1)\r\n\tcanBuild_3_isLockedMessage: Requires United Kingdom units\r\n\tcanBuild_3_isLockedMessage_ru: Требуется техника нации: Великобритания\r\n\tcanBuild_4_name: recon_uav_PN\r\n\tcanBuild_4_pos:  4\r\n\tcanBuild_4_isLocked: if numberOfUnitsInTeam(withTag='poland',lessThan=1)\r\n\tcanBuild_4_isLockedMessage: Requires Republic of Poland units\r\n\tcanBuild_4_isLockedMessage_ru: Требуется техника нации: Республика Польша\r\n\tcanBuild_5_name: recon_uav_ARG\r\n\tcanBuild_5_pos:  5\r\n\tcanBuild_5_isLocked: if numberOfUnitsInTeam(withTag='argentina',lessThan=1)\r\n\tcanBuild_5_isLockedMessage: Requires Argentine Republic units\r\n\tcanBuild_5_isLockedMessage_ru: Требуется техника нации: Аргентинская Республика\r\n\tcanBuild_6_name: recon_uav_AUS\r\n\tcanBuild_6_pos:  6\r\n\tcanBuild_6_isLocked: if numberOfUnitsInTeam(withTag='australia',lessThan=1)\r\n\tcanBuild_6_isLockedMessage: Requires Commonwealth of Australia units\r\n\tcanBuild_6_isLockedMessage_ru: Требуется техника нации: Австралийский Союз\r\n\tcanBuild_7_name: recon_uav_BR\r\n\tcanBuild_7_pos:  7\r\n\tcanBuild_7_isLocked: if numberOfUnitsInTeam(withTag='br',lessThan=1)\r\n\tcanBuild_7_isLockedMessage: Requires Federative Republic of Brazil units\r\n\tcanBuild_7_isLockedMessage_ru: Требуется техника нации: Федеративная Республика Бразилия\r\n\tcanBuild_8_name: recon_uav_CN\r\n\tcanBuild_8_pos:  8\r\n\tcanBuild_8_isLocked: if numberOfUnitsInTeam(withTag='canada',lessThan=1)\r\n\tcanBuild_8_isLockedMessage: Requires Canada units\r\n\tcanBuild_8_isLockedMessage_ru: Требуется техника нации: Канада\r\n\tcanBuild_9_name: recon_uav_IS\r\n\tcanBuild_9_pos:  9\r\n\tcanBuild_9_isLocked: if numberOfUnitsInTeam(withTag='israel',lessThan=1)\r\n\tcanBuild_9_isLockedMessage: Requires State of Israel units\r\n\tcanBuild_9_isLockedMessage_ru: Требуется техника нации: Государство Израиль\r\n\tcanBuild_10_name: recon_uav_JPN\r\n\tcanBuild_10_pos:  10\r\n\tcanBuild_10_isLocked: if numberOfUnitsInTeam(withTag='japan',lessThan=1)\r\n\tcanBuild_10_isLockedMessage: Requires Japan units\r\n\tcanBuild_10_isLockedMessage_ru: Требуется техника нации: Япония\r\n\tcanBuild_11_name: recon_uav_PH\r\n\tcanBuild_11_pos:  11\r\n\tcanBuild_11_isLocked: if numberOfUnitsInTeam(withTag='philippines',lessThan=1)\r\n\tcanBuild_11_isLockedMessage: Requires Republic of the Philippines units\r\n\tcanBuild_11_isLockedMessage_ru: Требуется техника нации: Республика Филиппины\r\n"
     }
   ],
   "changes": [
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip ARG/ARG_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,a4ar,ia58,c130CN,kc130ARG,p3arg",
-      "after": "setRally,a4ar,ia58,c130CN,kc130ARG,p3arg,recon_uav_ARG"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip AUS/AUS_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f18AUS,EA18GGrowler,c130AUS",
-      "after": "setRally,f18AUS,EA18GGrowler,c130AUS,recon_uav_AUS"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip BR/BR_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,supertucanoBR,a4br,amxBR,F5BR,jas39,c130CN,p3br",
-      "after": "setRally,supertucanoBR,a4br,amxBR,F5BR,jas39,c130CN,p3br,recon_uav_BR"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip CH/CH_airstrip EXT.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,j10,j11CH,XianJH7,j16,an12CH,kj500ch",
-      "after": "setRally,j10,j11CH,XianJH7,j16,an12CH,kj500ch,recon_uav_CH"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip CH/CH_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,j10,j11CH,XianJH7,an12CH,",
-      "after": "setRally,j10,j11CH,XianJH7,an12CH,recon_uav_CH"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip CN/CN_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f18CN,c130CN,p3cn",
-      "after": "setRally,f18CN,c130CN,p3cn,recon_uav_CN"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip DPRK/DPRK_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,mig21DPRK,mig29DPRK,an12RU",
-      "after": "setRally,mig21DPRK,mig29DPRK,an12RU,recon_uav_DPRK"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip FR/FR_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,mirage2000cFR,rafale,c130FR,kc130FR,a400fr",
-      "after": "setRally,mirage2000cFR,rafale,c130FR,kc130FR,a400fr,recon_uav_FR"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip GR/GR_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,eurofighterGR,tornadoGR,c130GR,kc130GR,a400gr,p3gr",
-      "after": "setRally,eurofighterGR,tornadoGR,c130GR,kc130GR,a400gr,p3gr,recon_uav_GR"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip IND/IND_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,rafaleIND,Sukhoi30IND,c130FR,il76grey,il78ind",
-      "after": "setRally,rafaleIND,Sukhoi30IND,c130FR,il76grey,il78ind,recon_uav_IND"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip IRN/IRN_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f4IRN,mig29IRN,f14IRN,c130IRN,p3irn",
-      "after": "setRally,f4IRN,mig29IRN,f14IRN,c130IRN,p3irn,recon_uav_IRN"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip IS/IS_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f16IS,f35IS,f15IS,f15ISe,c130IS",
-      "after": "setRally,f16IS,f35IS,f15IS,f15ISe,c130IS,recon_uav_IS"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip ITA/ITA_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,eurofighterITA,tornadoITA,c130FR",
-      "after": "setRally,eurofighterITA,tornadoITA,c130FR,recon_uav_ITA"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip JPN/JPN_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f4JPN,f16JPN,f15JPN,v22US,c130JPN,kc130JPN,p3jpn",
-      "after": "setRally,f4JPN,f16JPN,f15JPN,v22US,c130JPN,kc130JPN,p3jpn,recon_uav_JPN"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip PH/PH_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,supertucanoPH,FA50PH,c130FR",
-      "after": "setRally,supertucanoPH,FA50PH,c130FR,recon_uav_PH"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip PN/PN_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,FA50PH,mig29PN,f16US,c130PN,f35aUS",
-      "after": "setRally,FA50PH,mig29PN,f16US,c130PN,f35aUS,recon_uav_PN"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip ROK/ROK_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f16ROK,f15ROK,c130ROK,p3rok",
-      "after": "setRally,f16ROK,f15ROK,c130ROK,p3rok,recon_uav_ROK"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip RU/RU_airstrip EXT.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,mig29RU,su25aRU,su25RU,Sukhoi35AirToAirRU,su34mRU,su24RU,an12RU,",
-      "after": "setRally,mig29RU,su25aRU,su25RU,Sukhoi35AirToAirRU,su34mRU,su24RU,an12RU,recon_uav_RU"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip RU/RU_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,mig29RU,su25aRU,Sukhoi27RU,Sukhoi35AirToAirRU,su34RU,an12RU",
-      "after": "setRally,mig29RU,su25aRU,Sukhoi27RU,Sukhoi35AirToAirRU,su34RU,an12RU,recon_uav_RU"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip SP/SP_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f18SP,eurofighterSP,c130SP,a400sp,p3sp",
-      "after": "setRally,f18SP,eurofighterSP,c130SP,a400sp,p3sp,recon_uav_SP"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip SY/SY_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,mig21SY,mig29SY,",
-      "after": "setRally,mig21SY,mig29SY,recon_uav_SY"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip TK/TK_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f4TK,f16US,c130FR,a400tk",
-      "after": "setRally,f4TK,f16US,c130FR,a400tk,recon_uav_TK"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip UK/UK_airstrip EXT.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,eurofighterUK,tornadoADV,c130UK,kc130UK,p3uk,c17uk,p8,e7a",
-      "after": "setRally,eurofighterUK,tornadoADV,c130UK,kc130UK,p3uk,c17uk,p8,e7a,recon_uav_UK"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip UK/UK_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,eurofighterUK,c130UK,a400uk,p3uk",
-      "after": "setRally,eurofighterUK,c130UK,a400uk,p3uk,recon_uav_UK"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip UKR/UKR_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,mig29UKR,su25UKR,f16UKR,Sukhoi27UKR,su24UKR,an12RU",
-      "after": "setRally,mig29UKR,su25UKR,f16UKR,Sukhoi27UKR,su24UKR,an12RU,recon_uav_UKR"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip US/US_airstrip EXT.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f16US,a10aUS,a10US,f15US,f15USe,f111,v22US,c130US,p3us,",
-      "after": "setRally,f16US,a10aUS,a10US,f15US,f15USe,f111,v22US,c130US,p3us,recon_uav_US"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip US/US_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f16US,a10aUS,f15US,f111,v22US,c130US,p3us",
-      "after": "setRally,f16US,a10aUS,f15US,f111,v22US,c130US,p3us,recon_uav_US"
-    },
-    {
-      "file": "Factions/0_Builds/3b_airstrip/airstrip VN/VN_airstrip.ini",
-      "section": "core",
-      "key": "canBuild_1_name",
-      "before": "setRally,f16VN,Sukhoi30VN,c130VN",
-      "after": "setRally,f16VN,Sukhoi30VN,c130VN,recon_uav_VN"
-    },
     {
       "file": "Factions/0_Neutral/harpoon/harpoon_air_attacker_600.ini",
       "section": "attack",
@@ -5210,37 +4904,919 @@
       "key": "shootDelayMultiplier",
       "before": null,
       "after": "1.2"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage",
+      "before": null,
+      "after": "Requires People's Republic of China units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_pos",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='china',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_name",
+      "before": null,
+      "after": "recon_uav_CH"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Китайская Народная Республика"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage",
+      "before": null,
+      "after": "Requires French Republic units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_pos",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_pos",
+      "before": null,
+      "after": "3"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_name",
+      "before": null,
+      "after": "recon_uav_SP"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage",
+      "before": null,
+      "after": "Requires Federal Republic of Germany units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_isLockedMessage",
+      "before": null,
+      "after": "Requires Italian Republic units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_name",
+      "before": null,
+      "after": "recon_uav_GR"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='france',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Итальянская Республика"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='spain',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Королевство Испания"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_pos",
+      "before": null,
+      "after": "4"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='germany',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_pos",
+      "before": null,
+      "after": "5"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_name",
+      "before": null,
+      "after": "recon_uav_FR"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_isLockedMessage",
+      "before": null,
+      "after": "Requires Kingdom of Spain units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Федеративная Республика Германия"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Французская Республика"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='italy',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_name",
+      "before": null,
+      "after": "recon_uav_ITA"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage",
+      "before": null,
+      "after": "Requires Russian Federation units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_pos",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_6_isLockedMessage",
+      "before": null,
+      "after": "Requires Bolivarian Republic of Venezuela units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_pos",
+      "before": null,
+      "after": "3"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_name",
+      "before": null,
+      "after": "recon_uav_IRN"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage",
+      "before": null,
+      "after": "Requires Democratic Peoples Republic of Korea units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_isLockedMessage",
+      "before": null,
+      "after": "Requires Syrian Arab Republic units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_name",
+      "before": null,
+      "after": "recon_uav_DPRK"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='russia',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_6_name",
+      "before": null,
+      "after": "recon_uav_VN"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_1_isLockedMessage",
+      "before": null,
+      "after": "Requires Russian Federation units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Сирийская Арабская Республика"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='iran',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Исламская Республика Иран"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_pos",
+      "before": null,
+      "after": "4"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='dprk',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_pos",
+      "before": null,
+      "after": "5"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_name",
+      "before": null,
+      "after": "recon_uav_RU"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_4_isLockedMessage",
+      "before": null,
+      "after": "Requires Islamic Republic of Iran units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "builtFrom_1_pos",
+      "before": null,
+      "after": "3"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_6_pos",
+      "before": null,
+      "after": "6"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Корейская Народно-Демократическая Республика"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_6_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Боливарианская Республика Венесуэла"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_1_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Российская Федерация"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "builtFrom_1_name",
+      "before": null,
+      "after": "uazENG, SafirENG, jeepENG, TiunaENG"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Российская Федерация"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_6_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='venezuela',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_1_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='russia',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='syria',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_5_name",
+      "before": null,
+      "after": "recon_uav_SY"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage",
+      "before": null,
+      "after": "Requires Republic of Turkey units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_pos",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_pos",
+      "before": null,
+      "after": "3"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage",
+      "before": null,
+      "after": "Requires Ukraine units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_name",
+      "before": null,
+      "after": "recon_uav_UKR"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='turkey',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='ukr',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_name",
+      "before": null,
+      "after": "recon_uav_TK"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Украина"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Турецкая Республика"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage",
+      "before": null,
+      "after": "Requires USA units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_pos",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_pos",
+      "before": null,
+      "after": "3"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage",
+      "before": null,
+      "after": "Requires Republic of India units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_name",
+      "before": null,
+      "after": "recon_uav_IND"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='usa',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='india',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_name",
+      "before": null,
+      "after": "recon_uav_US"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Республика Индия"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: США"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage",
+      "before": null,
+      "after": "Requires Republic of Korea units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_2_pos",
+      "before": null,
+      "after": "2"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_6_isLockedMessage",
+      "before": null,
+      "after": "Requires Commonwealth of Australia units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_10_isLockedMessage",
+      "before": null,
+      "after": "Requires Japan units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_11_name",
+      "before": null,
+      "after": "recon_uav_PH"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_3_pos",
+      "before": null,
+      "after": "3"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_7_name",
+      "before": null,
+      "after": "recon_uav_BR"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_9_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='israel',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_11_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Республика Филиппины"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_4_name",
+      "before": null,
+      "after": "recon_uav_PN"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage",
+      "before": null,
+      "after": "Requires United Kingdom units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_5_isLockedMessage",
+      "before": null,
+      "after": "Requires Argentine Republic units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_3_name",
+      "before": null,
+      "after": "recon_uav_UK"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_2_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='rok',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_6_name",
+      "before": null,
+      "after": "recon_uav_AUS"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_5_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Аргентинская Республика"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_1_isLockedMessage",
+      "before": null,
+      "after": "Requires UK, ROK or Poland units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_7_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='br',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_8_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='canada',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_4_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='poland',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_4_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Республика Польша"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_11_isLockedMessage",
+      "before": null,
+      "after": "Requires Republic of the Philippines units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_4_pos",
+      "before": null,
+      "after": "4"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_3_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='uk',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_5_pos",
+      "before": null,
+      "after": "5"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_2_name",
+      "before": null,
+      "after": "recon_uav_ROK"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_4_isLockedMessage",
+      "before": null,
+      "after": "Requires Republic of Poland units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_8_pos",
+      "before": null,
+      "after": "8"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_9_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Государство Израиль"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_10_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='japan',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_10_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Япония"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_8_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Канада"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_10_pos",
+      "before": null,
+      "after": "10"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_10_name",
+      "before": null,
+      "after": "recon_uav_JPN"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_6_pos",
+      "before": null,
+      "after": "6"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_9_pos",
+      "before": null,
+      "after": "9"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_3_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Великобритания"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_7_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Федеративная Республика Бразилия"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_6_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Австралийский Союз"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_11_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='philippines',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_1_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Великобритания, Республика Корея или Республика Польша"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "builtFrom_1_name",
+      "before": null,
+      "after": "HumveeENGARG, RoverENGAUS, Iveco_LMV_ENG_BR, m88_ENG_BR, HumveeENGCN, HumveeENGIS, komatsuENG, KIAENGPH"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_7_isLockedMessage",
+      "before": null,
+      "after": "Requires Federative Republic of Brazil units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_2_isLockedMessage_ru",
+      "before": null,
+      "after": "Требуется техника нации: Республика Корея"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_6_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='australia',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_1_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='uk',lessThan=1) and numberOfUnitsInTeam(withTag='rok',lessThan=1) and numberOfUnitsInTeam(withTag='poland',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_9_isLockedMessage",
+      "before": null,
+      "after": "Requires State of Israel units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_8_isLockedMessage",
+      "before": null,
+      "after": "Requires Canada units"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_7_pos",
+      "before": null,
+      "after": "7"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_9_name",
+      "before": null,
+      "after": "recon_uav_IS"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_5_isLocked",
+      "before": null,
+      "after": "if numberOfUnitsInTeam(withTag='argentina',lessThan=1)"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_11_pos",
+      "before": null,
+      "after": "11"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_5_name",
+      "before": null,
+      "after": "recon_uav_ARG"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "builtFrom_1_pos",
+      "before": null,
+      "after": "3"
+    },
+    {
+      "file": "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini",
+      "section": "core",
+      "key": "canBuild_8_name",
+      "before": null,
+      "after": "recon_uav_CN"
     }
   ],
   "original_sha256": {
-    "Factions/0_Builds/3b_airstrip/airstrip ARG/ARG_airstrip.ini": "7d2230e75a1b0261235927d29f808afd21977332821e382767a61190d140315b",
-    "Factions/0_Builds/3b_airstrip/airstrip AUS/AUS_airstrip.ini": "faaedf71068bbbf633f545f45666460d5e3220ecf2cbf7481e69a7670f6fc597",
-    "Factions/0_Builds/3b_airstrip/airstrip BR/BR_airstrip.ini": "bf9198c9eacfc7142707af4a86acd33784a575554a09369cdb633c697365cd6b",
-    "Factions/0_Builds/3b_airstrip/airstrip CH/CH_airstrip EXT.ini": "895ef9d1eb54fe0a7f549313a72de2abc331372dfee15e00bfc4dee037ef9b38",
-    "Factions/0_Builds/3b_airstrip/airstrip CH/CH_airstrip.ini": "c98e0ff27b845326824ca98d55569c5a39c90b29311d2b6275fcba808d4aedbe",
-    "Factions/0_Builds/3b_airstrip/airstrip CN/CN_airstrip.ini": "4c59b528f9e6f97fc97d0ff58c3c67464b7461ef27422e80fd2332ed1eca8c11",
-    "Factions/0_Builds/3b_airstrip/airstrip DPRK/DPRK_airstrip.ini": "1353f71fcfcdf6eb35f55a9b6626099fda0dfec922b4624af164224f785f0065",
-    "Factions/0_Builds/3b_airstrip/airstrip FR/FR_airstrip.ini": "d93b1526ba479d18835fa7f7c18a4afaf191daa21cd683443ebeae0a49309f25",
-    "Factions/0_Builds/3b_airstrip/airstrip GR/GR_airstrip.ini": "8689943cf2d9551937897715e6ca39a48f53b2a398b0f321f0263006158e2145",
-    "Factions/0_Builds/3b_airstrip/airstrip IND/IND_airstrip.ini": "6acdac3fe41b68f70986c1d655864f5d0679821f4c194040ceb780199b9e2709",
-    "Factions/0_Builds/3b_airstrip/airstrip IRN/IRN_airstrip.ini": "6dbf360f9c18b29fb1a36bae59a660fae56b3883bcf7f76e2ee020a95c5b684c",
-    "Factions/0_Builds/3b_airstrip/airstrip IS/IS_airstrip.ini": "f91efab6bb87df6af5faf24e8ccb48f103fa0911e69d46b7513f4dbf8cbd1a21",
-    "Factions/0_Builds/3b_airstrip/airstrip ITA/ITA_airstrip.ini": "2d1ce5215876e7f0bcdac2307600ebbf5be0ea1aecec9b86b9750b6830f7dde6",
-    "Factions/0_Builds/3b_airstrip/airstrip JPN/JPN_airstrip.ini": "6f0daac464d35c1970a1b6d63fabfb9bfdc296b6055f180b8180285d9943dd8b",
-    "Factions/0_Builds/3b_airstrip/airstrip PH/PH_airstrip.ini": "f3c87e94a5f4e076d4cd70e8e2cbca94552c0454ccbc91414926b5010838e76f",
-    "Factions/0_Builds/3b_airstrip/airstrip PN/PN_airstrip.ini": "238eada588cb9c9580ba09a0d206384a64bc15b884e2e868fe03c381acb5e764",
-    "Factions/0_Builds/3b_airstrip/airstrip ROK/ROK_airstrip.ini": "1461bf5435bf09891dee732ee070da52582653492e7096731f554350794000ca",
-    "Factions/0_Builds/3b_airstrip/airstrip RU/RU_airstrip EXT.ini": "31737d7e5af64e798dfb6f98c864d5942bb02de04b384621d3f25ebfe902c2e3",
-    "Factions/0_Builds/3b_airstrip/airstrip RU/RU_airstrip.ini": "aa2af6e8d5add823f6aac018f621dc22274e06747a498f7d02b4496b0ccd53b9",
-    "Factions/0_Builds/3b_airstrip/airstrip SP/SP_airstrip.ini": "030b3b5dae4f3460c9932e5399d1e5a6918564012ae7bd809662db097425dd1a",
-    "Factions/0_Builds/3b_airstrip/airstrip SY/SY_airstrip.ini": "bf539715c916e4886beb9c1f641b4dd5108feb042c3efbcd6df0ed84ffb0921b",
-    "Factions/0_Builds/3b_airstrip/airstrip TK/TK_airstrip.ini": "cdad95b07d247b10117d5bba32a9c161b2bc2a29b95d598e5dde0bc364909c7b",
-    "Factions/0_Builds/3b_airstrip/airstrip UK/UK_airstrip EXT.ini": "7cfd30f44d64d1ae4f808b9e3835b0530514205379dea500b82c3389c66ab27b",
-    "Factions/0_Builds/3b_airstrip/airstrip UK/UK_airstrip.ini": "28d0f731e5cbb2a7a2414d0c4ccab784a33802437303119b6be2264be68bab6a",
-    "Factions/0_Builds/3b_airstrip/airstrip UKR/UKR_airstrip.ini": "926700e41dc968d3fa88f155aea70f1ab8093f6addad8da5d30085b16a03a550",
-    "Factions/0_Builds/3b_airstrip/airstrip US/US_airstrip EXT.ini": "3c353488307629226f8ad607ec5675f5c8d71e4e24deaa77dee5616da338bde3",
-    "Factions/0_Builds/3b_airstrip/airstrip US/US_airstrip.ini": "362cd3628326ca553df8bf08ee9145a9fa03779cca13667d48c51ba23d96fbbb",
-    "Factions/0_Builds/3b_airstrip/airstrip VN/VN_airstrip.ini": "6d29dadc834f0e67a78f9bfd5e59ab68528f1ffb3e91d988b340fd9a9028e644",
     "Factions/0_Neutral/harpoon/harpoon_air_attacker_600.ini": "0c70b2150b2fe726e9fca4c3f7ecb12885d7e38b7bdd4d62b95f6581752cf957",
     "Factions/0_Neutral/harpoon/harpoon_air_fighter_600.ini": "27e055d6cd6f8c085e1ac479e6e036ff427b88a98c1cb5538df94d9fbb9bece6",
     "Factions/0_Neutral/napalm/napalm.ini": "a1e2e3add101f5c3b03a408eea62c92ff0815aa2068c4b29913a1e02c4771292",
@@ -5517,7 +6093,13 @@
     "generic/aviationstealth.template": "a1d3496dc31fcd5059f8c044d4bd8104fc0e30a29e4f2e57ccf06129b3fda604",
     "generic/aviationstealthnavy.template": "8a300546828a867ca033e3e744854e9cbdf54bacf526f211af2f6f6419e81b9e",
     "generic/aviationstealthnavyVTOL.template": "0e390e4d45c2213020910455d8250e94f2660c5d56250508b2f37ba73a190655",
-    "generic/seadnavy.template": "bc60082c671db46a51444fe3450752717204736917e56b070b2674111916655f"
+    "generic/seadnavy.template": "bc60082c671db46a51444fe3450752717204736917e56b070b2674111916655f",
+    "Factions/0_Builds/3d_drone airstrips/CH/CH_droneairstrip.ini": "7a6faa4cbbb66203cfaef44151624275221be6eb7edfa537af00bdfb22fa6c23",
+    "Factions/0_Builds/3d_drone airstrips/EU/EU_droneairstrip.ini": "ea9f6158d1a92bdd1031b93819a24aa7d1c82f8ca6a373973ff591cfecdba9a8",
+    "Factions/0_Builds/3d_drone airstrips/RU/RU_droneairstrip.ini": "81abc02eb5a786e6fa4ffa6506854cbf763712c4da21447a32b0d6ce634f4772",
+    "Factions/0_Builds/3d_drone airstrips/TK/TK_droneairstrip.ini": "89528527cdc865d0bb78c126ae9d94f2e907158ef22b6ca26b9ab6c3ad949063",
+    "Factions/0_Builds/3d_drone airstrips/US/US_droneairstrip.ini": "d7af204bc91a14541f954510dc9f022f7690c79212706537cea4e15a34155d21",
+    "Factions/0_Builds/3d_drone airstrips/US/US_droneairstripGreen.ini": "8dc8d6e711833709033095ed85afd955cdb616d0fe9c0051bb24d311466ccf52"
   },
   "new_configs": [
     "generic/recon_uav.template",
@@ -6020,14 +6602,6 @@
         "key": "maxHp",
         "before": "2550",
         "after": "1275"
-      }
-    ],
-    "arg_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,a4ar,ia58,c130CN,kc130ARG,p3arg",
-        "after": "setRally,a4ar,ia58,c130CN,kc130ARG,p3arg,recon_uav_ARG"
       }
     ],
     "ars_arg_a10arocketsus": [
@@ -9438,14 +10012,6 @@
         "after": "1950"
       }
     ],
-    "aus_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f18AUS,EA18GGrowler,c130AUS",
-        "after": "setRally,f18AUS,EA18GGrowler,c130AUS,recon_uav_AUS"
-      }
-    ],
     "av8ita": [
       {
         "section": "attack",
@@ -9824,14 +10390,6 @@
         "after": "5000"
       }
     ],
-    "br_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,supertucanoBR,a4br,amxBR,F5BR,jas39,c130CN,p3br",
-        "after": "setRally,supertucanoBR,a4br,amxBR,F5BR,jas39,c130CN,p3br,recon_uav_BR"
-      }
-    ],
     "c130aus": [
       {
         "section": "core",
@@ -9958,38 +10516,6 @@
         "key": "maxHp",
         "before": "12000",
         "after": "6000"
-      }
-    ],
-    "ch_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,j10,j11CH,XianJH7,an12CH,",
-        "after": "setRally,j10,j11CH,XianJH7,an12CH,recon_uav_CH"
-      }
-    ],
-    "ch_airstripext": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,j10,j11CH,XianJH7,j16,an12CH,kj500ch",
-        "after": "setRally,j10,j11CH,XianJH7,j16,an12CH,kj500ch,recon_uav_CH"
-      }
-    ],
-    "cn_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f18CN,c130CN,p3cn",
-        "after": "setRally,f18CN,c130CN,p3cn,recon_uav_CN"
-      }
-    ],
-    "dprk_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,mig21DPRK,mig29DPRK,an12RU",
-        "after": "setRally,mig21DPRK,mig29DPRK,an12RU,recon_uav_DPRK"
       }
     ],
     "e2us": [
@@ -13372,22 +13898,6 @@
         "after": "84"
       }
     ],
-    "fr_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,mirage2000cFR,rafale,c130FR,kc130FR,a400fr",
-        "after": "setRally,mirage2000cFR,rafale,c130FR,kc130FR,a400fr,recon_uav_FR"
-      }
-    ],
-    "gr_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,eurofighterGR,tornadoGR,c130GR,kc130GR,a400gr,p3gr",
-        "after": "setRally,eurofighterGR,tornadoGR,c130GR,kc130GR,a400gr,p3gr,recon_uav_GR"
-      }
-    ],
     "harpoon_air_attacker_600": [
       {
         "section": "attack",
@@ -13492,38 +14002,6 @@
         "key": "maxHp",
         "before": "12000",
         "after": "6000"
-      }
-    ],
-    "ind_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,rafaleIND,Sukhoi30IND,c130FR,il76grey,il78ind",
-        "after": "setRally,rafaleIND,Sukhoi30IND,c130FR,il76grey,il78ind,recon_uav_IND"
-      }
-    ],
-    "irn_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f4IRN,mig29IRN,f14IRN,c130IRN,p3irn",
-        "after": "setRally,f4IRN,mig29IRN,f14IRN,c130IRN,p3irn,recon_uav_IRN"
-      }
-    ],
-    "is_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f16IS,f35IS,f15IS,f15ISe,c130IS",
-        "after": "setRally,f16IS,f35IS,f15IS,f15ISe,c130IS,recon_uav_IS"
-      }
-    ],
-    "ita_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,eurofighterITA,tornadoITA,c130FR",
-        "after": "setRally,eurofighterITA,tornadoITA,c130FR,recon_uav_ITA"
       }
     ],
     "j10": [
@@ -13876,14 +14354,6 @@
         "key": "areaRadius",
         "before": "120",
         "after": "84"
-      }
-    ],
-    "jpn_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f4JPN,f16JPN,f15JPN,v22US,c130JPN,kc130JPN,p3jpn",
-        "after": "setRally,f4JPN,f16JPN,f15JPN,v22US,c130JPN,kc130JPN,p3jpn,recon_uav_JPN"
       }
     ],
     "ka_6d": [
@@ -15320,22 +15790,6 @@
         "after": "2250"
       }
     ],
-    "ph_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,supertucanoPH,FA50PH,c130FR",
-        "after": "setRally,supertucanoPH,FA50PH,c130FR,recon_uav_PH"
-      }
-    ],
-    "pn_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,FA50PH,mig29PN,f16US,c130PN,f35aUS",
-        "after": "setRally,FA50PH,mig29PN,f16US,c130PN,f35aUS,recon_uav_PN"
-      }
-    ],
     "rafale": [
       {
         "section": "attack",
@@ -15622,30 +16076,6 @@
         "after": "84"
       }
     ],
-    "rok_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f16ROK,f15ROK,c130ROK,p3rok",
-        "after": "setRally,f16ROK,f15ROK,c130ROK,p3rok,recon_uav_ROK"
-      }
-    ],
-    "ru_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,mig29RU,su25aRU,Sukhoi27RU,Sukhoi35AirToAirRU,su34RU,an12RU",
-        "after": "setRally,mig29RU,su25aRU,Sukhoi27RU,Sukhoi35AirToAirRU,su34RU,an12RU,recon_uav_RU"
-      }
-    ],
-    "ru_airstripext": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,mig29RU,su25aRU,su25RU,Sukhoi35AirToAirRU,su34mRU,su24RU,an12RU,",
-        "after": "setRally,mig29RU,su25aRU,su25RU,Sukhoi35AirToAirRU,su34mRU,su24RU,an12RU,recon_uav_RU"
-      }
-    ],
     "s24fastru": [
       {
         "section": "attack",
@@ -15866,14 +16296,6 @@
         "key": "areaRadius",
         "before": "120",
         "after": "84"
-      }
-    ],
-    "sp_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f18SP,eurofighterSP,c130SP,a400sp,p3sp",
-        "after": "setRally,f18SP,eurofighterSP,c130SP,a400sp,p3sp,recon_uav_SP"
       }
     ],
     "sr71us": [
@@ -17282,22 +17704,6 @@
         "after": "84"
       }
     ],
-    "sy_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,mig21SY,mig29SY,",
-        "after": "setRally,mig21SY,mig29SY,recon_uav_SY"
-      }
-    ],
-    "tk_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f4TK,f16US,c130FR,a400tk",
-        "after": "setRally,f4TK,f16US,c130FR,a400tk,recon_uav_TK"
-      }
-    ],
     "tornadoadv": [
       {
         "section": "attack",
@@ -17710,54 +18116,6 @@
         "after": "2000"
       }
     ],
-    "uk_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,eurofighterUK,c130UK,a400uk,p3uk",
-        "after": "setRally,eurofighterUK,c130UK,a400uk,p3uk,recon_uav_UK"
-      }
-    ],
-    "uk_airstripext": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,eurofighterUK,tornadoADV,c130UK,kc130UK,p3uk,c17uk,p8,e7a",
-        "after": "setRally,eurofighterUK,tornadoADV,c130UK,kc130UK,p3uk,c17uk,p8,e7a,recon_uav_UK"
-      }
-    ],
-    "ukr_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,mig29UKR,su25UKR,f16UKR,Sukhoi27UKR,su24UKR,an12RU",
-        "after": "setRally,mig29UKR,su25UKR,f16UKR,Sukhoi27UKR,su24UKR,an12RU,recon_uav_UKR"
-      }
-    ],
-    "us_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f16US,a10aUS,f15US,f111,v22US,c130US,p3us",
-        "after": "setRally,f16US,a10aUS,f15US,f111,v22US,c130US,p3us,recon_uav_US"
-      }
-    ],
-    "us_airstripext": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f16US,a10aUS,a10US,f15US,f15USe,f111,v22US,c130US,p3us,",
-        "after": "setRally,f16US,a10aUS,a10US,f15US,f15USe,f111,v22US,c130US,p3us,recon_uav_US"
-      }
-    ],
-    "vn_airstrip": [
-      {
-        "section": "core",
-        "key": "canBuild_1_name",
-        "before": "setRally,f16VN,Sukhoi30VN,c130VN",
-        "after": "setRally,f16VN,Sukhoi30VN,c130VN,recon_uav_VN"
-      }
-    ],
     "warelephantind": [
       {
         "section": "core",
@@ -17886,6 +18244,798 @@
         "key": "maxHp",
         "before": "12000",
         "after": "6000"
+      }
+    ],
+    "ch_droneairstrip": [
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage",
+        "before": null,
+        "after": "Requires People's Republic of China units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_pos",
+        "before": null,
+        "after": "2"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='china',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_name",
+        "before": null,
+        "after": "recon_uav_CH"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Китайская Народная Республика"
+      }
+    ],
+    "eu_droneairstrip": [
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage",
+        "before": null,
+        "after": "Requires French Republic units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_pos",
+        "before": null,
+        "after": "2"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_pos",
+        "before": null,
+        "after": "3"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_name",
+        "before": null,
+        "after": "recon_uav_SP"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage",
+        "before": null,
+        "after": "Requires Federal Republic of Germany units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLockedMessage",
+        "before": null,
+        "after": "Requires Italian Republic units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_name",
+        "before": null,
+        "after": "recon_uav_GR"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='france',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Итальянская Республика"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='spain',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Королевство Испания"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_pos",
+        "before": null,
+        "after": "4"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='germany',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_pos",
+        "before": null,
+        "after": "5"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_name",
+        "before": null,
+        "after": "recon_uav_FR"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLockedMessage",
+        "before": null,
+        "after": "Requires Kingdom of Spain units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Федеративная Республика Германия"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Французская Республика"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='italy',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_name",
+        "before": null,
+        "after": "recon_uav_ITA"
+      }
+    ],
+    "ru_droneairstrip": [
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage",
+        "before": null,
+        "after": "Requires Russian Federation units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_pos",
+        "before": null,
+        "after": "2"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_isLockedMessage",
+        "before": null,
+        "after": "Requires Bolivarian Republic of Venezuela units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_pos",
+        "before": null,
+        "after": "3"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_name",
+        "before": null,
+        "after": "recon_uav_IRN"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage",
+        "before": null,
+        "after": "Requires Democratic Peoples Republic of Korea units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLockedMessage",
+        "before": null,
+        "after": "Requires Syrian Arab Republic units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_name",
+        "before": null,
+        "after": "recon_uav_DPRK"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='russia',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_name",
+        "before": null,
+        "after": "recon_uav_VN"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_1_isLockedMessage",
+        "before": null,
+        "after": "Requires Russian Federation units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Сирийская Арабская Республика"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='iran',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Исламская Республика Иран"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_pos",
+        "before": null,
+        "after": "4"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='dprk',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_pos",
+        "before": null,
+        "after": "5"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_name",
+        "before": null,
+        "after": "recon_uav_RU"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLockedMessage",
+        "before": null,
+        "after": "Requires Islamic Republic of Iran units"
+      },
+      {
+        "section": "core",
+        "key": "builtFrom_1_pos",
+        "before": null,
+        "after": "3"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_pos",
+        "before": null,
+        "after": "6"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Корейская Народно-Демократическая Республика"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Боливарианская Республика Венесуэла"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_1_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Российская Федерация"
+      },
+      {
+        "section": "core",
+        "key": "builtFrom_1_name",
+        "before": null,
+        "after": "uazENG, SafirENG, jeepENG, TiunaENG"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Российская Федерация"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='venezuela',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_1_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='russia',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='syria',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_name",
+        "before": null,
+        "after": "recon_uav_SY"
+      }
+    ],
+    "tk_droneairstrip": [
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage",
+        "before": null,
+        "after": "Requires Republic of Turkey units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_pos",
+        "before": null,
+        "after": "2"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_pos",
+        "before": null,
+        "after": "3"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage",
+        "before": null,
+        "after": "Requires Ukraine units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_name",
+        "before": null,
+        "after": "recon_uav_UKR"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='turkey',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='ukr',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_name",
+        "before": null,
+        "after": "recon_uav_TK"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Украина"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Турецкая Республика"
+      }
+    ],
+    "us_droneairstrip": [
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage",
+        "before": null,
+        "after": "Requires USA units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_pos",
+        "before": null,
+        "after": "2"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_pos",
+        "before": null,
+        "after": "3"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage",
+        "before": null,
+        "after": "Requires Republic of India units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_name",
+        "before": null,
+        "after": "recon_uav_IND"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='usa',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='india',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_name",
+        "before": null,
+        "after": "recon_uav_US"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Республика Индия"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: США"
+      }
+    ],
+    "us_droneairstripgreen": [
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage",
+        "before": null,
+        "after": "Requires Republic of Korea units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_pos",
+        "before": null,
+        "after": "2"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_isLockedMessage",
+        "before": null,
+        "after": "Requires Commonwealth of Australia units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_10_isLockedMessage",
+        "before": null,
+        "after": "Requires Japan units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_11_name",
+        "before": null,
+        "after": "recon_uav_PH"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_pos",
+        "before": null,
+        "after": "3"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_7_name",
+        "before": null,
+        "after": "recon_uav_BR"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_9_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='israel',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_11_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Республика Филиппины"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_name",
+        "before": null,
+        "after": "recon_uav_PN"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage",
+        "before": null,
+        "after": "Requires United Kingdom units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLockedMessage",
+        "before": null,
+        "after": "Requires Argentine Republic units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_name",
+        "before": null,
+        "after": "recon_uav_UK"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='rok',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_name",
+        "before": null,
+        "after": "recon_uav_AUS"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Аргентинская Республика"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_1_isLockedMessage",
+        "before": null,
+        "after": "Requires UK, ROK or Poland units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_7_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='br',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_8_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='canada',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='poland',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Республика Польша"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_11_isLockedMessage",
+        "before": null,
+        "after": "Requires Republic of the Philippines units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_pos",
+        "before": null,
+        "after": "4"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='uk',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_pos",
+        "before": null,
+        "after": "5"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_name",
+        "before": null,
+        "after": "recon_uav_ROK"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_4_isLockedMessage",
+        "before": null,
+        "after": "Requires Republic of Poland units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_8_pos",
+        "before": null,
+        "after": "8"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_9_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Государство Израиль"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_10_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='japan',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_10_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Япония"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_8_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Канада"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_10_pos",
+        "before": null,
+        "after": "10"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_10_name",
+        "before": null,
+        "after": "recon_uav_JPN"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_pos",
+        "before": null,
+        "after": "6"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_9_pos",
+        "before": null,
+        "after": "9"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_3_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Великобритания"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_7_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Федеративная Республика Бразилия"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Австралийский Союз"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_11_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='philippines',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_1_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Великобритания, Республика Корея или Республика Польша"
+      },
+      {
+        "section": "core",
+        "key": "builtFrom_1_name",
+        "before": null,
+        "after": "HumveeENGARG, RoverENGAUS, Iveco_LMV_ENG_BR, m88_ENG_BR, HumveeENGCN, HumveeENGIS, komatsuENG, KIAENGPH"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_7_isLockedMessage",
+        "before": null,
+        "after": "Requires Federative Republic of Brazil units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_2_isLockedMessage_ru",
+        "before": null,
+        "after": "Требуется техника нации: Республика Корея"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_6_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='australia',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_1_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='uk',lessThan=1) and numberOfUnitsInTeam(withTag='rok',lessThan=1) and numberOfUnitsInTeam(withTag='poland',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_9_isLockedMessage",
+        "before": null,
+        "after": "Requires State of Israel units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_8_isLockedMessage",
+        "before": null,
+        "after": "Requires Canada units"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_7_pos",
+        "before": null,
+        "after": "7"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_9_name",
+        "before": null,
+        "after": "recon_uav_IS"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_isLocked",
+        "before": null,
+        "after": "if numberOfUnitsInTeam(withTag='argentina',lessThan=1)"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_11_pos",
+        "before": null,
+        "after": "11"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_5_name",
+        "before": null,
+        "after": "recon_uav_ARG"
+      },
+      {
+        "section": "core",
+        "key": "builtFrom_1_pos",
+        "before": null,
+        "after": "3"
+      },
+      {
+        "section": "core",
+        "key": "canBuild_8_name",
+        "before": null,
+        "after": "recon_uav_CN"
       }
     ]
   }

@@ -12,7 +12,7 @@
 	numBitsOnDeath: 5
 	hideScorchMark: true
 	disableAllUnitCollisions: true
-	tags: air,reconUAV
+	tags: transportable, curable, airdrone, air,reconUAV
 	fogOfWarSightRange: 25
 
 [graphics]
@@ -32,11 +32,56 @@
 
 [movement]
 	movementType: AIR
-	moveSpeed: 4
-	moveAccelerationSpeed: 0.5
-	moveDecelerationSpeed: 0.2
+	moveSpeed: 3.2
+	moveAccelerationSpeed: 0.1
+	moveDecelerationSpeed: 0.0001
 	joinsGroupFormations: true
-	targetHeight: 120
-	maxTurnSpeed: 2.5
-	turnAcceleration: 0.8
+	targetHeight: 75
+	maxTurnSpeed: 1
+	turnAcceleration: 0.3
 	slowDeathFall: true
+	moveSlidingMode: false
+	moveIgnoringBody: false
+	moveSlidingDir: 181
+	reverseSpeedPercentage: 0
+
+[hiddenAction_created]
+autoTriggerOnEvent: created
+addWaypoint_type: attackMove
+addWaypoint_prepend: true
+addWaypoint_position_offsetFromSelf:50,50
+
+[hiddenAction_circle]
+autoTrigger: if not self.hasActiveWaypoint() and not self.hasFlag(id=1)
+clearAllWaypoints: true
+addWaypoint_type: attackMove
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: droneairstrip,hq
+addWaypoint_target_nearestUnit_team: own
+requireConditional:if not self.hasParent()
+
+[hiddenAction_circle2]
+autoTrigger:if self.hasParent()
+addResources:setFlag=1,unsetFlag=2
+
+[hiddenAction_circle3]
+autoTrigger:if not self.hasParent()
+addResources:unsetFlag=1
+requireConditional:if not self.hasFlag(id=2)
+
+[action_rtbaction]
+text_ru: Вернуться на базу
+text: Return To Base
+description_ru: -Приказать вернуться на базу. \n -По возможности попытается сесть на ближайшем аэродроме.
+description: -Order the vehicle to return to base. \n -It will try to land at the nearest airfield if possible.
+
+buildSpeed: 0s
+price:0
+addWaypoint_type: loadInto
+addWaypoint_prepend: true
+addWaypoint_target_nearestUnit_tagged: droneairstrip,airstrip
+addWaypoint_target_nearestUnit_team: own
+ai_isDisabled:true
+iconImage:ROOT:/common/runway.png
+clearAllWaypoints: true
+addResources:setFlag=2
