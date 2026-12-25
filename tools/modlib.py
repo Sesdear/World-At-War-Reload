@@ -133,6 +133,106 @@ def spotted_equivalence():
 
 
 @lru_cache(maxsize=None)
+def recon_aircraft_manifest(root=ROOT):
+    """Reviewed recon UAV / aircraft weakening / elephant limit changes.
+
+    This newer layer is peeled before the historical manifests so they keep
+    protecting every older byte and semantic invariant.
+    """
+    path = root / 'docs/unit-update/recon-aircraft-changes.json'
+    if not path.is_file():
+        return {'schema': 1, 'file_texts': [], 'changes': [], 'original_sha256': {},
+                'new_configs': [], 'new_assets': [], 'new_localization_configs': [],
+                'effective': {}}
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if data.get('schema') != 1:
+        raise ValueError('Unsupported recon/aircraft review schema')
+    for key in ('file_texts', 'changes', 'original_sha256', 'new_configs',
+                'new_assets', 'new_localization_configs', 'effective'):
+        if key not in data:
+            raise ValueError(f'Missing recon/aircraft review collection: {key}')
+    paths = [row['file'] for row in data['file_texts']]
+    if len(paths) != len(set(paths)) or set(paths) != set(data['original_sha256']):
+        raise ValueError('Recon/aircraft original hashes must cover exactly reviewed texts')
+    actual_changes = {}
+    for row in data['file_texts']:
+        rel = row['file']
+        if (not isinstance(rel, str) or '\\' in rel or '..' in Path(rel).parts
+                or Path(rel).as_posix() != rel
+                or not rel.startswith(('Factions/', 'generic/'))):
+            raise ValueError(f'Invalid recon/aircraft reviewed path: {rel}')
+        original = row['before_text'].encode('utf-8')
+        if hashlib.sha256(original).hexdigest() != data['original_sha256'][rel]:
+            raise ValueError(f'{rel}: recon/aircraft before_text SHA256 mismatch')
+        current = row['after_text'].encode('utf-8')
+        for content in (original, current):
+            values = {}
+            for section, key, value, _ in entries(root / rel, content)[0]:
+                values.setdefault((section, key), []).append(value)
+            if content is original:
+                before = values
+            else:
+                after = values
+        for identity in before.keys() | after.keys():
+            old, new = before.get(identity, []), after.get(identity, [])
+            if old != new:
+                if len(old) > 1 or len(new) > 1:
+                    raise ValueError(f'{rel}: changed duplicate recon/aircraft field {identity}')
+                actual_changes[(rel, identity[0], identity[1])] = (
+                    old[0] if old else None, new[0] if new else None)
+    declared = {(row['file'], row['section'], row['key']): (row['before'], row['after'])
+                for row in data['changes']}
+    if declared != actual_changes:
+        differences = sorted(key for key in declared.keys() | actual_changes.keys()
+                             if declared.get(key) != actual_changes.get(key))
+        raise ValueError(f'Recon/aircraft texts differ from exact field changes: {differences[:12]}')
+    for key in ('new_configs', 'new_assets', 'new_localization_configs'):
+        values = data[key]
+        if not isinstance(values, list) or any(not isinstance(v, str) for v in values):
+            raise ValueError(f'Invalid recon/aircraft {key}')
+        if len(values) != len(set(values)):
+            raise ValueError(f'Duplicate recon/aircraft {key}')
+    return data
+
+
+def recon_aircraft_original_bytes(path, root=ROOT, content=None):
+    """Peel the reviewed feature layer; idempotent for already-peeled bytes."""
+    content = path.read_bytes() if content is None else content
+    rel = path.relative_to(root).as_posix()
+    row = next((r for r in recon_aircraft_manifest(root)['file_texts']
+                if r['file'] == rel), None)
+    if row is None:
+        return content
+    before = row['before_text'].encode('utf-8')
+    after = row['after_text'].encode('utf-8')
+    digest = hashlib.sha256(content).hexdigest()
+    if digest == hashlib.sha256(after).hexdigest():
+        return before
+    if digest == hashlib.sha256(before).hexdigest():
+        return content
+    raise ValueError(f'{rel}: differs from reviewed recon/aircraft change bytes')
+
+
+def recon_aircraft_original_effective(data, root=ROOT):
+    name = data.get('core', {}).get('name', '').lower()
+    rows = recon_aircraft_manifest(root)['effective'].get(name, [])
+    if not rows:
+        return data
+    result = {section: dict(values) for section, values in data.items()}
+    for row in rows:
+        section, key = row['section'], row['key']
+        if data.get(section, {}).get(key) != row['after']:
+            raise ValueError(f'{name}: effective recon/aircraft value differs: {section}.{key}')
+        if row['before'] is None:
+            result.get(section, {}).pop(key, None)
+            if section in result and not result[section]:
+                del result[section]
+        else:
+            result.setdefault(section, {})[key] = row['before']
+    return result
+
+
+@lru_cache(maxsize=None)
 def unit_update_manifest(root=ROOT):
     """Individually reviewed limits/art additions, layered over historical fixtures."""
     path = root / 'docs/unit-update/changes.json'
@@ -298,7 +398,8 @@ def aircraft_balance_manifest(root=ROOT):
             raise ValueError(f'Invalid aircraft balance effective ID: {name}')
         _aircraft_balance_rows(rows, name)
     for rel in additions:
-        _aircraft_balance_helper(Path(rel), (root / rel).read_bytes())
+        helper_content = recon_aircraft_original_bytes(root / rel, root)
+        _aircraft_balance_helper(Path(rel), helper_content)
     return data
 
 
@@ -392,6 +493,9 @@ def modernization_manifest(root=ROOT):
     balance = aircraft_balance_manifest(root)
     result['new_configs'].extend(balance['new_configs'])
     result['new_localization_configs'].extend(balance['new_localization_configs'])
+    recon = recon_aircraft_manifest(root)
+    for key in ('new_configs', 'new_assets', 'new_localization_configs'):
+        result[key].extend(recon[key])
     for key in ('new_configs', 'new_assets', 'new_localization_configs'):
         if len(result[key]) != len(set(result[key])):
             raise ValueError(f'Duplicate modernization {key}')
@@ -503,7 +607,7 @@ def aviation_price_manifest(root=ROOT):
 
 def aviation_price_original_bytes(path, root=ROOT, content=None):
     """Undo the exact reviewed aircraft/UAV price lines from the latest update."""
-    content = path.read_bytes() if content is None else content
+    content = recon_aircraft_original_bytes(path, root, content)
     rel = path.relative_to(root).as_posix()
     row = next((r for r in aviation_price_manifest(root)['files'] if r['file'] == rel), None)
     if row is None:
@@ -551,6 +655,7 @@ def aircraft_original_bytes(path, root=ROOT, content=None):
     Both complete-file hashes are checked. Any other edit (including a changed
     price outside this manifest) still fails the original preservation tests.
     """
+    content = recon_aircraft_original_bytes(path, root, content)
     content = aviation_price_original_bytes(path, root, content)
     content = aircraft_balance_original_bytes(path, root, content)
     content = unit_update_original_bytes(path, root, content)
@@ -584,6 +689,7 @@ def aircraft_original_bytes(path, root=ROOT, content=None):
 
 def aircraft_original_effective(data, root=ROOT):
     """Normalize exact reviewed aircraft changes for historical preservation checks."""
+    data = recon_aircraft_original_effective(data, root)
     data = aviation_price_original_effective(data, root)
     data = aircraft_balance_original_effective(data, root)
     name = data.get('core', {}).get('name', '').lower()

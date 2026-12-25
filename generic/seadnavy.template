@@ -273,3 +273,6 @@ isVisible:if self.resource(type='localfuel',lessThan=2)
 
 [core]
 copyFrom: ROOT:generic/00_flags_decals.template
+
+[attack]
+shootDelayMultiplier: 1.2

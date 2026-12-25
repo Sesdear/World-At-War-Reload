@@ -18,7 +18,7 @@ from collections import defaultdict
 from decimal import Decimal
 from pathlib import Path
 
-from modlib import ROOT, entries
+from modlib import ROOT, entries, recon_aircraft_original_bytes
 from update_aircraft_prices import (Index, excluded, money_oil, patch_field,
                                     replaced_price, resource_price, sha)
 
@@ -250,7 +250,7 @@ def verify_applied(root, manifest):
     index = Index(root)
     for row in manifest['files']:
         path = root / row['file']
-        if not path.is_file() or sha(path.read_bytes()) != row['after_sha256']:
+        if not path.is_file() or sha(recon_aircraft_original_bytes(path, root)) != row['after_sha256']:
             raise ValueError(f'Aviation price file differs from manifest: {row["file"]}')
         if row['before_sha256'] == row['after_sha256']:
             raise ValueError(f'Unchanged file in manifest: {row["file"]}')

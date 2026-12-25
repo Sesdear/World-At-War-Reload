@@ -227,3 +227,6 @@ image:ROOT:\common/fuel0.png
 isVisible:if self.resource(type='localfuel',lessThan=2)
 
 #-----fuel------
+
+[attack]
+shootDelayMultiplier: 1.2
